@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0246718,
+  "duration_seconds": 11.078,
+  "output": {
+    "code": "import json\nfrom itertools import combinations, product\nfrom fractions import Fraction\n\n# Players 0..4 are labelled by final rank (0 = first, 4 = last)\ngames = list(combinations(range(5), 2))\noptions = {\"A\": Fraction(3), \"B\": Fraction(7, 2), \"C\": Fraction(4), \"D\": Fraction(5)}\n\nthird_scores = []\nfor res in product((0, 1, 2), repeat=len(games)):\n    # res value = points earned by the first-listed player of the game\n    pts = [[] for _ in range(5)]\n    for (i, j), r in zip(games, res):\n        pts[i].append(r)\n        pts[j].append(2 - r)\n    totals = [sum(p) for p in pts]\n    if not all(totals[k] > totals[k + 1] for k in range(4)):\n        continue\n    if 1 in pts[0]:      # first drew no game\n        continue\n    if 0 in pts[1]:      # second lost no game\n        continue\n    if 2 in pts[3]:      # fourth won no game\n        continue\n    third_scores.append(totals[2])\n\nvalid = [k for k, v in options.items()\n         if third_scores and all(v == s for s in third_scores)]\nprint(json.dumps({\"solution_count\": len(third_scores), \"valid_options\": valid}))\n",
+    "plan": "Label the players by final rank and enumerate all 3^10 results of the ten games, keeping those with strictly decreasing scores where first has no draws, second has no losses and fourth has no wins. Each option's value is then compared with the third-placed player's score, and is valid only if it matches in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

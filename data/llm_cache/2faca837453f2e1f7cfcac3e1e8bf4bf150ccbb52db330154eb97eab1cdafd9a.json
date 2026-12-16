@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.02593,
+  "duration_seconds": 8.718,
+  "output": {
+    "clarity": 4,
+    "comment": "The key B (11) is correct and fully proved by the LCM of 36 and the count k = 0 to 10. The weakest point is the notes on options C and D: 360 ÷ 30 = 12 and 360 ÷ 18 = 20 also leave out the 6:00 am ring, and neither note names this second error (counting it would give 13 and 21). The solution also never states the reusable rule that counting both endpoints gives intervals + 1.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 3,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

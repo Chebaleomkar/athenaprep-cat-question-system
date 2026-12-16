@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0267878,
+  "duration_seconds": 10.656,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nN = 6\noptions = {\"A\": \"Gopal\", \"B\": \"Jyoti\", \"C\": \"Kunal\", \"D\": \"Leela\"}\nothers = [\"Hema\", \"Irfan\", \"Jyoti\", \"Kunal\", \"Leela\"]\n\n\ndef adjacent(a, b):\n    return (a - b) % N in (1, N - 1)\n\n\ndef opposite(a, b):\n    return (a - b) % N == N // 2\n\n\n# Seats are numbered clockwise; Gopal is fixed at 0 to remove rotations.\narrangements = []\nfor perm in permutations(range(1, N)):\n    pos = dict(zip(others, perm))\n    pos[\"Gopal\"] = 0\n    if not opposite(pos[\"Hema\"], pos[\"Gopal\"]):\n        continue\n    if pos[\"Irfan\"] != (pos[\"Gopal\"] + 1) % N:\n        continue\n    if not opposite(pos[\"Jyoti\"], pos[\"Irfan\"]):\n        continue\n    if adjacent(pos[\"Kunal\"], pos[\"Leela\"]):\n        continue\n    arrangements.append(pos)\n\n\ndef between(pos, x, y):\n    # People seated directly next to both x and y\n    return {p for p in pos\n            if p not in (x, y)\n            and adjacent(pos[p], pos[x])\n            and adjacent(pos[p], pos[y])}\n\n\nvalid = []\nfor letter, person in options.items():\n    if arrangements and all(between(pos, \"Irfan\", \"Hema\") == {person}\n                            for pos in arrangements):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(arrangements), \"valid_options\": valid}))\n",
+    "plan": "Fix Gopal at seat 0 to remove rotations, number the seats clockwise, and enumerate all placements of the other five friends that satisfy every condition. In each consistent arrangement, find who sits in the seat adjacent to both Irfan and Hema. An option is valid only if its person is in that seat in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

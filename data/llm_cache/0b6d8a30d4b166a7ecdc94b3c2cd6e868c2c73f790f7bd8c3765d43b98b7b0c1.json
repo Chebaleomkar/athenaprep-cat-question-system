@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0100598,
+  "duration_seconds": 4.313,
+  "output": {
+    "reason": "The question stems are word-for-word identical, with the same numbers and the same answer (150/15 = 10 m/s = 36 km/h); only the answer options differ.",
+    "same_problem": true
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

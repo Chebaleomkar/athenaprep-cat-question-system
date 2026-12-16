@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027340000000000003,
+  "duration_seconds": 9.234,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\na, b, c = Fraction(10), Fraction(10), Fraction(12)\ns = (a + b + c) / 2\narea_sq = s * (s - a) * (s - b) * (s - c)\ninradius_sq = area_sq / s**2\n\n# Exact rational square root of inradius_sq\ndef exact_sqrt(q):\n    def isqrt(n):\n        k = 0\n        while k * k < n:\n            k += 1\n        if k * k != n:\n            raise ValueError(\"not a perfect square\")\n        return k\n    return Fraction(isqrt(q.numerator), isqrt(q.denominator))\n\ninradius = exact_sqrt(inradius_sq)\n\n# (4/3) pi r^3 = (1/3) pi R^2 h  =>  R^2 = 4 r^3 / h\nh = Fraction(3)\nR_sq = 4 * inradius**3 / h\n\n# A positive radius is determined uniquely by its square\nsolution_count = 1 if R_sq > 0 else 0\n\n# Options are positive lengths coef*sqrt(rad), stored as (coef, rad)\noptions = {\n    \"A\": (Fraction(2), 3),\n    \"B\": (Fraction(6), 1),\n    \"C\": (Fraction(3), 2),\n    \"D\": (Fraction(12), 1),\n}\n\nvalid = []\nfor letter in sorted(options):\n    coef, rad = options[letter]\n    if coef > 0 and coef**2 * rad == R_sq:\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": solution_count, \"valid_options\": valid}))\n",
+    "plan": "Compute the inradius exactly from Heron's formula, equate the sphere and cone volumes (pi cancels), and get the exact square of the base radius. Each option is a positive length stored as its exact square, so it is valid exactly when its square equals the derived value. Only Fractions are used, avoiding the slow sympy import and solve that likely caused the timeout."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

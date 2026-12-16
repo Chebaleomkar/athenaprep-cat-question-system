@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0425556,
+  "duration_seconds": 20.219,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student correctly finds C = 330/0.22 = ₹1,500 but stops there. The question asks for the actual selling price, not the cost price.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds the cost price of ₹1,500 and then reports the higher selling price, 1.10 × 1,500 = ₹1,650, which is the price at which he would have made the 10% profit. The question asks for the price he actually charged.",
+        "option": "C"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student takes the 10% profit on the actual selling price instead of the cost price. This gives S + 330 = 1.1S, so S = ₹3,300. This is wrong because the percentages are on the cost price, not on the selling price.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "₹1,320",
+      "B": "₹1,500",
+      "C": "₹1,650",
+      "D": "₹3,300"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 90,
+    "stem": "A shopkeeper sold a wristwatch at a loss of 12% on its cost price. Had he sold it for ₹330 more, he would have made a profit of 10% on its cost price. At what price did he actually sell the watch?",
+    "step_by_step_solution": [
+      "Let the cost price be ₹C. The actual selling price is 0.88C, because the loss is 12% of the cost price.",
+      "The higher selling price would be 1.10C, because the profit would be 10% of the cost price.",
+      "The difference between the two selling prices is 1.10C − 0.88C = 0.22C, and this equals ₹330.",
+      "So C = 330 / 0.22 = ₹1,500.",
+      "The actual selling price is 0.88 × 1,500 = ₹1,320.",
+      "Hence, the answer is option A: ₹1,320."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

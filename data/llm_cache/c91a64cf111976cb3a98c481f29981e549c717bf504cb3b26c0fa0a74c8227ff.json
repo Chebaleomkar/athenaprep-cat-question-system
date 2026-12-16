@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1028371,
+  "duration_seconds": 46.625,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student sees that haats survive and generalises to all traditional markets. The student also swaps the passage's reason (non-trade services) for familiarity, which the passage rules out with 'merely because it is old'.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "Credit is a true detail from the second paragraph, but the student lifts one example into the main idea. The passage says 'Part of the reason' and lists news and social contact as well.",
+        "option": "C"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student takes the concession in the third paragraph, that haats shrink when a village becomes a town, and makes it an absolute rule with 'whenever' and 'only'. The passage says 'often' and ties the decline to the loss of the haat's other functions, not to size.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Haats endure because they meet needs beyond trade, such as credit and news, so their survival depends on whether those needs are met elsewhere.",
+      "B": "Traditional markets everywhere survive modern technology because people prefer familiar ways of buying and selling to newer ones.",
+      "C": "Informal credit from traders who know their buyers is the chief reason that farmers still bring their produce to haats.",
+      "D": "Haats vanish whenever a village grows into a town, which shows that they suit only small and remote settlements."
+    },
+    "passage_or_set_context": "Every week, in thousands of Indian villages, a patch of open ground fills with stalls of vegetables, brass utensils, bangles and secondhand tools. Economists who study such haats usually describe them as a solution to a problem of distance: when roads are poor and households buy little at a time, it makes sense for buyers and sellers to meet at one place on one day, rather than for each village to support a permanent shop. By this logic, the haat is a stopgap. Once roads improve and mobile phones and delivery vans arrive, it should wither.\n\nYet in many districts, haats have survived the arrival of all three. Farmers with smartphones still carry their produce to the same ground on the same day. Part of the reason is that the haat sells more than goods. A trader there extends a few days' credit to a buyer he has known for years. A farmer learns what price the onion is fetching two districts away, not from an app but from a cousin who has just come from there. A family finds a match for a daughter, or hears that a landlord intends to sell. Such exchanges are not recorded in any account of sales, yet they are why many people come.\n\nThis does not mean that haats are immune to change. Where a well-run wholesale market opens nearby, or where a village grows into a town with permanent shops, the haat often shrinks, and some have vanished. But these are cases in which the other functions have found new homes. A haat does not decline merely because it is old, or because a faster way of buying exists. It declines when the credit, news and acquaintance it provides can be had elsewhere.\n\nThe lesson for planners is plain. To ask whether better roads and phones will make the haat obsolete is to ask the wrong question, as it treats the haat as a device for moving goods. It is better understood as a meeting place whose trading is only the most visible of several services, and its future depends on whether those other services are still needed.",
+    "solving_time_seconds": 90,
+    "stem": "Which of the following best states the main point of the passage?",
+    "step_by_step_solution": [
+      "The passage sets up a view that haats are stopgaps for poor roads and phones. It then argues that they survive because they do more than trade goods.",
+      "The thesis is in the last paragraph: the haat is 'a meeting place whose trading is only the most visible of several services, and its future depends on whether those other services are still needed.' The third paragraph agrees: 'It declines when the credit, news and acquaintance it provides can be had elsewhere.'",
+      "Option A states this claim at the right scope. Haats, non-trade services and the condition for survival are all covered.",
+      "Option B widens the claim to 'traditional markets everywhere' and gives familiarity as the reason. The passage is about haats and says that a haat does not survive 'merely because it is old'.",
+      "Option C narrows the claim to credit. The passage calls credit one of several services, with news and social contact, and says 'Part of the reason'.",
+      "Option D turns the concession about shrinking haats into a rule. The passage says haats 'often' shrink, and only where their other functions have found new homes. It does not say they vanish 'whenever' a village becomes a town.",
+      "Hence, the answer is option A: Haats endure because they meet needs beyond trade, such as credit and news, so their survival depends on whether those needs are met elsewhere."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

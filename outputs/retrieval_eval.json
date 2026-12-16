@@ -1,0 +1,226 @@
+{
+  "queries": 18,
+  "ceiling": {
+    "precision_at_3": 0.667,
+    "recall_at_3": 1.0
+  },
+  "systems": {
+    "dense": {
+      "overall": {
+        "n": 18,
+        "precision_at_3": 0.63,
+        "recall_at_3": 0.944,
+        "mrr": 0.954
+      },
+      "by_section": {
+        "QUANT": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "VARC": {
+          "n": 6,
+          "precision_at_3": 0.556,
+          "recall_at_3": 0.833,
+          "mrr": 0.861
+        },
+        "DILR": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "by_kind": {
+        "natural": {
+          "n": 9,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "slot": {
+          "n": 9,
+          "precision_at_3": 0.593,
+          "recall_at_3": 0.889,
+          "mrr": 0.907
+        }
+      },
+      "misses": [
+        {
+          "query_id": "RQ-11",
+          "relevant": [
+            "VA-07",
+            "VA-08"
+          ],
+          "top3": [
+            "VA-02",
+            "VA-05",
+            "VA-03"
+          ]
+        }
+      ]
+    },
+    "dense_no_query_instruction": {
+      "overall": {
+        "n": 18,
+        "precision_at_3": 0.611,
+        "recall_at_3": 0.917,
+        "mrr": 0.954
+      },
+      "by_section": {
+        "QUANT": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "VARC": {
+          "n": 6,
+          "precision_at_3": 0.5,
+          "recall_at_3": 0.75,
+          "mrr": 0.861
+        },
+        "DILR": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "by_kind": {
+        "natural": {
+          "n": 9,
+          "precision_at_3": 0.63,
+          "recall_at_3": 0.944,
+          "mrr": 1.0
+        },
+        "slot": {
+          "n": 9,
+          "precision_at_3": 0.593,
+          "recall_at_3": 0.889,
+          "mrr": 0.907
+        }
+      },
+      "misses": [
+        {
+          "query_id": "RQ-07",
+          "relevant": [
+            "VA-01",
+            "VA-02"
+          ],
+          "top3": [
+            "VA-02",
+            "VA-03",
+            "VA-10"
+          ]
+        },
+        {
+          "query_id": "RQ-11",
+          "relevant": [
+            "VA-07",
+            "VA-08"
+          ],
+          "top3": [
+            "VA-02",
+            "VA-03",
+            "VA-05"
+          ]
+        }
+      ]
+    },
+    "keyword": {
+      "overall": {
+        "n": 18,
+        "precision_at_3": 0.648,
+        "recall_at_3": 0.972,
+        "mrr": 1.0
+      },
+      "by_section": {
+        "QUANT": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "VARC": {
+          "n": 6,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "DILR": {
+          "n": 6,
+          "precision_at_3": 0.611,
+          "recall_at_3": 0.917,
+          "mrr": 1.0
+        }
+      },
+      "by_kind": {
+        "natural": {
+          "n": 9,
+          "precision_at_3": 0.63,
+          "recall_at_3": 0.944,
+          "mrr": 1.0
+        },
+        "slot": {
+          "n": 9,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "misses": [
+        {
+          "query_id": "RQ-15",
+          "relevant": [
+            "DI-05",
+            "DI-06"
+          ],
+          "top3": [
+            "DI-06",
+            "DI-01",
+            "DI-02"
+          ]
+        }
+      ]
+    },
+    "dense_with_difficulty_first": {
+      "overall": {
+        "n": 9,
+        "precision_at_3": 0.667,
+        "recall_at_3": 1.0,
+        "mrr": 0.889
+      },
+      "by_section": {
+        "QUANT": {
+          "n": 3,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "VARC": {
+          "n": 3,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 1.0
+        },
+        "DILR": {
+          "n": 3,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 0.667
+        }
+      },
+      "by_kind": {
+        "slot": {
+          "n": 9,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 0.889
+        }
+      },
+      "misses": []
+    }
+  }
+}

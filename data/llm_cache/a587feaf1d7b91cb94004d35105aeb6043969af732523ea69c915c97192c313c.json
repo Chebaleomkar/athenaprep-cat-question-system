@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.086781,
+  "duration_seconds": 40.515,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student sees that apps cannot replace some human effort and generalises it to all technology and all areas of life. The passage is confined to translation apps and language learning, and it praises the apps as 'a real help'.",
+        "option": "A"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student stops after the first paragraph, which concedes that the 'hobby' view is largely right for extracting information. The rest of the passage rejects it in general, so 'no longer needed for any purpose' is wrong.",
+        "option": "B"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student takes the Surat negotiation, which is one illustration in the second paragraph, as the whole point. It says nothing of language learning, the quieter gain, or the shift in the reason for learning.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Machines can supply the information people need, but no technology can ever replace human effort in any area of life.",
+      "B": "Translation apps have turned the learning of a foreign language into a pleasant hobby that is no longer needed for any purpose.",
+      "C": "Translation apps meet the need for information, but they cannot give the trust that effort in a language earns, so learning one still has a point.",
+      "D": "Business negotiations conducted through translation apps tend to go badly because the pauses are long and the jokes fall flat."
+    },
+    "passage_or_set_context": "Translation apps can now turn a menu, a contract clause or a street sign into one's own language in a second. Many people conclude that learning a foreign language is becoming a hobby, like calligraphy: pleasant, but no longer necessary. For the narrow task of extracting information from a foreign text, the conclusion is largely right. A traveller who wants to know whether a dish contains peanuts no longer needs a year of grammar lessons.\n\nBut information is only one of the things that language carries. Consider a trader from Surat negotiating with a supplier in Guangzhou through an app. Every sentence is understood, yet the pauses are long, the jokes fall flat, and each side suspects that the other is speaking with more caution than candour. Suppose the visitor now greets the supplier with a few halting words in the supplier's own language. The supplier reads them as a sign that the visitor has taken some trouble, and he relaxes. Trust grows from such signs of effort, and an app, which costs its user nothing, cannot supply them.\n\nThere is a quieter gain as well. Someone who struggles through a language learns what cannot be translated word for word: what is left unsaid, which form of address flatters and which presumes, when a polite refusal means no. The app delivers the words and conceals the gaps between them. A learner, having fallen into those gaps a few times, comes to see them.\n\nNone of this makes the apps useless; they are a real help, and they have rightly ended the idea that a foreigner must be a stranger to all but a few. But they have changed the reason for learning a language rather than removing it. Fewer people will learn a language in order to understand what is said. More may learn it in order to be trusted by those who say it.",
+    "solving_time_seconds": 60,
+    "stem": "Which of the following best states the central idea of the passage?",
+    "step_by_step_solution": [
+      "The passage begins by granting that apps make language learning unnecessary for extracting information, then pivots with 'But information is only one of the things that language carries.'",
+      "It then argues that apps cannot supply trust or an understanding of what is left unsaid, and concludes: 'they have changed the reason for learning a language rather than removing it.'",
+      "So the central idea is that apps handle information while learning a language still matters for trust and understanding. Option C states exactly this.",
+      "Option A widens the claim to 'no technology' and 'any area of life'; the passage speaks only of translation apps and language, and calls the apps 'a real help'.",
+      "Option B repeats the view the passage sets out to qualify; the phrase 'for any purpose' is contradicted by the passage's whole argument.",
+      "Option D picks up only the Surat trader illustration; it is a supporting example and ignores the learning of language and the conclusion.",
+      "Hence, the answer is option C: Translation apps meet the need for information, but they cannot give the trust that effort in a language earns, so learning one still has a point."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

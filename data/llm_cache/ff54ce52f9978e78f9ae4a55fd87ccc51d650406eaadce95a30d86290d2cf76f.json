@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10368739999999999,
+  "duration_seconds": 45.844,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student notices that repair budgets were 'small beside the revenue collected' and concludes that adequate funding would have solved the problem. The passage never claims this. Its diagnosis is that no one in the village had a reason to notice a leaking sluice, so money alone is not shown to be enough.",
+        "option": "A"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student sees that village involvement fell after the duty was abolished and supplies a motive for it, idleness. The passage rejects this motive in so many words: 'The tanks were not abandoned because villagers had grown idle.'",
+        "option": "B"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student takes the lesson of the Tamil Nadu tanks and widens it into a general claim about state management of any shared resource. The passage discusses one case and cautions against the simple view that the state destroyed what custom preserved, so it does not support a general rule.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Had the administration spent on repairs a sum close to the revenue it collected from the tank-fed lands, the tanks would have been kept in good order without village involvement.",
+      "B": "Once relieved of compulsory labour, villagers lost interest in the tanks because they had become idle and unwilling to look after them.",
+      "C": "Abolishing the labour duty loosened the tie between a household's claim to the water and its stake in the tank's upkeep, which contributed to the tanks' decline.",
+      "D": "State management of a shared resource is likely to fail because it removes the stake that local users have in looking after that resource."
+    },
+    "passage_or_set_context": "In the dry districts of southern Tamil Nadu, villages once depended on tanks that caught the monsoon run-off. Upkeep was not the work of any department. Each village set aside a share of the harvest to pay the neerkatti, who opened and shut the sluices, and every landholding family owed days of labour to clear silt from the tank bed before the rains, though the work was commonly done by labourers whom the family hired. These were not acts of charity. The duties were attached to land, and a family that neglected them risked losing its turn at the water.\n\nIn the nineteenth century the revenue administration took the tanks into its own care. The reasoning was orderly: a tank is public property, so its repair should be paid from public funds, and compulsory village labour was condemned as a form of forced work. Engineers were appointed and estimates drawn up. Yet the sums set aside for repair were small beside the revenue collected from the lands the tanks watered, and the engineers were few and posted far away. Within a generation many tanks were silting up.\n\nIt would be too easy to say that the state destroyed what custom had preserved. Some tanks had failed under the old arrangement as well, in famine years when families had no grain to spare for the neerkatti. And the old system had its own harshness: the silt was cleared largely by landless labourers, who received no water in return. The officials were not wrong that the arrangement was unjust.\n\nStill, the officials misjudged something. They saw the labour duty only as a burden laid on the village, when it was also what kept a household's claim on the water alive. Once the duty was abolished, the claim lost its counterpart, and no one in the village had a reason to notice when a sluice began to leak. The tanks were not abandoned because villagers had grown idle. They had simply become nobody's business except that of a distant engineer.",
+    "solving_time_seconds": 150,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "Identify the task: find the statement the passage supports without stating it, by combining details from different paragraphs.",
+      "Paragraph 1 says: 'The duties were attached to land, and a family that neglected them risked losing its turn at the water.' So the labour duty and the claim to water were linked.",
+      "Paragraph 4 says: 'Once the duty was abolished, the claim lost its counterpart, and no one in the village had a reason to notice when a sluice began to leak.' Together with paragraph 2, which reports that 'Within a generation many tanks were silting up', this supports C: the link between claim and stake was loosened, and this contributed to the decline.",
+      "Test A: the passage says repair sums were 'small beside the revenue collected', but it never says that larger spending would have sufficed. Paragraph 4 locates the problem in the absence of anyone nearby with a reason to notice faults. A is outside the passage.",
+      "Test B: paragraph 4 explicitly says 'The tanks were not abandoned because villagers had grown idle.' B reverses the passage's explanation.",
+      "Test D: the passage deals with one case, the tanks of southern Tamil Nadu. It also warns that 'It would be too easy to say that the state destroyed what custom had preserved.' Generalising to state management of any shared resource goes beyond its scope.",
+      "Hence, the answer is option C: Abolishing the labour duty loosened the tie between a household's claim to the water and its stake in the tank's upkeep, which contributed to the tanks' decline."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

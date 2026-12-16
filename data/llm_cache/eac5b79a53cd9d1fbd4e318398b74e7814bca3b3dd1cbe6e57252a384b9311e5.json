@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0517374,
+  "duration_seconds": 23.938,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student divides the 10% rise in spending by 125 (taking the new price as the base), getting 10/125 = 8%. This is not the cut in quantity, because the new quantity is 1.10/1.25 = 0.88 of the old.",
+        "option": "A"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student subtracts the percentages (25% − 10% = 15%) as if both changes were on the same base. The 10% is on the old spending, and the quantity is found by dividing 1.10 by 1.25, so the 15% is wrong.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student finds the cut that keeps spending unchanged, which is 25/125 = 20%. This ignores that spending is allowed to rise by 10%.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "8%",
+      "B": "12%",
+      "C": "15%",
+      "D": "20%"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 75,
+    "stem": "The price of rice rises by 25%. Even so, Meera's household is willing to let its monthly spending on rice go up by 10% over its earlier spending. By what percentage of its earlier consumption must the household cut its monthly consumption of rice?",
+    "step_by_step_solution": [
+      "Let the earlier price be p per kg and the earlier consumption be q kg, so the earlier spending is pq.",
+      "The new price is 1.25p, and the new spending is 1.10pq.",
+      "The new consumption is 1.10pq / 1.25p = 0.88q.",
+      "The new consumption is 88% of the earlier consumption, so the cut is 100% − 88% = 12% of the earlier consumption.",
+      "Hence, the answer is option B: 12%."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

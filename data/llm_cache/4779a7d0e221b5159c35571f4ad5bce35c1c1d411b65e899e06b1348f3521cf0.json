@@ -1,0 +1,54 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0297374,
+  "duration_seconds": 8.64,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [
+      "It does show that the page is not the only guarantee of accuracy",
+      "could not be handled in this way, since no society can afford to give that many lifetimes to a single fixed body of words",
+      "It was writing, not recitation, that allowed such material to be stored, searched and amended."
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.97,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "inference from evidence",
+        "depends_on": [],
+        "text": "The Vedic recitations agreed across distant regions better than most scribal traditions, and the author concludes the page is not the only guarantee of accuracy, so accurate preservation need not depend on writing."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [],
+        "text": "The third paragraph says the corpus was small, fixed and never consulted like a reference, and that large, revised or searchable knowledge could not be handled this way, so the oral method is impractical for such material."
+      },
+      {
+        "concept": "synthesis of claims",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Together these give a two-part qualified inference: accuracy is possible without writing, but the oral method is limited to small, fixed material."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [
+          1
+        ],
+        "text": "The claim that oral transmission with built-in checks preserves any body of knowledge better than writing fails, because the author restricts the method to a special kind of corpus and denies that memory is better than the page."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

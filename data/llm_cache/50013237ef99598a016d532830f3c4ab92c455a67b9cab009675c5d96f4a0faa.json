@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0521002,
+  "duration_seconds": 21.953,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student finds the 160 selected from Patna and Kochi correctly but divides by the total of 1100 applicants instead of the 340 selected candidates. 160/1100 = 14.55%.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student sees that both centres have a 40% selection rate and reports 40%. This is each centre's rate on its own applicants, not their share of the total selected.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds the share of applicants, not of selected candidates. Patna and Kochi have 400 of the 1100 applicants, and 400/1100 = 36.36%.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "14.55%",
+      "B": "40.00%",
+      "C": "36.36%",
+      "D": "47.06%"
+    },
+    "passage_or_set_context": "A coaching institute runs four centres and sends its students to a scholarship test. The table shows the number of students who applied from each centre and the percentage of those applicants who were selected.\n\n| Centre | Applicants | Selected (% of the centre's applicants) |\n|---|---|---|\n| Delhi | 400 | 30% |\n| Patna | 250 | 40% |\n| Jaipur | 300 | 20% |\n| Kochi | 150 | 40% |\n\nEvery selected candidate is counted once, under the centre from which he or she applied.",
+    "solving_time_seconds": 90,
+    "stem": "What percentage of all the candidates selected across the four centres came from Patna and Kochi together?",
+    "step_by_step_solution": [
+      "Convert each selection rate into a number of selected candidates. Delhi: 30% of 400 = 120. Patna: 40% of 250 = 100. Jaipur: 20% of 300 = 60. Kochi: 40% of 150 = 60.",
+      "Total selected from all four centres = 120 + 100 + 60 + 60 = 340.",
+      "Selected from Patna and Kochi together = 100 + 60 = 160.",
+      "The question asks for a share of all selected candidates, so the base is 340, not the number of applicants. 160/340 × 100 = 47.06%.",
+      "Hence, the answer is option D: 47.06%."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

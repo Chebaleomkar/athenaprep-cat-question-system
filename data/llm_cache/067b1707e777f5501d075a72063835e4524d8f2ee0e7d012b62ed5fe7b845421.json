@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0250294,
+  "duration_seconds": 10.015,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.005,
+      "C": 0.005,
+      "D": 0.985
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "net flow rate",
+        "depends_on": [],
+        "text": "In each full 15-minute block the tank gains 10 × (40 − 25) + 5 × 40 = 150 + 200 = 350 litres."
+      },
+      {
+        "concept": "cyclic work",
+        "depends_on": [
+          0
+        ],
+        "text": "The level never falls, so after two full blocks (30 minutes) it holds 700 litres, its highest level so far and below 900."
+      },
+      {
+        "concept": "net flow rate",
+        "depends_on": [
+          1
+        ],
+        "text": "From minute 30 to 40 the drain is open and the net gain is 15 × 10 = 150 litres, so the level is 850 litres at 40 minutes, still not full."
+      },
+      {
+        "concept": "net flow rate",
+        "depends_on": [
+          2
+        ],
+        "text": "From minute 40 the drain is closed, so the remaining 50 litres take 50/40 = 1.25 minutes, and the tank is full at 41.25 minutes."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

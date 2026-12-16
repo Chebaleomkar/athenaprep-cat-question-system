@@ -1,0 +1,59 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0260894,
+  "duration_seconds": 10.172,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.005,
+      "C": 0.985,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "net flow rate",
+        "depends_on": [],
+        "text": "With the drain open the net rate is 40 - 25 = 15 litres/min, so the first 10 minutes of a block add 150 litres."
+      },
+      {
+        "concept": "cyclic work",
+        "depends_on": [
+          0
+        ],
+        "text": "With the drain closed, the last 5 minutes add 200 litres, so each 15-minute block adds 350 litres."
+      },
+      {
+        "concept": "cyclic work",
+        "depends_on": [
+          1
+        ],
+        "text": "Two full blocks (30 minutes) give 700 litres, and a third block would take the total to 1050, so the tank fills during the third block."
+      },
+      {
+        "concept": "net flow rate",
+        "depends_on": [
+          0,
+          2
+        ],
+        "text": "During minutes 30 to 40 the tank gains 150 litres, reaching 850 litres at 40 minutes, still short of 900."
+      },
+      {
+        "concept": "net flow rate",
+        "depends_on": [
+          3
+        ],
+        "text": "The remaining 50 litres enter at 40 litres/min with the drain closed, taking 1.25 minutes, so the tank is full at 41.25 minutes."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

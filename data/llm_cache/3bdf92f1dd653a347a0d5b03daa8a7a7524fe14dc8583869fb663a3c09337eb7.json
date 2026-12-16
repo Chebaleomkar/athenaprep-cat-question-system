@@ -1,0 +1,73 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0362774,
+  "duration_seconds": 14.031,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.0,
+      "C": 0.005,
+      "D": 0.99
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "total points",
+        "depends_on": [],
+        "text": "Six decisive matches give 3 points each and four draws give 2 each, so total points = 26 and Erode has 26 - 24 = 2 points."
+      },
+      {
+        "concept": "points decomposition",
+        "depends_on": [
+          0
+        ],
+        "text": "Erode's 2 points from 4 matches must be 2 draws and 2 losses."
+      },
+      {
+        "concept": "points decomposition",
+        "depends_on": [],
+        "text": "Agra and Bhopal, with 8 points from 4 matches, must each have 2 wins, 2 draws and no losses."
+      },
+      {
+        "concept": "draw counting",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Four draws give 8 team-draws; Agra, Bhopal and Erode use 6, so Cuttack and Durg share 2. Each has 1 or 4 draws (4 points), so each has exactly 1."
+      },
+      {
+        "concept": "unbeaten teams",
+        "depends_on": [
+          2
+        ],
+        "text": "Agra and Bhopal are both unbeaten, so their mutual match was a draw, leaving each with exactly one more draw."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          3,
+          4
+        ],
+        "text": "Agra's other draw was not against Erode, so it was against Cuttack or Durg, which uses up that team's only draw."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          1,
+          5
+        ],
+        "text": "Erode's 2 draws must then come from Bhopal and whichever of Cuttack or Durg did not draw with Agra, so Bhopal certainly drew with Erode, while Cuttack and Durg are interchangeable."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

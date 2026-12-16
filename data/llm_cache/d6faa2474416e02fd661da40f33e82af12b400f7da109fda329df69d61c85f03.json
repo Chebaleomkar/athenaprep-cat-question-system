@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.011343800000000001,
+  "duration_seconds": 4.313,
+  "output": {
+    "reason": "A counts divisors of a factorised number by fixing the power of 2 at one and analysing the odd part's residue mod 4 through exponent parity, while B counts integers below a bound satisfying two congruences using the LCM of 8 and 12. The methods and reasoning are different; they share only the theme of remainders on division by 8.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

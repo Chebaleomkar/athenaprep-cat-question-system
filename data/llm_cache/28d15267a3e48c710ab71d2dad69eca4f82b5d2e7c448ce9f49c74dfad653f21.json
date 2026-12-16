@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0218398,
+  "duration_seconds": 9.016,
+  "output": {
+    "reason": "Both use the alternating-pipes cycle method, but in A the emptying pipe takes its own turn in a three-hour cycle, while in B a leak runs continuously, so it must first be subtracted from each pipe's rate before working with a two-hour cycle. That is a structural change to the setup and reasoning, not just new numbers or wording.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.024499800000000002,
+  "duration_seconds": 9.375,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\n# Seats 0..5 numbered clockwise; all face the centre.\n# Immediately left = +1 (clockwise), immediately right = -1 (anticlockwise).\nN = 6\nothers = [\"Geeta\", \"Harsh\", \"Indu\", \"Jatin\", \"Komal\"]\noptions = {\"A\": \"Jatin\", \"B\": \"Indu\", \"C\": \"Geeta\", \"D\": \"Harsh\"}\n\nsolutions = []\nfor perm in permutations(range(1, N)):\n    pos = dict(zip(others, perm))\n    pos[\"Farhan\"] = 0  # fixed to remove rotational duplicates\n    if pos[\"Geeta\"] != (pos[\"Farhan\"] + 3) % N:\n        continue\n    if pos[\"Harsh\"] != (pos[\"Farhan\"] + 1) % N:\n        continue\n    if pos[\"Indu\"] != (pos[\"Geeta\"] - 1) % N:\n        continue\n    if pos[\"Komal\"] != (pos[\"Harsh\"] + 3) % N:\n        continue\n    solutions.append(pos)\n\nvalid = []\nfor letter, person in options.items():\n    if solutions and all(s[person] == (s[\"Komal\"] - 1) % N for s in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Number the seats 0-5 clockwise, fix Farhan at seat 0 to remove rotations, and enumerate all 120 placements of the other five friends, keeping those that satisfy all four conditions. For each option separately, check that the named person sits at Komal's seat minus 1 (anticlockwise, i.e. immediately right) in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

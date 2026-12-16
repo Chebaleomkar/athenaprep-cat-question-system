@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0260614,
+  "duration_seconds": 9.75,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.97,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "work rate",
+        "depends_on": [],
+        "text": "Hourly rates are A = 72000/12 = 6000 litres, B = 72000/24 = 3000 litres, leak = 72000/36 = 2000 litres."
+      },
+      {
+        "concept": "net rate",
+        "depends_on": [
+          0
+        ],
+        "text": "With the leak always working, the net gain is 4000 litres in an A hour and 1000 litres in a B hour, so each 2-hour cycle adds 5000 litres."
+      },
+      {
+        "concept": "alternate work cycles",
+        "depends_on": [
+          1
+        ],
+        "text": "After 14 cycles (28 hours) the cistern holds 70000 litres. The level never falls, and it has not reached 72000 litres before this, so 2000 litres remain."
+      },
+      {
+        "concept": "net rate",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "A is open in the next hour at a net 4000 litres per hour, so the remaining 2000 litres take 30 minutes, giving a total of 28 hours 30 minutes."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

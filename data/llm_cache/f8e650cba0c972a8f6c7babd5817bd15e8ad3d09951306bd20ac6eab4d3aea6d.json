@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10168579999999999,
+  "duration_seconds": 46.031,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts only the four-road routes through G without D (H-A-E-G-K, H-B-E-G-K, H-B-F-G-K, H-C-F-G-K) and forgets the case of D without G (H-A-E-D-K, H-B-E-D-K). This gives 4.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student reads 'exactly one of D and G' as 'at least one of them', so the route H-A-D-G-K that passes through both is included. This gives 6 + 1 = 7.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student ignores the condition of exactly four roads and counts routes of any length that pass through exactly one of D and G. There are 6 routes through D and 9 through G, and 3 of them pass through both, so 6 + 9 − 2 × 3 = 9. This is also the number of all four-road routes.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "7",
+      "D": "9"
+    },
+    "passage_or_set_context": "A relief agency sends supply trucks from its depot H to a camp K along one-way roads. The table lists every road. A route is a sequence of towns from H to K in which each step follows a road in its permitted direction. The number of roads in a route is the number of steps in the sequence, so H-C-K has two roads.\n\n| From | Roads lead to |\n|---|---|\n| H | A, B, C |\n| A | D, E |\n| B | E, F |\n| C | F, K |\n| D | G, K |\n| E | D, F, G |\n| F | G, K |\n| G | K |",
+    "solving_time_seconds": 200,
+    "stem": "How many different routes from H to K use exactly four roads and pass through exactly one of the towns D and G?",
+    "step_by_step_solution": [
+      "A route with exactly four roads has the form H-x-y-z-K, with three towns between H and K. Build these stage by stage.",
+      "Stage 1 is A, B or C. From A the next town is D or E, from B it is E or F, and from C it is F or K. C-K ends too early (H-C-K has two roads), so C must go to F.",
+      "Stage 2 gives the partial routes H-A-D, H-A-E, H-B-E, H-B-F and H-C-F. From each, take one more town and then go to K, so that the route has exactly four roads.",
+      "H-A-D: D leads to G or K. Going to K would end the route with three roads, so the next town must be G, which gives H-A-D-G-K.",
+      "H-A-E: E leads to D, F and G. Each of D, F and G has a road to K, which gives H-A-E-D-K, H-A-E-F-K and H-A-E-G-K. H-B-E gives the same three: H-B-E-D-K, H-B-E-F-K and H-B-E-G-K. H-B-F gives H-B-F-G-K (F-K would give three roads). H-C-F gives H-C-F-G-K. In all there are 1 + 3 + 3 + 1 + 1 = 9 four-road routes.",
+      "Classify the nine routes by D and G. Both D and G: H-A-D-G-K (1 route). Neither: H-A-E-F-K and H-B-E-F-K (2 routes). D only: H-A-E-D-K and H-B-E-D-K (2 routes). G only: H-A-E-G-K, H-B-E-G-K, H-B-F-G-K and H-C-F-G-K (4 routes).",
+      "Exactly one of D and G means D only or G only: 2 + 4 = 6. As a check, 1 + 2 + 2 + 4 = 9.",
+      "Hence, the answer is option B: 6."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

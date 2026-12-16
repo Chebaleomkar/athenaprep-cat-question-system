@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0624367,
+  "duration_seconds": 25.859,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "Irfan sits in chair 4, which is immediately to the right of Gauri. A student who answers for the right-hand neighbour, or who reverses left and right, picks Irfan instead of the left-hand neighbour.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "Harsh is in chair 1. A student who reads 'immediately to the left' as 'somewhere to the left' or 'at the left end' picks Harsh. The question asks for the adjacent chair, chair 2.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "Kiran fills chair 2 only if the student ignores the clue that Kiran sits to the right of Irfan. That is the case when Harsh is wrongly put in chair 6 and Jaya in chair 5. Kiran must actually be in chair 5 or 6.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Irfan",
+      "B": "Jaya",
+      "C": "Harsh",
+      "D": "Kiran"
+    },
+    "passage_or_set_context": "Six friends, Gauri, Harsh, Irfan, Jaya, Kiran and Lata, sit in a row of six chairs, all facing north. The chairs are numbered 1 to 6 from left to right, so 'left' means towards chair 1 and 'right' means towards chair 6.\n\n1. Irfan sits in chair 4.\n2. Gauri sits immediately to the left of Irfan.\n3. Harsh sits at one of the two ends of the row.\n4. Jaya sits immediately next to Harsh.\n5. Kiran sits somewhere to the right of Irfan.",
+    "solving_time_seconds": 90,
+    "stem": "Who sits immediately to the left of Gauri?",
+    "step_by_step_solution": [
+      "Irfan is in chair 4. Gauri sits immediately to his left, so Gauri is in chair 3.",
+      "The remaining people, Harsh, Jaya, Kiran and Lata, take chairs 1, 2, 5 and 6.",
+      "Harsh is at an end, so he is in chair 1 or chair 6. Jaya is next to him, so Jaya is in chair 2 if Harsh is in chair 1, and in chair 5 if Harsh is in chair 6.",
+      "Kiran sits somewhere to the right of Irfan, so Kiran is in chair 5 or 6.",
+      "Suppose Harsh is in chair 6. Then Jaya is in chair 5, and no chair to the right of Irfan is left for Kiran. This is impossible.",
+      "So Harsh is in chair 1 and Jaya is in chair 2. Kiran and Lata share chairs 5 and 6 in either order, which does not affect the answer. For example, Harsh, Jaya, Gauri, Irfan, Kiran, Lata satisfies every clue.",
+      "The question asks who sits immediately to the left of Gauri. Gauri is in chair 3 and her left neighbour is in chair 2, which is Jaya.",
+      "Hence, the answer is option B: Jaya."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

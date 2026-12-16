@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020131999999999997,
+  "duration_seconds": 8.813,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction as F\n\nD = F(97)\nslow, fast = F(14), F(16)\n\n# (start, end, closing speed); end None means unbounded\nphases = [\n    (F(0), F(1), slow + fast),\n    (F(1), F(3, 2), slow),\n    (F(3, 2), None, slow + fast),\n]\n\nsolutions = set()\ngap = D\nfor start, end, speed in phases:\n    t = start + gap / speed\n    if t >= start and (end is None or t <= end):\n        solutions.add(t)\n    if end is not None:\n        gap -= speed * (end - start)\n\noptions = {\n    \"A\": F(2) + F(30, 60),\n    \"B\": F(3) + F(14, 60),\n    \"C\": F(3) + F(30, 60),\n    \"D\": F(3) + F(44, 60),\n}\n\nvalid = [k for k in sorted(options)\n         if len(solutions) == 1 and options[k] in solutions]\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "The program models the gap between the cyclists in three phases (both riding, faster resting, both riding again) with exact fractions and solves for every time at which the gap is zero. It then converts each option to hours and checks it independently against the derived meeting time."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

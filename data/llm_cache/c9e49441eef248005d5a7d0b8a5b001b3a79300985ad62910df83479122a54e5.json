@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0283494,
+  "duration_seconds": 8.265,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "It does show that the page is not the only guarantee of accuracy",
+      "could not be handled in this way, since no society can afford to give that many lifetimes to a single fixed body of words",
+      "It was writing, not recitation, that allowed such material to be stored, searched and amended."
+    ],
+    "option_probabilities": {
+      "A": 0.97,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "inference from example",
+        "depends_on": [],
+        "text": "The Vedic recitations agreed across distant regions better than most scribal traditions, so the page is not the only guarantee of accuracy and accurate preservation need not depend on writing."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [],
+        "text": "The method worked because the corpus was small, fixed and never consulted or extended; large, revised or searchable material could not be handled this way, so the oral method is impractical for it."
+      },
+      {
+        "concept": "synthesis of argument",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Combining the two points gives a balanced conclusion: accuracy without writing is possible, but the oral method is limited to a certain kind of material. This rules out the tempting claim that well-organised oral transmission beats writing for any body of knowledge."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

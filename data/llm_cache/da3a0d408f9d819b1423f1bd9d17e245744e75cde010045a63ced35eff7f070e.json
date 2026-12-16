@@ -1,0 +1,37 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018377400000000002,
+  "duration_seconds": 6.5,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.004,
+      "B": 0.99,
+      "C": 0.004,
+      "D": 0.002
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "profit and loss",
+        "depends_on": [],
+        "text": "The gap between a 12% loss and a 10% profit is 22% of cost price, which equals ₹330, so cost price = 330/0.22 = ₹1,500."
+      },
+      {
+        "concept": "profit and loss",
+        "depends_on": [
+          0
+        ],
+        "text": "Actual selling price = 88% of ₹1,500 = ₹1,320."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

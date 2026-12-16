@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016841000000000002,
+  "duration_seconds": 7.844,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 82,
+    "reason": "This is a standard LCM work-rate problem. With 60 units of work, the rates are 6, 4 and 3, so the pairs do 10, 7 and 9 units, or 26 per 3-day cycle. Two cycles give 52 units, and the remaining 8 at 10 per day take 0.8 day, giving 6.8 days (option D). The method is obvious and the arithmetic is clean. The only mild trap is rounding the last partial day up to 7, and the wording 'stops the moment it is finished' guards against that."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

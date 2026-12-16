@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021144,
+  "duration_seconds": 7.188,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\nMARKUP = Fraction(40, 100)\nDISCOUNT = Fraction(25, 100)\nPROFIT = Fraction(600)\n\n# Profit = cost * ((1 + markup) * (1 - discount) - 1), linear in cost\nprofit_rate = (1 + MARKUP) * (1 - DISCOUNT) - 1\nsolutions = set()\nif profit_rate != 0:\n    cost = PROFIT / profit_rate\n    if cost > 0:\n        solutions.add(cost * (1 + MARKUP) * DISCOUNT)\n\noptions = {\"A\": 4200, \"B\": 3000, \"C\": 12600, \"D\": 1400}\n\n\ndef satisfies(discount_amount):\n    marked = Fraction(discount_amount) / DISCOUNT\n    cost = marked / (1 + MARKUP)\n    selling = marked - discount_amount\n    return cost > 0 and selling - cost == PROFIT\n\n\nvalid = [k for k, v in options.items() if satisfies(v) and v in solutions]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Profit is linear in the cost price, so the program solves for cost exactly with Fractions (avoiding the slow sympy import that likely caused the timeout) and derives the discount. It then tests each option on its own by treating it as the discount, working back to the marked price and cost, and checking that the resulting profit is exactly 600."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

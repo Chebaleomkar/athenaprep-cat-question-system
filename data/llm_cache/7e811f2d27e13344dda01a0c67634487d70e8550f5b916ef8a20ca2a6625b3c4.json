@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.012553000000000002,
+  "duration_seconds": 5.64,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 93,
+    "reason": "This is a standard two-set Venn problem. At least one drink: 160 - 17 = 143. Tea but not coffee: 143 - 88 = 55, option B. It takes two short subtractions with an obvious method. The only mild traps are stopping at the overlap (40, option A) or forgetting to subtract the neither group (72, option C), and few serious aspirants would fall for them."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

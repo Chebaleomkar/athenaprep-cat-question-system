@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020089,
+  "duration_seconds": 6.796,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 91,
+    "reason": "The passage is short and clearly written, and its final paragraph states the thesis outright. Option C paraphrases that thesis closely. A is ruled out by its extreme wording ('no technology', 'any area of life'), B is the view the passage argues against, and D is only a detail from the example. C leaves out the 'quieter gain' of cultural insight, but no other option competes with it, so elimination is quick and there is no real trap."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0237478,
+  "duration_seconds": 10.391,
+  "output": {
+    "code": "import json\nfrom itertools import combinations, product\n\nteams = \"PQRST\"\ntarget = {\"P\": 6, \"Q\": 6, \"R\": 4, \"S\": 4, \"T\": 0}\nmatches = list(combinations(teams, 2))\n\nsolutions = []\nfor winners in product([0, 1], repeat=len(matches)):\n    beats = {t: set() for t in teams}\n    for (a, b), w in zip(matches, winners):\n        if w == 0:\n            beats[a].add(b)\n        else:\n            beats[b].add(a)\n    if any(2 * len(beats[t]) != target[t] for t in teams):\n        continue\n    lost_to = [t for t in teams if \"Q\" in beats[t]]\n    if len(lost_to) != 1:\n        continue\n    if target[lost_to[0]] >= target[\"Q\"]:\n        continue\n    if \"Q\" in beats[\"S\"]:\n        continue\n    solutions.append(beats)\n\noptions = {\n    \"A\": {\"P\", \"S\", \"T\"},\n    \"B\": {\"P\", \"R\", \"S\"},\n    \"C\": {\"R\", \"S\", \"T\"},\n    \"D\": {\"P\", \"R\", \"T\"},\n}\nvalid = [k for k, v in options.items()\n         if solutions and all(s[\"Q\"] == v for s in solutions)]\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 2^10 outcomes of the ten matches and keep those that match the points table, Q's single loss being to a lower-scoring team, and S not beating Q. For each option, check separately that the set of teams Q beat equals the option's set in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

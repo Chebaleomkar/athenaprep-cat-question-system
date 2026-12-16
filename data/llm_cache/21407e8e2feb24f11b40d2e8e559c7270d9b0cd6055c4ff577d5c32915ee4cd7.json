@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027001999999999998,
+  "duration_seconds": 7.953,
+  "output": {
+    "clarity": 4,
+    "comment": "The key 312π is correctly proved, but step 5 reverses the logic: the small cone is similar because the cutting plane is parallel to the base, not because the height ratio is 1/3. The note for option A is also strained, since a student who takes 15 cm as the height would get a ratio of 4/15, not the 1/27 volume factor that depends on the correct height of 12 cm. The cube rule in step 6 is reusable, but the solution never explains why it holds.",
+    "completeness": 4,
+    "correctness": 3,
+    "distractor_accuracy": 3,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

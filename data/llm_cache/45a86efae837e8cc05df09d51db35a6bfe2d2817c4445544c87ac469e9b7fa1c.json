@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.044714000000000004,
+  "duration_seconds": 15.782,
+  "output": {
+    "reason": "The setup is mirrored (a fixed middle pair, then an end pair with two possible placements), but the deciding clue differs: A uses the Esha-before-Farid order plus Esha not being at an end, while B needs only a free seat for Kiran to the right of Irfan. This leaves the opposite mirrored case, so the asked seat goes to the end person's neighbour (Jaya) rather than the ordered-pair person (Esha), and repeating A's solution would not answer B.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

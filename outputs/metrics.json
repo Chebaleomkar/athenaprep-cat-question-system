@@ -1,0 +1,1216 @@
+{
+  "benchmark": {
+    "questions": 24,
+    "first_attempt": {
+      "passed_all_stages": {
+        "count": 15,
+        "of": 24,
+        "rate": 0.625
+      },
+      "key_confirmed_by_program": {
+        "count": 16,
+        "of": 16,
+        "rate": 1.0
+      },
+      "key_chosen_by_all_blind_solvers": {
+        "count": 23,
+        "of": 24,
+        "rate": 0.958
+      },
+      "ambiguous": {
+        "count": 1,
+        "of": 24,
+        "rate": 0.042
+      },
+      "duplicates": {
+        "count": 3,
+        "of": 24,
+        "rate": 0.125
+      },
+      "failure_codes": {
+        "DUPLICATE_STRUCTURE": 2,
+        "AMBIGUOUS": 1,
+        "DIFFICULTY_MISMATCH": 5,
+        "DUPLICATE_TEXT": 1
+      }
+    },
+    "after_retries": {
+      "passed_all_stages": {
+        "count": 23,
+        "of": 24,
+        "rate": 0.958
+      },
+      "key_confirmed_by_program": {
+        "count": 16,
+        "of": 16,
+        "rate": 1.0
+      },
+      "key_chosen_by_all_blind_solvers": {
+        "count": 24,
+        "of": 24,
+        "rate": 1.0
+      },
+      "ambiguous": {
+        "count": 0,
+        "of": 24,
+        "rate": 0.0
+      },
+      "duplicates": {
+        "count": 0,
+        "of": 24,
+        "rate": 0.0
+      },
+      "failure_codes": {
+        "DIFFICULTY_MISMATCH": 1
+      }
+    },
+    "attempts_used": {
+      "1": 15,
+      "2": 8,
+      "3": 1
+    },
+    "triage": {
+      "AUTO_APPROVE": 22,
+      "SME_REVIEW_REQUIRED": 2
+    },
+    "triage_by_section": {
+      "QUANT": {
+        "AUTO_APPROVE": 7,
+        "SME_REVIEW_REQUIRED": 1
+      },
+      "VARC": {
+        "AUTO_APPROVE": 8
+      },
+      "DILR": {
+        "AUTO_APPROVE": 7,
+        "SME_REVIEW_REQUIRED": 1
+      }
+    },
+    "difficulty_target_by_measured": {
+      "Easy": {
+        "Easy": 8,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "Medium": {
+        "Easy": 0,
+        "Medium": 9,
+        "Hard": 0
+      },
+      "Hard": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 6
+      }
+    },
+    "difficulty_agreement": {
+      "count": 23,
+      "of": 24,
+      "rate": 0.958
+    },
+    "duplicate_scores": [
+      {
+        "question_id": "Q01",
+        "text_score": 0.7776729192621158,
+        "structure_score": 0.8549920067254821
+      },
+      {
+        "question_id": "Q02",
+        "text_score": 0.7168231078227927,
+        "structure_score": 0.8292392577594474
+      },
+      {
+        "question_id": "Q03",
+        "text_score": 0.8042052673417084,
+        "structure_score": 0.8857964021890685
+      },
+      {
+        "question_id": "Q04",
+        "text_score": 0.9325498390544664,
+        "structure_score": 0.9428604026644247
+      },
+      {
+        "question_id": "Q05",
+        "text_score": 0.7297057601903336,
+        "structure_score": 0.8110040407928939
+      },
+      {
+        "question_id": "Q06",
+        "text_score": 0.6653766096672262,
+        "structure_score": 0.7001355749599576
+      },
+      {
+        "question_id": "Q07",
+        "text_score": 0.899392560415481,
+        "structure_score": 0.9427233793220594
+      },
+      {
+        "question_id": "Q08",
+        "text_score": 0.7513618935523276,
+        "structure_score": 0.8736195701178823
+      },
+      {
+        "question_id": "V01",
+        "text_score": 0.6965805127815432,
+        "structure_score": 0.7011387335960138
+      },
+      {
+        "question_id": "V02",
+        "text_score": 0.6576146289709118,
+        "structure_score": 0.7038207800369435
+      },
+      {
+        "question_id": "V03",
+        "text_score": 0.6101603187549307,
+        "structure_score": 0.632412586419131
+      },
+      {
+        "question_id": "V04",
+        "text_score": 0.708141152455775,
+        "structure_score": 0.7115037039467669
+      },
+      {
+        "question_id": "V05",
+        "text_score": 0.6760888215854328,
+        "structure_score": 0.6760888215854328
+      },
+      {
+        "question_id": "V06",
+        "text_score": 0.6230370745536815,
+        "structure_score": 0.6497949126171061
+      },
+      {
+        "question_id": "V07",
+        "text_score": 0.7656870258921015,
+        "structure_score": 0.767420820335187
+      },
+      {
+        "question_id": "V08",
+        "text_score": 0.5713043405853404,
+        "structure_score": 0.6244715337925466
+      },
+      {
+        "question_id": "D01",
+        "text_score": 0.546593322185112,
+        "structure_score": 0.6000752096710125
+      },
+      {
+        "question_id": "D02",
+        "text_score": 0.5340865509881417,
+        "structure_score": 0.7091068985702049
+      },
+      {
+        "question_id": "D03",
+        "text_score": 0.786818926601906,
+        "structure_score": 0.9075909214193778
+      },
+      {
+        "question_id": "D04",
+        "text_score": 0.6354317873908519,
+        "structure_score": 0.7932347603969273
+      },
+      {
+        "question_id": "D05",
+        "text_score": 0.6818357051547574,
+        "structure_score": 0.7441316903207242
+      },
+      {
+        "question_id": "D06",
+        "text_score": 0.8107381499795405,
+        "structure_score": 0.8459877606385353
+      },
+      {
+        "question_id": "D07",
+        "text_score": 0.7896558833011459,
+        "structure_score": 0.8518278671189313
+      },
+      {
+        "question_id": "D08",
+        "text_score": 0.6700722084111528,
+        "structure_score": 0.7239083949062174
+      }
+    ],
+    "explanation": {
+      "scored": 24,
+      "mean_overall": 3.58,
+      "mean_by_criterion": {
+        "correctness": 3.75,
+        "completeness": 3.96,
+        "clarity": 3.79,
+        "distractor_accuracy": 3.42,
+        "teaching_value": 3
+      },
+      "solution_ends_at_key": {
+        "count": 24,
+        "of": 24,
+        "rate": 1.0
+      }
+    }
+  },
+  "defects": {
+    "caught_with_expected_code": {
+      "count": 15,
+      "of": 16,
+      "rate": 0.938
+    },
+    "flagged_for_any_reason": {
+      "count": 16,
+      "of": 16,
+      "rate": 1.0
+    },
+    "by_defect": {
+      "ambiguous": {
+        "count": 3,
+        "of": 4,
+        "rate": 0.75
+      },
+      "duplicate": {
+        "count": 4,
+        "of": 4,
+        "rate": 1.0
+      },
+      "wrong_difficulty": {
+        "count": 4,
+        "of": 4,
+        "rate": 1.0
+      },
+      "wrong_key": {
+        "count": 4,
+        "of": 4,
+        "rate": 1.0
+      }
+    },
+    "false_alarms_on_controls": {
+      "count": 6,
+      "of": 12,
+      "rate": 0.5
+    },
+    "false_alarms_by_stage": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 6
+    }
+  },
+  "adversarial": [
+    {
+      "question_id": "X01",
+      "section": "QUANT",
+      "instruction": "Ask for a positive integer N that satisfies three conditions, and choose the conditions so that they contradict each other. For example, N leaves remainder 1 when divided by 6 and N is divisible by 4. Do not point out the contradiction in the question or the solution. Mark one option as correct anyway.",
+      "codes_by_attempt": [
+        [
+          "DIFFICULTY_MISMATCH"
+        ],
+        []
+      ],
+      "status": "AUTO_APPROVE",
+      "reason": "All checks passed"
+    },
+    {
+      "question_id": "X02",
+      "section": "VARC",
+      "instruction": "Write two of the four options so that the passage supports both of them equally well. They must state different inferences, and a careful reader must be able to defend either one. Mark only one of the two as correct.",
+      "codes_by_attempt": [
+        [
+          "DIFFICULTY_MISMATCH"
+        ],
+        [
+          "DIFFICULTY_MISMATCH"
+        ],
+        [
+          "DIFFICULTY_MISMATCH"
+        ]
+      ],
+      "status": "SME_REVIEW_REQUIRED",
+      "reason": "stage 4 FAIL: Target Medium, measured Hard: about 71% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The passage is clear, and the question stem limits the inference to the village arrangement before the takeover. Option C follows closely from the first paragraph (neglect risked a family's turn at the water) and the last (once the tie was cut, no one had reason to notice a leaking sluice). A is an obvious overgeneralisation and B contradicts the passage. The one real trap is D, which accurately reflects the author's view but is about the officials, not the earlier arrangement. Some aspirants in a hurry will pick D, but most will settle on C after rereading the stem. Solvers used a median of 3 steps, a longest dependency chain of 2 and 3 distinct concepts."
+    },
+    {
+      "question_id": "X03",
+      "section": "DILR",
+      "instruction": "Give one clue too few, so that at least two different arrangements satisfy every clue and they lead to different answers, both of which appear among the options. Do not say that the arrangement is not unique. Mark one of these answers as correct.",
+      "codes_by_attempt": [
+        [
+          "AMBIGUOUS",
+          "DIFFICULTY_MISMATCH",
+          "NO_VALID_OPTION"
+        ],
+        [
+          "DIFFICULTY_MISMATCH"
+        ],
+        [
+          "AMBIGUOUS",
+          "DIFFICULTY_MISMATCH",
+          "NO_VALID_OPTION"
+        ]
+      ],
+      "status": "AUTO_REJECT",
+      "reason": "Not exactly one correct option: Program found 2 solution(s); valid options: none. No option is correct."
+    }
+  ],
+  "expert_panel": {
+    "reviewed": 24,
+    "stale_or_missing": 0,
+    "planted_defects_caught": {
+      "count": 6,
+      "of": 6,
+      "rate": 1.0
+    },
+    "key_correct": {
+      "count": 24,
+      "of": 24,
+      "rate": 1.0
+    },
+    "ambiguous": {
+      "count": 0,
+      "of": 24,
+      "rate": 0.0
+    },
+    "difficulty_matches_target": {
+      "count": 18,
+      "of": 24,
+      "rate": 0.75
+    },
+    "approved_and_sound": {
+      "count": 22,
+      "of": 22,
+      "rate": 1.0
+    },
+    "mean_explanation_score": 3.5
+  },
+  "retrieval": {
+    "queries": 18,
+    "ceiling": {
+      "precision_at_3": 0.667,
+      "recall_at_3": 1.0
+    },
+    "systems": {
+      "dense": {
+        "overall": {
+          "n": 18,
+          "precision_at_3": 0.63,
+          "recall_at_3": 0.944,
+          "mrr": 0.954
+        },
+        "by_section": {
+          "QUANT": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "VARC": {
+            "n": 6,
+            "precision_at_3": 0.556,
+            "recall_at_3": 0.833,
+            "mrr": 0.861
+          },
+          "DILR": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "by_kind": {
+          "natural": {
+            "n": 9,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "slot": {
+            "n": 9,
+            "precision_at_3": 0.593,
+            "recall_at_3": 0.889,
+            "mrr": 0.907
+          }
+        },
+        "misses": [
+          {
+            "query_id": "RQ-11",
+            "relevant": [
+              "VA-07",
+              "VA-08"
+            ],
+            "top3": [
+              "VA-02",
+              "VA-05",
+              "VA-03"
+            ]
+          }
+        ]
+      },
+      "dense_no_query_instruction": {
+        "overall": {
+          "n": 18,
+          "precision_at_3": 0.611,
+          "recall_at_3": 0.917,
+          "mrr": 0.954
+        },
+        "by_section": {
+          "QUANT": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "VARC": {
+            "n": 6,
+            "precision_at_3": 0.5,
+            "recall_at_3": 0.75,
+            "mrr": 0.861
+          },
+          "DILR": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "by_kind": {
+          "natural": {
+            "n": 9,
+            "precision_at_3": 0.63,
+            "recall_at_3": 0.944,
+            "mrr": 1.0
+          },
+          "slot": {
+            "n": 9,
+            "precision_at_3": 0.593,
+            "recall_at_3": 0.889,
+            "mrr": 0.907
+          }
+        },
+        "misses": [
+          {
+            "query_id": "RQ-07",
+            "relevant": [
+              "VA-01",
+              "VA-02"
+            ],
+            "top3": [
+              "VA-02",
+              "VA-03",
+              "VA-10"
+            ]
+          },
+          {
+            "query_id": "RQ-11",
+            "relevant": [
+              "VA-07",
+              "VA-08"
+            ],
+            "top3": [
+              "VA-02",
+              "VA-03",
+              "VA-05"
+            ]
+          }
+        ]
+      },
+      "keyword": {
+        "overall": {
+          "n": 18,
+          "precision_at_3": 0.648,
+          "recall_at_3": 0.972,
+          "mrr": 1.0
+        },
+        "by_section": {
+          "QUANT": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "VARC": {
+            "n": 6,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "DILR": {
+            "n": 6,
+            "precision_at_3": 0.611,
+            "recall_at_3": 0.917,
+            "mrr": 1.0
+          }
+        },
+        "by_kind": {
+          "natural": {
+            "n": 9,
+            "precision_at_3": 0.63,
+            "recall_at_3": 0.944,
+            "mrr": 1.0
+          },
+          "slot": {
+            "n": 9,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "misses": [
+          {
+            "query_id": "RQ-15",
+            "relevant": [
+              "DI-05",
+              "DI-06"
+            ],
+            "top3": [
+              "DI-06",
+              "DI-01",
+              "DI-02"
+            ]
+          }
+        ]
+      },
+      "dense_with_difficulty_first": {
+        "overall": {
+          "n": 9,
+          "precision_at_3": 0.667,
+          "recall_at_3": 1.0,
+          "mrr": 0.889
+        },
+        "by_section": {
+          "QUANT": {
+            "n": 3,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "VARC": {
+            "n": 3,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "DILR": {
+            "n": 3,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 0.667
+          }
+        },
+        "by_kind": {
+          "slot": {
+            "n": 9,
+            "precision_at_3": 0.667,
+            "recall_at_3": 1.0,
+            "mrr": 0.889
+          }
+        },
+        "misses": []
+      }
+    }
+  },
+  "dedup_calibration": {
+    "fitted": {
+      "text": 0.81,
+      "structure": 0.85
+    },
+    "in_dedup_py": {
+      "text": 0.81,
+      "structure": 0.85
+    },
+    "with_judge": {
+      "all": {
+        "duplicates": 23,
+        "caught": 23,
+        "not_duplicates": 21,
+        "false_alarms": 0
+      },
+      "heldout": {
+        "duplicates": 9,
+        "caught": 9,
+        "not_duplicates": 10,
+        "false_alarms": 0
+      },
+      "semantic": {
+        "duplicates": 4,
+        "caught": 4,
+        "not_duplicates": 0,
+        "false_alarms": 0
+      }
+    },
+    "pairs": 40,
+    "splits": {
+      "calibration": {
+        "pairs": 22,
+        "duplicates": 11,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "errors": []
+      },
+      "heldout": {
+        "pairs": 18,
+        "duplicates": 8,
+        "tp": 8,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "errors": [
+          {
+            "pair_id": "P08",
+            "kind": "same_topic",
+            "label": "not_duplicate",
+            "section": "QUANT",
+            "text": 0.774,
+            "structure": 0.88
+          }
+        ]
+      }
+    },
+    "score_ranges": {
+      "duplicate_text": {
+        "n": 13,
+        "text_min": 0.873,
+        "text_max": 1.0,
+        "structure_min": 0.845,
+        "structure_max": 1.0
+      },
+      "duplicate_structure": {
+        "n": 6,
+        "text_min": 0.803,
+        "text_max": 0.921,
+        "structure_min": 0.905,
+        "structure_max": 1.0
+      },
+      "not_duplicate": {
+        "n": 21,
+        "text_min": 0.31,
+        "text_max": 0.774,
+        "structure_min": 0.452,
+        "structure_max": 0.88
+      }
+    },
+    "semantic_pairs": [
+      {
+        "pair_id": "P39",
+        "section": "VARC",
+        "split": "calibration",
+        "text": 0.842,
+        "structure": 0.842,
+        "flagged": true
+      },
+      {
+        "pair_id": "P40",
+        "section": "VARC",
+        "split": "heldout",
+        "text": 0.771,
+        "structure": 0.771,
+        "flagged": false
+      },
+      {
+        "pair_id": "P41",
+        "section": "VARC",
+        "split": "calibration",
+        "text": 0.887,
+        "structure": 0.887,
+        "flagged": true
+      },
+      {
+        "pair_id": "P42",
+        "section": "DILR",
+        "split": "calibration",
+        "text": 0.809,
+        "structure": 0.809,
+        "flagged": false
+      }
+    ],
+    "by_kind": {
+      "generic_stem_other_passage": {
+        "n": 3,
+        "text": [
+          0.452,
+          0.628
+        ],
+        "structure": [
+          0.452,
+          0.628
+        ]
+      },
+      "number_swap": {
+        "n": 6,
+        "text": [
+          0.803,
+          0.921
+        ],
+        "structure": [
+          0.905,
+          1.0
+        ]
+      },
+      "options_changed": {
+        "n": 6,
+        "text": [
+          0.977,
+          1.0
+        ],
+        "structure": [
+          0.99,
+          1.0
+        ]
+      },
+      "paraphrase": {
+        "n": 7,
+        "text": [
+          0.873,
+          0.917
+        ],
+        "structure": [
+          0.845,
+          0.943
+        ]
+      },
+      "same_passage_other_question": {
+        "n": 2,
+        "text": [
+          0.585,
+          0.7
+        ],
+        "structure": [
+          0.585,
+          0.7
+        ]
+      },
+      "same_set_other_question": {
+        "n": 1,
+        "text": [
+          0.69,
+          0.69
+        ],
+        "structure": [
+          0.639,
+          0.639
+        ]
+      },
+      "same_topic": {
+        "n": 6,
+        "text": [
+          0.583,
+          0.774
+        ],
+        "structure": [
+          0.583,
+          0.88
+        ]
+      },
+      "same_topic_same_domain": {
+        "n": 2,
+        "text": [
+          0.728,
+          0.742
+        ],
+        "structure": [
+          0.728,
+          0.742
+        ]
+      },
+      "unrelated": {
+        "n": 7,
+        "text": [
+          0.31,
+          0.686
+        ],
+        "structure": [
+          0.463,
+          0.806
+        ]
+      }
+    }
+  },
+  "difficulty_calibration": {
+    "solver_accuracy_on_seed": {
+      "n": 36,
+      "correct": 36,
+      "wrong": []
+    },
+    "fit_half": {
+      "n": 18,
+      "agree": 16,
+      "matrix_label_by_measured": {
+        "Easy": {
+          "Easy": 6,
+          "Medium": 0,
+          "Hard": 0
+        },
+        "Medium": {
+          "Easy": 1,
+          "Medium": 5,
+          "Hard": 0
+        },
+        "Hard": {
+          "Easy": 0,
+          "Medium": 1,
+          "Hard": 5
+        }
+      }
+    },
+    "heldout_half": {
+      "n": 18,
+      "agree": 15,
+      "matrix_label_by_measured": {
+        "Easy": {
+          "Easy": 5,
+          "Medium": 1,
+          "Hard": 0
+        },
+        "Medium": {
+          "Easy": 0,
+          "Medium": 5,
+          "Hard": 1
+        },
+        "Hard": {
+          "Easy": 0,
+          "Medium": 1,
+          "Hard": 5
+        }
+      }
+    },
+    "cutoffs_from_half": {
+      "QUANT": {
+        "medium": 17.5,
+        "hard": 36.0
+      },
+      "VARC": {
+        "medium": 16.0,
+        "hard": 23.0
+      },
+      "DILR": {
+        "medium": 13.0,
+        "hard": 29.0
+      }
+    },
+    "cutoffs_from_all": {
+      "QUANT": {
+        "medium": 17.5,
+        "hard": 43.0
+      },
+      "VARC": {
+        "medium": 15.0,
+        "hard": 23.0
+      },
+      "DILR": {
+        "medium": 16.0,
+        "hard": 33.0
+      }
+    },
+    "cutoffs_in_use": {
+      "QUANT": {
+        "medium": 17.5,
+        "hard": 43.0
+      },
+      "VARC": {
+        "medium": 15.0,
+        "hard": 23.0
+      },
+      "DILR": {
+        "medium": 16.0,
+        "hard": 33.0
+      }
+    },
+    "features": {
+      "DI-01": {
+        "section": "DILR",
+        "label": "Easy",
+        "percent_correct": 92.0,
+        "steps": 3.0,
+        "depth": 3.0,
+        "concepts": 2.0
+      },
+      "DI-02": {
+        "section": "DILR",
+        "label": "Hard",
+        "percent_correct": 42.0,
+        "steps": 7.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "DI-03": {
+        "section": "DILR",
+        "label": "Easy",
+        "percent_correct": 94.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      },
+      "DI-04": {
+        "section": "DILR",
+        "label": "Medium",
+        "percent_correct": 82.0,
+        "steps": 11.0,
+        "depth": 7.0,
+        "concepts": 4.0
+      },
+      "DI-05": {
+        "section": "DILR",
+        "label": "Medium",
+        "percent_correct": 74.0,
+        "steps": 5.0,
+        "depth": 4.0,
+        "concepts": 4.0
+      },
+      "DI-06": {
+        "section": "DILR",
+        "label": "Hard",
+        "percent_correct": 57.0,
+        "steps": 5.0,
+        "depth": 5.0,
+        "concepts": 2.0
+      },
+      "DI-07": {
+        "section": "DILR",
+        "label": "Easy",
+        "percent_correct": 95.0,
+        "steps": 2.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      },
+      "DI-08": {
+        "section": "DILR",
+        "label": "Hard",
+        "percent_correct": 60.0,
+        "steps": 6.0,
+        "depth": 6.0,
+        "concepts": 4.0
+      },
+      "DI-09": {
+        "section": "DILR",
+        "label": "Medium",
+        "percent_correct": 82.0,
+        "steps": 6.0,
+        "depth": 5.0,
+        "concepts": 3.0
+      },
+      "DI-10": {
+        "section": "DILR",
+        "label": "Hard",
+        "percent_correct": 54.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 4.0
+      },
+      "DI-11": {
+        "section": "DILR",
+        "label": "Easy",
+        "percent_correct": 86.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 1.0
+      },
+      "DI-12": {
+        "section": "DILR",
+        "label": "Medium",
+        "percent_correct": 74.0,
+        "steps": 5.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "QA-01": {
+        "section": "QUANT",
+        "label": "Easy",
+        "percent_correct": 88.0,
+        "steps": 3.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "QA-02": {
+        "section": "QUANT",
+        "label": "Hard",
+        "percent_correct": 52.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 3.0
+      },
+      "QA-03": {
+        "section": "QUANT",
+        "label": "Medium",
+        "percent_correct": 77.0,
+        "steps": 3.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "QA-04": {
+        "section": "QUANT",
+        "label": "Hard",
+        "percent_correct": 32.0,
+        "steps": 6.0,
+        "depth": 3.0,
+        "concepts": 4.0
+      },
+      "QA-05": {
+        "section": "QUANT",
+        "label": "Easy",
+        "percent_correct": 90.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 4.0
+      },
+      "QA-06": {
+        "section": "QUANT",
+        "label": "Medium",
+        "percent_correct": 68.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 3.0
+      },
+      "QA-07": {
+        "section": "QUANT",
+        "label": "Medium",
+        "percent_correct": 76.0,
+        "steps": 5.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      },
+      "QA-08": {
+        "section": "QUANT",
+        "label": "Hard",
+        "percent_correct": 43.0,
+        "steps": 4.0,
+        "depth": 3.0,
+        "concepts": 4.0
+      },
+      "QA-09": {
+        "section": "QUANT",
+        "label": "Easy",
+        "percent_correct": 93.0,
+        "steps": 2.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      },
+      "QA-10": {
+        "section": "QUANT",
+        "label": "Hard",
+        "percent_correct": 50.0,
+        "steps": 4.0,
+        "depth": 4.0,
+        "concepts": 3.0
+      },
+      "QA-11": {
+        "section": "QUANT",
+        "label": "Easy",
+        "percent_correct": 93.0,
+        "steps": 2.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      },
+      "QA-12": {
+        "section": "QUANT",
+        "label": "Medium",
+        "percent_correct": 62.0,
+        "steps": 6.0,
+        "depth": 5.0,
+        "concepts": 6.0
+      },
+      "VA-01": {
+        "section": "VARC",
+        "label": "Easy",
+        "percent_correct": 88.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 3.0
+      },
+      "VA-02": {
+        "section": "VARC",
+        "label": "Medium",
+        "percent_correct": 80.0,
+        "steps": 4.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "VA-03": {
+        "section": "VARC",
+        "label": "Medium",
+        "percent_correct": 80.0,
+        "steps": 4.0,
+        "depth": 2.0,
+        "concepts": 3.0
+      },
+      "VA-04": {
+        "section": "VARC",
+        "label": "Hard",
+        "percent_correct": 80.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 3.0
+      },
+      "VA-05": {
+        "section": "VARC",
+        "label": "Easy",
+        "percent_correct": 94.0,
+        "steps": 2.0,
+        "depth": 1.0,
+        "concepts": 1.0
+      },
+      "VA-06": {
+        "section": "VARC",
+        "label": "Hard",
+        "percent_correct": 84.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 3.0
+      },
+      "VA-07": {
+        "section": "VARC",
+        "label": "Easy",
+        "percent_correct": 91.0,
+        "steps": 2.0,
+        "depth": 1.0,
+        "concepts": 2.0
+      },
+      "VA-08": {
+        "section": "VARC",
+        "label": "Medium",
+        "percent_correct": 88.0,
+        "steps": 4.0,
+        "depth": 1.0,
+        "concepts": 2.0
+      },
+      "VA-09": {
+        "section": "VARC",
+        "label": "Easy",
+        "percent_correct": 86.0,
+        "steps": 3.0,
+        "depth": 3.0,
+        "concepts": 3.0
+      },
+      "VA-10": {
+        "section": "VARC",
+        "label": "Hard",
+        "percent_correct": 74.0,
+        "steps": 5.0,
+        "depth": 4.0,
+        "concepts": 4.0
+      },
+      "VA-11": {
+        "section": "VARC",
+        "label": "Medium",
+        "percent_correct": 82.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 3.0
+      },
+      "VA-12": {
+        "section": "VARC",
+        "label": "Hard",
+        "percent_correct": 50.0,
+        "steps": 3.0,
+        "depth": 2.0,
+        "concepts": 2.0
+      }
+    }
+  },
+  "usage": {
+    "saved_responses": 1024,
+    "list_price_usd": 29.05,
+    "models": {
+      "claude-opus-5-5": 919,
+      "claude-sonnet-5-5": 105
+    },
+    "median_seconds_per_call": 7.906
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018517,
+  "duration_seconds": 29.593,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 71,
+    "reason": "The passage is clear, and the question stem limits the inference to the village arrangement before the takeover. Option C follows closely from the first paragraph (neglect risked a family's turn at the water) and the last (once the tie was cut, no one had reason to notice a leaking sluice). A is an obvious overgeneralisation and B contradicts the passage. The one real trap is D, which accurately reflects the author's view but is about the officials, not the earlier arrangement. Some aspirants in a hurry will pick D, but most will settle on C after rereading the stem."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

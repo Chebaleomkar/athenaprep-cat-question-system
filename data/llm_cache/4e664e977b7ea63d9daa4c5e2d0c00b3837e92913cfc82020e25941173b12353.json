@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019976,
+  "duration_seconds": 8.891,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\nM, N, O = Fraction(1, 10), Fraction(1, 15), Fraction(1, 20)\ncycle = [M + N, N + O, O + M]\n\nremaining = Fraction(1)\nelapsed = Fraction(0)\nfinish = None\nfor day in range(1000):\n    rate = cycle[day % 3]\n    if rate >= remaining:\n        finish = elapsed + remaining / rate\n        break\n    remaining -= rate\n    elapsed += 1\n\noptions = {\n    \"A\": Fraction(7),\n    \"B\": Fraction(6),\n    \"C\": Fraction(78, 10),\n    \"D\": Fraction(68, 10),\n}\nvalid = [k for k in sorted(options) if finish is not None and options[k] == finish]\ncount = 1 if finish is not None else 0\nprint(json.dumps({\"solution_count\": count, \"valid_options\": valid}))\n",
+    "plan": "The program simulates the rotating pairs day by day with exact fractions, stopping at the fraction of the day when the work reaches 1. It then compares each option's value, parsed as an exact fraction, independently with the derived completion time."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

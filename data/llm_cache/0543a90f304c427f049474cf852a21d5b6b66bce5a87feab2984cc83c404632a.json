@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.02611,
+  "duration_seconds": 8.281,
+  "output": {
+    "clarity": 4,
+    "comment": "The weakest point is teaching value: step 1 fixes Farhan in seat 0 because only relative positions matter, but the solution never says why he is the best anchor (he links clues 1 and 2) or why clue 4 should be used last. My own working gives the same unique clockwise order, Farhan, Hema, Jyoti, Gauri, Imran, Kavya, so key B is proved. The notes for A, C and D each lead to exactly their option.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 4,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022953,
+  "duration_seconds": 7.328,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 77,
+    "reason": "Option D closely paraphrases the main claims of the last two paragraphs: the principle disciplines conduct though it is never fully met, and it cannot say whether to treat. The distractors fall to direct contradictions: A conflicts with 'abstention is itself irreversible', B is the view the author rejects, and C distorts the retouching example with an unsupported 'only'. The passage is abstract but clearly signposted, so the main risk is hasty readers picking B by confusing the cited conservators' view with the author's."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

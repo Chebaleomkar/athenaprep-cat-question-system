@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016392999999999998,
+  "duration_seconds": 5.438,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 94,
+    "reason": "The passage is short and accessible, with gentle humour (marrows like sleeping babies, the blanket, the tape measure) and clear warmth (the secret watering, the bags of greens, 'I would not live anywhere else'). This points directly to 'affectionate and amused'. The other three options are far from the tone and contain no close distractor. The only slight risk is misreading the opening 'at war' and the complaints as bitterness, which the later paragraphs rule out."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

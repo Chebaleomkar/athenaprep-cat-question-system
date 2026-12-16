@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.026501000000000004,
+  "duration_seconds": 10.437,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 62,
+    "reason": "Fixing Aarav and Dev opposite each other and Bhavna two seats away forces Charu into the seat opposite Bhavna. That leaves a small case split on Esha, Farhan and Gauri. The facing clue about Dev's neighbours removes the cases where Esha and Gauri flank Dev. Two arrangements survive, and Harsh is opposite Farhan in both. The method is standard, but it needs linked deductions, short casework and the realisation that a non-unique seating still gives a unique answer. A single question in 3-5 minutes is manageable for most serious aspirants."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

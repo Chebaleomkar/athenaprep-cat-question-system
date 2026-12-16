@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027149399999999997,
+  "duration_seconds": 8.468,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [
+      "every household owed some days of labour each year to clear the bed and mend the embankment before the rains",
+      "In the decades that followed, silting grew worse, and later reports pointed to the badly silted tanks as proof of what the early reports had said about tanks in general.",
+      "a tank judged after its routine had been withdrawn is not the tank that the villagers had known"
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.97,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "supporting detail",
+        "depends_on": [],
+        "text": "Under older custom, yearly village labour and a paid tank-keeper cleared the bed and mended the embankment, so silt was kept in check by continuous upkeep."
+      },
+      {
+        "concept": "cause and effect",
+        "depends_on": [],
+        "text": "The new revenue system ended these shares and labour duties, and the government replaced them with only small, irregular sums, so effective maintenance lapsed."
+      },
+      {
+        "concept": "inference",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Silting grew worse after this lapse, and later reports cited the silted tanks as proof against tanks in general; so the silting held against tanks was at least partly due to the end of village maintenance."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

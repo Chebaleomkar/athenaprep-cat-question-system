@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.026421,
+  "duration_seconds": 11.515,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 61,
+    "reason": "Four draws give 30 - 4 = 26 total points, so Erode has 2 points (2 draws, 2 losses). Agra and Bhopal must each be 2W 2D, and the 8 draw slots force Cuttack and Durg to 1W 1D 2L each. Agra and Bhopal are unbeaten, so they drew with each other. Agra's other draw is with Cuttack or Durg, which uses up that team's only draw, so Erode's two draws must be with Bhopal and the remaining team. The answer is Bhopal. The points-total method is familiar, but it takes several linked deductions and a short symmetric case check. The small set-up and four options keep it accessible in 3-5 minutes."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,44 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019025399999999998,
+  "duration_seconds": 6.828,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.004,
+      "C": 0.003,
+      "D": 0.99
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "successive percentage change",
+        "depends_on": [],
+        "text": "Let the cost price be C. Marked price is 1.4C and selling price is 0.85 × 1.4C = 1.19C, so profit is 0.19C."
+      },
+      {
+        "concept": "profit and loss",
+        "depends_on": [
+          0
+        ],
+        "text": "Setting 0.19C = 228 gives C = Rs 1,200."
+      },
+      {
+        "concept": "markup",
+        "depends_on": [
+          1
+        ],
+        "text": "Marked price = 1.4 × 1,200 = Rs 1,680."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

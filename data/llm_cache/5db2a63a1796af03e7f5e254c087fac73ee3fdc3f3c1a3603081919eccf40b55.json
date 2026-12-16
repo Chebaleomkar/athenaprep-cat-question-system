@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0303634,
+  "duration_seconds": 13.141,
+  "output": {
+    "reason": "B is A with the friends renamed (P→A, Q→B, R→E, S→D, T→C, U→F) and the row mirrored by facing south with left and right swapped, so every clue matches one for one. The same deduction gives the arrangement and the question asked is identical, with only a direction check needed when reading off the end seat.",
+    "same_problem": true
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

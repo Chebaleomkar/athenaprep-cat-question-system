@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1086148,
+  "duration_seconds": 60.328,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student forgets that Q's win over T counts among its 3 wins. They look for 3 wins among the other three teams of the four-team group, P, R and S, so they conclude that Q beat all three. That is one win too many inside the group, and it ignores that Q lost to R.",
+        "option": "B"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student reads clue 1 the wrong way round. They take Q to have beaten the lower-placed teams R and S, and to have lost to P. This gives R, S and T, but it reverses the direction of the clue.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student does not test S as a possible winner over Q. They treat S's only win in the group as the match against Q and so conclude that Q lost to S. This gives Q wins over P, R and T. But clue 2 rules out S beating Q, and the correct case is that R beat Q.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "P, S and T",
+      "B": "P, R and S",
+      "C": "R, S and T",
+      "D": "P, R and T"
+    },
+    "passage_or_set_context": "Five teams, P, Q, R, S and T, play a round-robin tournament in which every team plays every other team exactly once. There are no draws. A win earns 2 points and a loss earns 0. The final points table is given below.\n\n| Team | Played | Points |\n|---|---|---|\n| P | 4 | 6 |\n| Q | 4 | 6 |\n| R | 4 | 4 |\n| S | 4 | 4 |\n| T | 4 | 0 |\n\nThe following is also known.\n\n1. Q lost exactly one match, and it lost it to a team that finished with fewer points than Q.\n2. S did not beat Q.",
+    "solving_time_seconds": 150,
+    "stem": "Which three teams did Q beat?",
+    "step_by_step_solution": [
+      "Each win is worth 2 points, so the wins are P 3, Q 3, R 2, S 2 and T 0. These add to 10, the number of matches in a 5-team round-robin.",
+      "T has 0 points, so T lost all four matches. Every other team therefore beat T.",
+      "Q has 3 wins and 4 matches, so Q lost exactly one match. By clue 1 that loss was to a team with fewer points than Q, so it was to R or S, not to P. By clue 2 it was not to S. So R beat Q.",
+      "R has 2 wins. One is over T and one is over Q, so R lost to P and to S.",
+      "S has 2 wins. One is over T and one is over R. S therefore lost to P and to Q.",
+      "P has 3 wins: T, R and S. P's only loss must be to Q, because P has 4 matches and lost one, and the only team left that could have beaten P is Q.",
+      "Check Q: it beat P, S and T and lost to R, so it has 3 wins and 6 points. All five totals match the table, and no other pattern fits the two clues.",
+      "Q's wins are over P, S and T. Hence, the answer is option A: P, S and T."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

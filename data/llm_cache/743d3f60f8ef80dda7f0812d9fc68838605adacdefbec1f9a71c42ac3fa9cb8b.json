@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0634338,
+  "duration_seconds": 31.016,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student counts all three-digit numbers of the form 36k + 29 (25 of them) and ignores condition (iii), which excludes multiples of 7.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student counts k from 1 to 26 as 26 values, wrongly treating 65 as a three-digit number or miscounting the endpoints. Removing the 3 multiples of 7 gives 23.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student correctly finds the three numbers 245, 497 and 749 that are multiples of 7, but reports how many are multiples of 7 instead of how many are not.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "22",
+      "B": "25",
+      "C": "23",
+      "D": "3"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "How many three-digit positive integers N satisfy all of the following conditions? (i) N leaves remainder 5 when divided by 12. (ii) N leaves remainder 2 when divided by 9. (iii) N is not a multiple of 7.",
+    "step_by_step_solution": [
+      "Condition (i) gives N = 12a + 5. Condition (ii) gives N = 9b + 2. Both give remainder 2 when divided by 3, so they are compatible.",
+      "Among 5, 17, 29 (the residues mod 36 that leave remainder 5 mod 12), only 29 leaves remainder 2 mod 9, since 29 = 27 + 2. So N ≡ 29 (mod 36), i.e. N = 36k + 29.",
+      "For N to be three-digit, 100 ≤ 36k + 29 ≤ 999. This gives k = 2 (N = 101) up to k = 26 (N = 965). Here k = 1 gives 65, which is too small, and k = 27 gives 1001, which is too large. That is 25 values of k.",
+      "Now find those that are multiples of 7. 36k + 29 ≡ k + 1 (mod 7), so k ≡ 6 (mod 7).",
+      "In the range 2 to 26 this gives k = 6, 13, 20, i.e. N = 245, 497, 749. That is 3 numbers.",
+      "The numbers not divisible by 7 number 25 − 3 = 22.",
+      "Hence, the answer is option A: 22."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

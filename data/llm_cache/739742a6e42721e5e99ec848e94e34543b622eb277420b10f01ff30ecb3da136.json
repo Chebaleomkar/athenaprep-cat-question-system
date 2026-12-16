@@ -1,0 +1,40 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0222694,
+  "duration_seconds": 6.61,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "Of the people hired in the two years since, 15 per cent have already left within their first year.",
+      "The head of HR concludes that the task has made new hires more likely to stay for a full year."
+    ],
+    "option_probabilities": {
+      "A": 0.97,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "incomparable data",
+        "depends_on": [],
+        "text": "The 15 per cent figure covers everyone hired in the last two years, including people hired within the past year who have not yet had a full year in which to leave, so it may understate the eventual first-year departure rate, whereas the 24 per cent figure is for completed first years."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "The conclusion that the task improved first-year retention therefore requires that later departures among recent hires will not raise the share back towards 24 per cent; if they did, the evidence of improvement would vanish."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

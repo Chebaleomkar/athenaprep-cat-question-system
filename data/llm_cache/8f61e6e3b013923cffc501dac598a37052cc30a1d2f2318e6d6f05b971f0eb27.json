@@ -1,0 +1,40 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0223054,
+  "duration_seconds": 6.86,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "if Meridian fills most of its future vacancies through referrals, a larger share of its new employees will be outstanding performers than at present",
+      "30 per cent of the referred hires were rated outstanding, against 15 per cent of the advertised hires"
+    ],
+    "option_probabilities": {
+      "A": 0.97,
+      "B": 0.005,
+      "C": 0.015,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "argument structure",
+        "depends_on": [],
+        "text": "The conclusion projects the 30 per cent outstanding rate, seen when referrals were only a fifth of hires, onto a future in which referrals fill most vacancies."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "The projection needs the referred hires' outstanding rate to hold up at larger scale; if it fell sharply, for example to 15 per cent or below, the overall share would not rise, so the argument assumes no great decline."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

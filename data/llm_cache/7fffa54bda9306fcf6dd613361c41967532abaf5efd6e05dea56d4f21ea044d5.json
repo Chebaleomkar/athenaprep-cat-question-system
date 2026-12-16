@@ -1,0 +1,64 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.031009400000000003,
+  "duration_seconds": 9.922,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.49,
+      "C": 0.01,
+      "D": 0.49
+    },
+    "other_defensible_options": [
+      "D"
+    ],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "Aarav and Gita are both at ends and Gita is to the right of Aarav, so Aarav is in chair 1 and Gita in chair 7."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Exactly one person sits between Aarav (chair 1) and Bela, so Bela is in chair 3."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          1
+        ],
+        "text": "Esha is next to Bela, so Esha is in chair 2 or chair 4."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "If Esha is in chair 2, chairs 4, 5, 6 hold Farhan and the Dev-Charu block. Farhan cannot be in chair 6 next to Gita, so Farhan is in 4, Dev in 5 and Charu in 6. This is valid and puts Farhan in chair 4."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "If Esha is in chair 4, chairs 2, 5, 6 remain. The Dev-Charu block must take 5 and 6, and Farhan takes 2. This also satisfies every clue and puts Esha in chair 4, so the data do not fix a unique occupant."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

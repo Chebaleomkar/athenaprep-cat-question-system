@@ -1,0 +1,58 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.030429400000000002,
+  "duration_seconds": 10.531,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.005,
+      "C": 0.005,
+      "D": 0.985
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "Farhan is before Chirag and Chirag is before Aarav, so Aarav is in slot 3 or later; since he is not in slot 6, he is in slot 3, 4 or 5."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Aarav and Bhavna are three slots apart, so (Aarav, Bhavna) is (3,6), (4,1) or (5,2)."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          1
+        ],
+        "text": "If Aarav is 5 and Bhavna is 2, slots 1, 3, 4, 6 remain; Eshwar-Divya must take 3-4, forcing Chirag into 6, after Aarav. This case is impossible."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          1
+        ],
+        "text": "If Aarav is 3 and Bhavna is 6, Farhan is 1 and Chirag is 2, with Eshwar 4 and Divya 5; Aarav is immediately after Chirag."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          1
+        ],
+        "text": "If Aarav is 4 and Bhavna is 1, Farhan is 2 and Chirag is 3, with Eshwar 5 and Divya 6; Aarav is again immediately after Chirag."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

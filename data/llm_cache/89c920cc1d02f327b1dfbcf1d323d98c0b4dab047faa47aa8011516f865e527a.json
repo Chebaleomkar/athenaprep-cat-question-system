@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017483799999999997,
+  "duration_seconds": 6.11,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nsolutions = []\nfor a, b, c, d, e, g in permutations(range(1, 7)):\n    if abs(c - d) != 1:\n        continue\n    if abs(a - g) != 3:  # exactly two interviews between\n        continue\n    if not (e > c and e > d):\n        continue\n    if not b < a:\n        continue\n    if e == 6:\n        continue\n    solutions.append({\"A\": a, \"B\": b, \"C\": c, \"D\": d, \"E\": e, \"G\": g})\n\noptions = {\"A\": 2, \"B\": 4, \"C\": 5, \"D\": 6}\nvalid = [k for k, v in options.items()\n         if solutions and all(s[\"A\"] == v for s in solutions)]\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 720 assignments of the six candidates to slots 1-6 and keep those satisfying all five conditions. An option is valid only if Aarav's slot equals that option's slot in every consistent arrangement; solution_count is the number of consistent arrangements."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

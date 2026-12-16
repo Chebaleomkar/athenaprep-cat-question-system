@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0780172,
+  "duration_seconds": 36.312,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "Using silt to strengthen or raise an earthen bund sounds natural for tank maintenance, but the passage never says it. It mentions silt only as manure. The student fills the gap from outside knowledge.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The passage does say seepage from the tank fed the wells, and that after the state takeover the silt \"stayed where it was\". The student joins the two. The silt stayed because of neglect, not because it helped seepage, and under village care it was removed every summer.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The engineers claimed a tank \"silted up within a few decades\". The student treats this as the village routine for removing silt. The passage says villagers dug it out every summer, and the engineers' claim concerned the tank's lifespan.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "It was dug out each summer and spread on the fields as manure.",
+      "B": "It was used each year to raise the height of the earthen bund.",
+      "C": "It was left in the bed because it helped water to seep into the wells.",
+      "D": "It was removed only after a few decades, once the tank had stopped holding water."
+    },
+    "passage_or_set_context": "For centuries, the dry plains of southern India were dotted with small reservoirs known as tanks. A tank was little more than an earthen bund thrown across a gentle slope, so that the monsoon runoff gathered behind it instead of running off to the sea. Thousands were built, often in chains, so that the surplus from one tank spilled into the next. Engineers of the nineteenth century, trained to admire the great canal systems of the north, regarded them as primitive and wasteful. A tank lost a good part of its water to evaporation, silted up within a few decades, and irrigated only a few hundred acres.\n\nThe engineers had counted what was easy to count. What they missed was that a tank did more than water the fields below its bund. The water that seeped from it fed the wells of the surrounding villages, which kept yielding in months when no rain had fallen. The silt that settled in the bed was dug out each summer and spread on the fields as manure, so the work of maintenance was also a work of fertilising. And the upkeep itself was organised by the villagers: each household owed labour for repairing the bund and clearing the channels, and a watchman, often chosen from the village, opened and closed the sluices in turn for each farmer's plot.\n\nWhen the state took over the tanks, this arrangement did not survive. Repair became the business of a distant department, and households that had once owed labour now waited for officials who seldom came. Channels clogged, bunds breached, and the silt stayed where it was. Meanwhile, the farmers who could afford it dug tube wells, which drew on the very groundwater that tanks had once replenished. Water tables fell, and with them the case for the neglected tanks seemed to fall as well, a conclusion that had the sequence of events backwards.\n\nRecent revival projects suggest as much. Where villages have been given back responsibility for desilting and for sharing water, tanks have filled again and nearby wells have recovered. The lesson is not that old technology is always superior, but that a structure cannot be judged apart from the social routine that kept it working.",
+    "solving_time_seconds": 60,
+    "stem": "According to the passage, what was done with the silt that collected in the bed of a tank when villagers maintained it?",
+    "step_by_step_solution": [
+      "The question asks what villagers did with the silt from the tank bed, so look for the sentence on silt and maintenance.",
+      "The second paragraph says: \"The silt that settled in the bed was dug out each summer and spread on the fields as manure, so the work of maintenance was also a work of fertilising.\"",
+      "This matches option A almost word for word.",
+      "B adds a use for the silt, raising the bund, that the passage never mentions. C and D use other parts of the passage, which are the seepage into wells and the engineers' complaint about silting, and neither describes what villagers did with the silt.",
+      "Hence, the answer is option A: It was dug out each summer and spread on the fields as manure."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

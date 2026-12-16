@@ -1,0 +1,54 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0256734,
+  "duration_seconds": 7.672,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [
+      "The trouble with shift work, then, lies less in the number of hours slept than in the hours at which sleep is attempted.",
+      "A long Sunday lie-in may restore some of the lost hours, yet it also shifts her clock again",
+      "the body keeps time by light, and its rhythms do not obey the rota"
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.97
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "cause and effect",
+        "depends_on": [],
+        "text": "The body clock follows light rather than the rota, so a night worker's daytime sleep is shorter and shallower because it is attempted at the wrong hours."
+      },
+      {
+        "concept": "author's qualification",
+        "depends_on": [],
+        "text": "A long lie-in on days off restores only some lost hours and shifts the clock again, so catching up is not a full remedy."
+      },
+      {
+        "concept": "main idea",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "The main point is that the harm lies chiefly in the timing of sleep rather than its quantity, and days off cannot fully repair it."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [
+          1
+        ],
+        "text": "The option that lost sleep can never be recovered and health damage is inevitable overstates the passage, which grants partial recovery and does not claim inevitable health damage."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

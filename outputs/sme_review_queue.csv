@@ -1,0 +1,8 @@
+﻿question_id,queue,reason,correct_key,ambiguous_yes_no,true_difficulty,decision_approve_edit_reject,reviewer_notes
+Q01,AUDIT,All checks passed,,,,,
+Q03,SME_REVIEW_REQUIRED,"stage 4 FAIL: Target Easy, measured Medium: about 73% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: The LCM method is obvious at once: numbers have the form 24k+4, and 24k+4 < 220 gives k = 0 to 8, so 9 values. The only risks are boundary slips, which the options target: missing 4 itself (8) or including 220 (10). Most serious aspirants would avoid these, though some will lose the mark to carelessness. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",,,,,
+Q06,AUDIT,All checks passed,,,,,
+V02,AUDIT,All checks passed,,,,,
+D04,SME_REVIEW_REQUIRED,Weak explanation: 2.8 of 4,,,,,
+D05,AUDIT,All checks passed,,,,,
+D06,AUDIT,All checks passed,,,,,

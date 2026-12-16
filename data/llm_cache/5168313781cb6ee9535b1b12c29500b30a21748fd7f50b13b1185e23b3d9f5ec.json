@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0359134,
+  "duration_seconds": 14.766,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [
+      "making the course compulsory for all members would raise the earnings of most of them",
+      "the share reporting a rise is far higher among completers than among non-attenders"
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.6,
+      "C": 0.37,
+      "D": 0.02
+    },
+    "other_defensible_options": [
+      "C"
+    ],
+    "steps": [
+      {
+        "concept": "scope of claim",
+        "depends_on": [],
+        "text": "The evidence covers only members who volunteered for the course, while the conclusion predicts higher earnings for most of all 400 members if it is compulsory."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "The 280 non-attenders are the majority, so the prediction needs the benefit seen among volunteers to carry over broadly to those who chose not to attend. If it did not, the conclusion would lose its support."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          1
+        ],
+        "text": "The option that completers were no more motivated is tempting because it addresses self-selection, but it is stronger than needed: completers could be somewhat more motivated and the course could still raise most members' earnings."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

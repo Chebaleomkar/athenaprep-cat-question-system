@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.03986629999999999,
+  "duration_seconds": 18.0,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds the number owning both (130 + 90 − 180 = 40) and stops, without subtracting it from the 90 two-wheeler owners.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student ignores the 20 households with neither vehicle and takes the union as 200. Then both = 130 + 90 − 200 = 20, and 90 − 20 = 70.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student computes the correct overlap of 40 but reads the question the wrong way round. They find households with a car but not a two-wheeler (130 − 40 = 90) instead of the two-wheeler-only group.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "40",
+      "B": "70",
+      "C": "90",
+      "D": "50"
+    },
+    "passage_or_set_context": "A housing society has 200 households. The society's records show the following about vehicle ownership.\n\n1. 130 households own a car.\n2. 90 households own a two-wheeler.\n3. 20 households own neither a car nor a two-wheeler.",
+    "solving_time_seconds": 60,
+    "stem": "How many of the 200 households own a two-wheeler but not a car?",
+    "step_by_step_solution": [
+      "Households owning at least one of the two vehicles = 200 − 20 = 180.",
+      "Households owning both = 130 + 90 − 180 = 40.",
+      "Households owning a two-wheeler but not a car = 90 − 40 = 50. (Check: car only = 130 − 40 = 90, and 90 + 40 + 50 + 20 = 200.)",
+      "Hence, the answer is option D: 50."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

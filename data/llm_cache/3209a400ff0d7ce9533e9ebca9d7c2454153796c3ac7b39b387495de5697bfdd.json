@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.015608,
+  "duration_seconds": 5.75,
+  "output": {
+    "code": "import json\nfrom sympy import symbols, Rational, Eq, solve\n\nc = symbols('c')\nmarked = c * Rational(140, 100)\ndiscount = marked * Rational(25, 100)\nselling = marked - discount\ncosts = [s for s in solve(Eq(selling - c, 600), c) if s > 0]\ndiscounts = {discount.subs(c, s) for s in costs}\n\noptions = {\"A\": 4200, \"B\": 3000, \"C\": 12600, \"D\": 1400}\nvalid = []\nif len(discounts) == 1:\n    answer = next(iter(discounts))\n    valid = [k for k, v in options.items() if answer == v]\n\nprint(json.dumps({\"solution_count\": len(discounts), \"valid_options\": valid}))\n",
+    "plan": "Let the cost price be c, so marked price is 7c/5 and selling price is 3/4 of that. Solve selling price minus cost = 600 exactly for c, compute the discount as 1/4 of the marked price, and compare each option's value with it independently."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

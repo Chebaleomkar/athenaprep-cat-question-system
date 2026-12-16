@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0609986,
+  "duration_seconds": 23.453,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student sees that the paragraph criticises loan counts and pushes it to 'meaningless' and 'entire'. The paragraph says the worth lies 'partly' in the use of the room, so loans may still count for something.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student takes the loan-count verdict, 'would count as a failure', as the paragraph's own conclusion. The paragraph offers that verdict only to show that the measure is inadequate.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student moves from the value of one reading room to a ranking of small-town rooms above large lending libraries. The paragraph makes no such comparison.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Loan figures capture only part of a library's value, as a busy small-town reading room where few borrow books shows.",
+      "B": "Loan figures are meaningless for judging any library, since its entire value lies in how its rooms are used.",
+      "C": "A small-town reading room is a failed library, because most of its visitors come and borrow nothing at all.",
+      "D": "Small-town reading rooms are more valuable than large lending libraries, because they serve the whole community."
+    },
+    "passage_or_set_context": "A library is usually judged by the number of books it lends. By that measure the reading room of a small town in Kerala would count as a failure, for most of its visitors borrow nothing. Retired clerks come to read the morning papers, schoolchildren come because their homes are crowded, and a stranger waiting for a bus comes for the shade. The loan register records none of this, yet the room is plainly in daily use and valued by the town. A library's worth lies partly in the use made of its room, which a count of loans cannot capture.",
+    "solving_time_seconds": 45,
+    "stem": "Which of the following best summarises the paragraph?",
+    "step_by_step_solution": [
+      "Find the claim and its illustration. The claim is in the last sentence: 'A library's worth lies partly in the use made of its room, which a count of loans cannot capture.' The illustration is the Kerala reading room, busy with visitors who borrow nothing.",
+      "Option A keeps both: loan figures capture only part of the value, and the reading room shows this. It adds nothing else.",
+      "Option B turns 'partly' into 'entire' and 'cannot capture' into 'meaningless for any library'. The paragraph never says loans count for nothing, so B overstates.",
+      "Option C accepts the loan-count verdict that the paragraph questions. The paragraph calls the room 'plainly in daily use and valued', so C contradicts it.",
+      "Option D compares small-town rooms with large lending libraries, a comparison the paragraph never makes.",
+      "Hence, the answer is option A: Loan figures capture only part of a library's value, as a busy small-town reading room where few borrow books shows."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

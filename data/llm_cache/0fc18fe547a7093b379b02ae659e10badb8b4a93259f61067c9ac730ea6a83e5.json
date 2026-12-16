@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027425399999999996,
+  "duration_seconds": 9.594,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.98,
+      "B": 0.01,
+      "C": 0.005,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "route enumeration",
+        "depends_on": [],
+        "text": "Four-road routes starting H-A are A-D-G-K, A-E-D-K, A-E-F-K and A-E-G-K. Exactly one of D and G appears in A-E-D-K and A-E-G-K, giving 2 routes."
+      },
+      {
+        "concept": "route enumeration",
+        "depends_on": [],
+        "text": "Four-road routes starting H-B are B-E-D-K, B-E-F-K, B-E-G-K and B-F-G-K. All except B-E-F-K contain exactly one of D and G, giving 3 routes."
+      },
+      {
+        "concept": "route enumeration",
+        "depends_on": [],
+        "text": "The only four-road route starting H-C is C-F-G-K, which contains G but not D, giving 1 route."
+      },
+      {
+        "concept": "addition principle",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "The cases by first town are disjoint, so the total is 2 + 3 + 1 = 6."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

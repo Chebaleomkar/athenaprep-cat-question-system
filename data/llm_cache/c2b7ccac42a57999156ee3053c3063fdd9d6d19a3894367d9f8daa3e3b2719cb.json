@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018103799999999996,
+  "duration_seconds": 5.875,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\npeople = [\"Arjun\", \"Bhavna\", \"Chirag\", \"Divya\", \"Eshwar\", \"Fatima\"]\nsolutions = []\nfor perm in permutations(range(1, 7)):\n    pos = dict(zip(people, perm))\n    a, b, c, d, e = (pos[p] for p in people[:5])\n    if a not in (1, 6):\n        continue\n    if abs(a - b) != 2:\n        continue\n    if c != d + 1:\n        continue\n    if not e < b:\n        continue\n    if abs(c - b) != 1:\n        continue\n    solutions.append(pos)\n\noptions = {\"A\": \"Fatima\", \"B\": \"Arjun\", \"C\": \"Divya\", \"D\": \"Eshwar\"}\nvalid = [k for k, name in options.items()\n         if solutions and all(s[name] == 1 for s in solutions)]\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 720 seatings of the six people and keep those satisfying all five conditions. An option is valid only if the named person sits in chair 1 in every consistent seating, with at least one seating existing."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

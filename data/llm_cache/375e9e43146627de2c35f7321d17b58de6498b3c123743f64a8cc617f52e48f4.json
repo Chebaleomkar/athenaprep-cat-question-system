@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018424,
+  "duration_seconds": 9.75,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\nimport sympy as sp\n\nx = sp.symbols('x')\na, b, c = 2, -7, 4\n\n# Direct computation from the roots (with multiplicity)\nroots = []\nfor r, m in sp.roots(sp.Poly(a*x**2 + b*x + c, x)).items():\n    roots.extend([r] * m)\np, q = roots\ndirect = sp.nsimplify(sp.radsimp(sp.simplify(1/p**2 + 1/q**2)))\n\n# Cross-check using Vieta's formulas\ns = Fraction(-b, a)\nt = Fraction(c, a)\nvieta = (s*s - 2*t) / (t*t)\nvalue = sp.Rational(vieta.numerator, vieta.denominator)\nassert sp.simplify(direct - value) == 0\n\noptions = {\n    \"A\": sp.Rational(65, 16),\n    \"B\": sp.Rational(49, 16),\n    \"C\": sp.Rational(33, 16),\n    \"D\": sp.Rational(33, 4),\n}\n\nvalid = [k for k in sorted(options) if options[k] == value]\nprint(json.dumps({\"solution_count\": 1, \"valid_options\": valid}))\n",
+    "plan": "Solve the quadratic exactly with sympy, compute 1/p^2 + 1/q^2 from the roots, and cross-check it with Vieta's formulas in exact fractions. Each option's value is then compared independently with the derived exact value."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

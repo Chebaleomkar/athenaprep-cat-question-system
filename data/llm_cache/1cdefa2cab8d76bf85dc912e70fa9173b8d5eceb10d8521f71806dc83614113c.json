@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0251318,
+  "duration_seconds": 5.718,
+  "output": {
+    "reason": "The passages make different arguments: A says haats survive because of non-trade services such as credit and news, while B says haggling is useful where goods vary and dealing is repeated, but not elsewhere. A asks for the main point and B asks for an inference applying B's specific conditions to a changed market, so A's solution would not answer B.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

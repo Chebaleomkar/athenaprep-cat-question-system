@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.053351800000000005,
+  "duration_seconds": 20.094,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student takes the slant height 15 cm as the height in (1/3)πr²h. This gives (1/3)π × 81 × 15 = 405π. The small cone is then taken as 405π/27 = 15π, so the frustum is 405π − 15π = 390π.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses the linear ratio 1/3 as if it were the volume ratio. The small cone is taken as 324π/3 = 108π, so the frustum is 324π − 108π = 216π.",
+        "option": "C"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses the square of the ratio (1/9), which is the area ratio, for volumes. The small cone is taken as 324π/9 = 36π, so the frustum is 324π − 36π = 288π.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "390π cubic cm",
+      "B": "312π cubic cm",
+      "C": "216π cubic cm",
+      "D": "288π cubic cm"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "A sector of a circle of radius 15 cm and central angle 216° is cut out of a metal sheet and its straight edges are joined, without overlap, to form a hollow right circular cone. The cone is then filled with wax to make it solid. A plane parallel to the base cuts this solid cone at a point on its axis 4 cm from the apex, and the smaller cone above the plane is removed. What is the volume of the remaining frustum?",
+    "step_by_step_solution": [
+      "The arc length of the sector is (216/360) × 2π × 15 = 18π cm. This becomes the circumference of the cone's base.",
+      "So 2πr = 18π, which gives a base radius r = 9 cm. The slant height is the sector radius, 15 cm.",
+      "The height of the cone is √(15² − 9²) = √144 = 12 cm.",
+      "The volume of the full cone is (1/3)π × 9² × 12 = 324π cubic cm.",
+      "The cutting plane is 4 cm from the apex, so the small cone has height 4 cm. The ratio of heights is 4/12 = 1/3, so the small cone is similar to the full cone with ratio 1/3.",
+      "Volumes of similar solids are in the ratio of the cubes of the lengths, so the small cone's volume is 324π × (1/27) = 12π cubic cm.",
+      "The frustum has volume 324π − 12π = 312π cubic cm.",
+      "Hence, the answer is option B: 312π cubic cm."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

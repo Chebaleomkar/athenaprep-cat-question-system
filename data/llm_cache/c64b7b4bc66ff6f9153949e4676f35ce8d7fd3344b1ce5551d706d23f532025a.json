@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022293,
+  "duration_seconds": 8.734,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 72,
+    "reason": "Four outside-facers with no two adjacent forces strict alternation, so Arjun, Esha, Charu and Gauri face the centre. Placing Bhavna on either side of Arjun fixes Deepak, Farhan, Gauri and then Harsh on Arjun's other side. Clue 8 rules out one mirror image, leaving Harsh immediately clockwise of Arjun. The only real hurdles are spotting the alternation and keeping the clockwise direction right. With just two short cases and 3-5 minutes available, most serious aspirants should get it, though some will slip on orientation or pick Bhavna."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

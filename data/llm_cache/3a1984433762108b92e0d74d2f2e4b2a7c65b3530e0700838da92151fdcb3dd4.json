@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.012375800000000001,
+  "duration_seconds": 4.828,
+  "output": {
+    "reason": "The passage and the question are word-for-word identical, so the same reasoning (repeated bleaching leaves too little time for regrowth) answers both. Only the answer options differ, and B's percentage options look like a data-entry error because they don't fit the question.",
+    "same_problem": true
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

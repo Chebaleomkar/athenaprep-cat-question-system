@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0222398,
+  "duration_seconds": 9.312,
+  "output": {
+    "reason": "Both are six-slot ordering puzzles with one pair separated by exactly two talks, but the other clues differ: A uses a Monday/Wednesday/Friday restriction and a Chemistry-Astronomy-Design chain, while B uses an immediately-after block and a fixed last slot. The case analysis and the deduction differ (A leaves several arrangements with Design always on Saturday, B gives one full arrangement), so repeating A's solution would not answer B.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027765,
+  "duration_seconds": 13.172,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 42,
+    "reason": "The answer is 5 (B). The total is 16 points, so three teams cannot all reach 6, which makes 6 look like the natural answer. But a team on 5 must have one win and both draws. The two teams it drew with then have one draw each and play a decisive match, so at most one of them can reach 5 or more. A team on 4 can fail, for example with totals of 7, 4, 4, 1. The setup is short and familiar, but the sum-only bound leads to the trap option 6, and rejecting it needs a structural check of where the draws fall. Many aspirants will stop at 6."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

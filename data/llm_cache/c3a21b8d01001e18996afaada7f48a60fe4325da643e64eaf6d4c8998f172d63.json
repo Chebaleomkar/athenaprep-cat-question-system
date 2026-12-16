@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0352678,
+  "duration_seconds": 13.172,
+  "output": {
+    "code": "import json\nfrom itertools import permutations, combinations\n\n# Seats 0..7 are numbered clockwise; Arjun is fixed at seat 0 (rotations are equivalent).\nN = 8\nothers = [\"Bhavna\", \"Charu\", \"Deepak\", \"Esha\", \"Farhan\", \"Gauri\", \"Harsh\"]\n\n\ndef adjacent(a, b):\n    return (a - b) % N in (1, N - 1)\n\n\ndef opposite(a, b):\n    return (a - b) % N == N // 2\n\n\n# Facing patterns: sets of seats facing outside (conditions 1 and 2)\npatterns = []\nfor combo in combinations(range(N), 4):\n    out = set(combo)\n    if 0 in out:\n        continue\n    if all((s + 1) % N not in out and (s - 1) % N not in out for s in out):\n        patterns.append(out)\n\nsolutions = []\nfor perm in permutations(range(1, N)):\n    pos = dict(zip(others, perm))\n    pos[\"Arjun\"] = 0\n    if not opposite(pos[\"Esha\"], pos[\"Arjun\"]):\n        continue\n    if not (adjacent(pos[\"Bhavna\"], pos[\"Arjun\"]) and adjacent(pos[\"Bhavna\"], pos[\"Charu\"])):\n        continue\n    if not adjacent(pos[\"Farhan\"], pos[\"Esha\"]):\n        continue\n    if not opposite(pos[\"Deepak\"], pos[\"Bhavna\"]):\n        continue\n    if pos[\"Harsh\"] == (pos[\"Arjun\"] - 1) % N:\n        continue\n    for out in patterns:\n        if (pos[\"Gauri\"] in out) == (pos[\"Charu\"] in out):\n            solutions.append(pos)\n\noptions = {\"A\": \"Bhavna\", \"B\": \"Gauri\", \"C\": \"Harsh\", \"D\": \"Farhan\"}\nvalid = [\n    k for k, name in options.items()\n    if solutions and all(p[name] == (p[\"Arjun\"] + 1) % N for p in solutions)\n]\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Fix Arjun at seat 0 with seats numbered clockwise, then enumerate every facing pattern and every seating of the other seven friends that satisfies all eight conditions. An option is valid only if the named person is in seat 1 (immediately clockwise of Arjun) in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

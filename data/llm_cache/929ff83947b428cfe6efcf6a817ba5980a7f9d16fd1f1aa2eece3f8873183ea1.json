@@ -1,0 +1,37 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0180694,
+  "duration_seconds": 7.109,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.003,
+      "C": 0.99,
+      "D": 0.004
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "complement of a set",
+        "depends_on": [],
+        "text": "People who drink at least one of the two drinks = 160 - 17 = 143."
+      },
+      {
+        "concept": "two-set Venn diagram",
+        "depends_on": [
+          0
+        ],
+        "text": "Tea but not coffee = (at least one) - (coffee drinkers) = 143 - 88 = 55."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

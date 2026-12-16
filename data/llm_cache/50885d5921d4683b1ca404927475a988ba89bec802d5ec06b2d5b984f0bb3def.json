@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019736999999999998,
+  "duration_seconds": 8.312,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 74,
+    "reason": "Four-road routes have the form H-x-y-z-K, so direct enumeration works at once. There are only 9 such routes: ADG, AED, AEF, AEG, BED, BEF, BEG, BFG, CFG. Removing ADG (both D and G) and AEF, BEF (neither) leaves 6, option B. The network is small and acyclic, and the listing fits well within the time limit. The only risks are missing a route or misreading 'exactly one' as 'at least one', which gives the distractor 7, or ignoring the condition, which gives 9."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

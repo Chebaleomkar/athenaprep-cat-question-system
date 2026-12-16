@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0513869,
+  "duration_seconds": 23.313,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student computes 360 ÷ 36 = 10 and forgets to add the ring at 6:00 am, which the question says to count. This gives 10.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student wrongly takes the combined interval as 12 + 18 = 30 minutes. Then 360 ÷ 30 = 12 gives 12, which does not match the true joint rings.",
+        "option": "C"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student only uses the 18-minute bell, and 360 ÷ 18 = 20. This ignores the 12-minute bell, so it does not use the LCM.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "20"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 60,
+    "stem": "Two temple bells ring together at exactly 6:00 am. After that, one bell rings every 12 minutes and the other rings every 18 minutes. Counting the ring at 6:00 am and any ring at exactly 12:00 noon, how many times do the two bells ring together between 6:00 am and 12:00 noon?",
+    "step_by_step_solution": [
+      "The bells ring together at times that are multiples of both 12 and 18 minutes after 6:00 am, that is, at multiples of LCM(12, 18).",
+      "LCM(12, 18) = 36, so they ring together every 36 minutes after 6:00 am.",
+      "From 6:00 am to 12:00 noon is 6 hours = 360 minutes.",
+      "The joint rings occur at 0, 36, 72, ..., 360 minutes. These are 36k for k = 0, 1, ..., 10, because 360 ÷ 36 = 10.",
+      "The ring at 6:00 am (k = 0) is included, so the count is 10 + 1 = 11. The ring at 12:00 noon (k = 10) is already one of these 11.",
+      "Hence, the answer is option B: 11."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

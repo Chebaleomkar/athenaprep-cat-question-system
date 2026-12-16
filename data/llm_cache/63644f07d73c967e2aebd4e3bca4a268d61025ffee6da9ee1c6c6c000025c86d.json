@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0780529,
+  "duration_seconds": 38.094,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "It is attractive because it would make the referral advantage more plausible, so it seems to support the argument. But it is not required. Referrals could produce more outstanding hires even if referrers were average performers. It also does nothing about scaling up.",
+        "option": "A"
+      },
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student reads 'outstanding performers' as needing lasting performance. The conclusion rests on the appraisal measure already used for both groups, so persistence in the second appraisal is not required. Negating B leaves the first-appraisal comparison intact.",
+        "option": "B"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student is drawn to the fact that referrals look cheaper, which makes the recommendation sound sensible. But the conclusion is about the share of outstanding employees, not about cost. If advertising were cheaper, the claim about quality would be unaffected.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Employees who made referrals were, on average, rated more highly in their own appraisals than employees who did not.",
+      "B": "Referred hires rated outstanding in their first appraisal were usually rated outstanding again in their second.",
+      "C": "Relying on referrals for many more vacancies would not greatly lower the share of referred hires rated outstanding.",
+      "D": "Filling a vacancy through an advertisement cost Meridian more per hire than filling it through a referral."
+    },
+    "passage_or_set_context": "Over six years, Meridian Components hired 400 people through employee referrals and 1,600 through advertised openings. In their first annual appraisals, 30 per cent of the referred hires were rated outstanding, against 15 per cent of the advertised hires. The head of HR concludes that if Meridian fills most of its future vacancies through referrals, a larger share of its new employees will be outstanding performers than at present.",
+    "solving_time_seconds": 120,
+    "stem": "Which of the following is an assumption on which the head of HR's conclusion depends?",
+    "step_by_step_solution": [
+      "The evidence is a rate observed in a small, past group: 30 per cent of 400 referred hires, who made up only a fifth of all hires. The conclusion is about a future in which referrals fill most vacancies.",
+      "Identify the gap. The 30 per cent figure is an average over the referrals employees chose to make. Those referrals may have come from the few candidates that employees knew to be very strong.",
+      "If referrals had to supply several times as many hires, employees would have to refer weaker candidates, and the rate could fall towards or below 15 per cent. The conclusion would then fail.",
+      "So the argument needs the rate to hold when referrals are scaled up. This is option C. Negation test: if the share of outstanding referred hires would fall sharply, the conclusion collapses. So C is required.",
+      "Option A would help explain the 30 per cent, but the negation test shows it is not required. Referred hires could outperform even if referrers were ordinary performers.",
+      "Option B concerns later appraisals, and option D concerns cost. Neither is needed for the claim that a larger share of new hires would be outstanding.",
+      "Hence, the answer is option C: Relying on referrals for many more vacancies would not greatly lower the share of referred hires rated outstanding."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

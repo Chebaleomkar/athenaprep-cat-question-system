@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0281934,
+  "duration_seconds": 9.75,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.003,
+      "C": 0.99,
+      "D": 0.004
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "elimination",
+        "depends_on": [],
+        "text": "Slot 6 cannot be Emmanuel (clue 5), Chetan or Devika (both before Emmanuel), or Brinda (before Aarav), so it is held by Aarav or Gauri."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Exactly two interviews lie between Aarav and Gauri, so with one of them in slot 6 the other is in slot 3."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "The free slots are 1, 2, 4 and 5. Chetan and Devika are consecutive, so they take 1-2 or 4-5; 4-5 would force Emmanuel into slot 6, so they take slots 1 and 2."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Brinda must then be in slot 4 or 5. As she is before Aarav, Aarav cannot be in slot 3 and so is in slot 6."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

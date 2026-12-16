@@ -1,0 +1,58 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0348774,
+  "duration_seconds": 12.031,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.985,
+      "C": 0.005,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "alternating arrangement",
+        "depends_on": [],
+        "text": "No two outside-facing people can be adjacent, and there are four of them in eight seats, so directions alternate. With Arjun at seat 0 facing the centre, even seats face the centre and odd seats face outside (seats numbered clockwise)."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [],
+        "text": "Esha is opposite Arjun at seat 4. Bhavna is next to Arjun with Charu beyond her, so Bhavna and Charu are at seats 1 and 2, or at seats 7 and 6."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Deepak is opposite Bhavna, so he takes one seat beside Esha and Farhan takes the other. The seats left for Gauri and Harsh are the other seat next to Arjun and the seat opposite Charu."
+      },
+      {
+        "concept": "facing direction",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "Charu is in an even seat and faces the centre, so Gauri also faces the centre and must take the remaining even seat, opposite Charu. Harsh therefore sits next to Arjun, on the side away from Bhavna."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          3
+        ],
+        "text": "Harsh is not immediately anticlockwise of Arjun, so he is immediately clockwise of Arjun, with Bhavna on the anticlockwise side."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016217000000000002,
+  "duration_seconds": 6.688,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 86,
+    "reason": "This is a small shortest-path problem with only a handful of sensible routes to list. D-Q-P-R-M = 4+1+5+6 = 16, against D-P-R-M = 17 and D-Q-S-M = 19. The one trap is missing the detour through Q to reach P (5 km instead of 6 km direct), which leads to option B. With 3-5 minutes available and 16 as the smallest option, most serious aspirants would check for it and find the route."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

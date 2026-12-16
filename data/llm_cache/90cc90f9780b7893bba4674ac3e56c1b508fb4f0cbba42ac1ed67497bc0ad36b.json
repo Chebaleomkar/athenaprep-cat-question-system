@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.023167800000000002,
+  "duration_seconds": 6.328,
+  "output": {
+    "code": "import json\n\nTOTAL, HINDU, TIMES, NEITHER = 150, 92, 70, 24\n\nsolutions = []\nfor both in range(0, min(HINDU, TIMES) + 1):\n    only_h = HINDU - both\n    only_t = TIMES - both\n    if only_h + only_t + both + NEITHER == TOTAL:\n        solutions.append((only_h, only_t, both, NEITHER))\n\noptions = {\"A\": 36, \"B\": 90, \"C\": 126, \"D\": 138}\nvalid = [k for k, v in options.items()\n         if solutions and all(s[0] + s[1] == v for s in solutions)]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate every possible number of families subscribing to both newspapers and keep the splits (only Hindu, only Times, both, neither) that satisfy all the stated totals. Compute the exactly-one count in each consistent split, then mark an option valid only if its value equals that count in every consistent split."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

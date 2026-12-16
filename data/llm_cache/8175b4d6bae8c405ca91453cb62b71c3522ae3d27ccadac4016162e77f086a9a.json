@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0968125,
+  "duration_seconds": 36.672,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student sees that state takeover was followed by decline and lifts the lesson from these tanks to every shared resource under public ownership. The passage treats one regional case and warns against blaming the state simply, so it supports no general rule.",
+        "option": "A"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student notices the sentence about few, distant engineers and makes it the main cause. That fact is in the passage, but the explanation it actually develops is that the duty-to-water tie was cut and no villager had a reason to notice faults. 'Mainly' is not supported.",
+        "option": "B"
+      },
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student carries the idea of neglected duties back to the old system and attributes earlier failures to idleness. The passage ties those failures to famine years, and it explicitly denies that idleness explains the later abandonment.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "The decline of the tanks shows that public ownership of a shared resource weakens the care that local users take of it.",
+      "B": "The tanks declined mainly because the engineers appointed by the administration were too few and posted too far away.",
+      "C": "Under the old arrangement a family's access to water gave it a reason to see the tank kept in repair, and that reason ended when the labour duty was abolished.",
+      "D": "The tanks that failed before the nineteenth century did so because villagers had grown idle about their labour duties."
+    },
+    "passage_or_set_context": "In the dry districts of southern Tamil Nadu, villages once depended on tanks that caught the monsoon run-off. Upkeep was not the work of any department. Each village set aside a share of the harvest to pay the neerkatti, who opened and shut the sluices, and every landholding family owed days of labour to clear silt from the tank bed before the rains. These were not acts of charity. The duties were attached to land, and a family that neglected them risked losing its turn at the water.\n\nIn the nineteenth century the revenue administration took the tanks into its own care. The reasoning was orderly: a tank is public property, so its repair should be paid from public funds, and compulsory village labour was condemned as forced work. Engineers were appointed and estimates drawn up. Yet the engineers were few and posted far away, and within a generation many tanks were silting up.\n\nIt would be too easy to say that the state destroyed what custom had preserved. Some tanks had failed under the old arrangement as well, in famine years when families had no grain to spare for the neerkatti. Nor were the officials wrong to dislike forced labour.\n\nStill, the officials misjudged something. They saw the labour duty only as a burden laid on the village, when it was also what tied a household's claim on the water to the condition of the tank. Once the duty was abolished, that tie was cut, and no one in the village had a reason to notice when a sluice began to leak. The tanks were not abandoned because villagers had grown idle. They had simply become nobody's business except that of a distant engineer.",
+    "solving_time_seconds": 110,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "Identify the task: find the statement that follows from combining the first and last paragraphs, without being stated in so many words.",
+      "Paragraph 1 says: 'The duties were attached to land, and a family that neglected them risked losing its turn at the water.' So the labour duty and access to water were linked.",
+      "Paragraph 4 says: 'Once the duty was abolished, that tie was cut, and no one in the village had a reason to notice when a sluice began to leak.' Combined with the first paragraph, this means the old duty gave households a reason to care for the tank, and abolition removed it. This is C.",
+      "Test A: the passage discusses one set of tanks in one region and cautions that 'It would be too easy to say that the state destroyed what custom had preserved.' A turns this single case into a general claim about public ownership of any shared resource, so it goes beyond the passage.",
+      "Test B: the passage does say 'the engineers were few and posted far away', but it locates the deeper cause in the loss of the tie between water claim and tank condition. The word 'mainly' gives the engineers' numbers a weight the passage does not assign.",
+      "Test D: the passage says earlier failures came 'in famine years when families had no grain to spare for the neerkatti', which is a matter of scarcity, not idleness. It also says 'The tanks were not abandoned because villagers had grown idle.'",
+      "Hence, the answer is option C: Under the old arrangement a family's access to water gave it a reason to see the tank kept in repair, and that reason ended when the labour duty was abolished."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

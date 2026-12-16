@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0229358,
+  "duration_seconds": 9.234,
+  "output": {
+    "code": "import json\nfrom sympy import symbols, linsolve, Rational\n\nPQ, PR, QS, QT, RS, RT, SU, TU = syms = symbols(\"PQ PR QS QT RS RT SU TU\")\n\nequations = [\n    PQ + PR - 100,      # inflow at P\n    PQ - QS - QT,       # junction Q\n    PR - RS - RT,       # junction R\n    QS + RS - SU,       # junction S\n    QT + RT - TU,       # junction T\n    SU + TU - 100,      # outflow at U\n    PQ - 60,\n    QS - 25,\n    SU - 55,\n]\n\noptions = {\"A\": Rational(10), \"B\": Rational(15), \"C\": Rational(30), \"D\": Rational(35)}\n\nsolutions = []\nfor sol in linsolve(equations, list(syms)):\n    if any(v.free_symbols for v in sol):\n        raise ValueError(\"Flows are not uniquely determined\")\n    # water flows one way only, so no flow may be negative\n    if all(v >= 0 for v in sol):\n        solutions.append(dict(zip(syms, sol)))\n\nvalid = []\nfor letter, value in options.items():\n    if solutions and all(s[RT] == value for s in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Set up the flow-conservation equations at P, Q, R, S, T and U with the given pipe flows, and solve the linear system exactly with sympy. Check that the solution is unique and that all flows are non-negative (one-way pipes), then compare each option separately with the derived R to T flow."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

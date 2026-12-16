@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017856999999999998,
+  "duration_seconds": 7.578,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 62,
+    "reason": "Conditions (i) and (ii) combine to N ≡ 29 (mod 36), found quickly by listing 5, 17, 29. This gives 25 three-digit values (101 to 965). Removing the multiples of 7 (245, 497, 749) leaves 22, option A. The method is standard CRT plus AP counting, but it takes several linked steps. The non-coprime moduli, the endpoint count and the final exclusion allow slips, and options 25, 23 and 3 catch partial or miscounted work."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

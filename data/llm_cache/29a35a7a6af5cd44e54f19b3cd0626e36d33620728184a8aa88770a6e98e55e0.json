@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0109638,
+  "duration_seconds": 6.0,
+  "output": {
+    "reason": "A nets a filling rate against an emptying rate (1/6 - 1/9) to find a time, while B uses inverse proportion of men and days (10×15 = 6×25) and subtracts to find additional workers. The methods and the quantities asked for are different.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

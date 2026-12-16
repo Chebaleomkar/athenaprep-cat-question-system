@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0223358,
+  "duration_seconds": 8.625,
+  "output": {
+    "reason": "Both use the net-work-per-cycle idea, but in A the drain takes its own turn in a three-hour rotation, while in B it runs continuously alongside two alternating filling pipes. B therefore needs net rates for each hour (1/4 and 1/24) and for the final partial hour, so repeating A's solution with new numbers would give a wrong answer.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

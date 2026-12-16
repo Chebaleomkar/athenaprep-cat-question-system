@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019414,
+  "duration_seconds": 5.0,
+  "output": {
+    "clarity": 4,
+    "comment": "All figures check out (340 selected in total, 160 from Patna and Kochi, 47.06%), and each note reproduces its option exactly. The weakest point is step 4: it names the correct base, but the solution never states a reusable rule, such as why percentages on different bases must be turned into counts before they are combined. Step 1 makes that conversion without giving the reason.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 4,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

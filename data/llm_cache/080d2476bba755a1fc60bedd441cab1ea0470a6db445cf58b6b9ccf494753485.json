@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.06357009999999999,
+  "duration_seconds": 28.047,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student finds k = −8 and α² + β² = 32 correctly. They then write α⁴ + β⁴ = (α² + β²)² + 2(αβ)², with the wrong sign on the last term. This gives 1024 + 128 = 1152.",
+        "option": "B"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student moves terms across the equals sign wrongly and gets k = +8 from 64 − 12k = −20k. Then α² + β² = 16 − 16 = 0 and α⁴ + β⁴ = 0 − 2(64) = −128. They do not notice that k = 8 gives non-real roots.",
+        "option": "C"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student gets k = −8 but then writes α² + β² = (α + β)² + 2αβ = 16 − 16 = 0. They then add 2(αβ)² with the wrong sign as well, which gives 0 + 128 = 128.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "896",
+      "B": "1152",
+      "C": "−128",
+      "D": "128"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "The equation x² − 4x + k = 0 has real roots α and β, where k ≠ 0. It is given that α²/β + β²/α = −20. What is the value of α⁴ + β⁴?",
+    "step_by_step_solution": [
+      "From x² − 4x + k = 0, the sum of the roots is α + β = 4 and the product is αβ = k.",
+      "Combine the fractions: α²/β + β²/α = (α³ + β³)/(αβ).",
+      "Use α³ + β³ = (α + β)³ − 3αβ(α + β) = 64 − 12k.",
+      "So (64 − 12k)/k = −20, which gives 64 − 12k = −20k and 8k = −64, so k = −8.",
+      "Check that the roots are real: the discriminant is 16 − 4(−8) = 48 > 0, so they are real.",
+      "Now αβ = −8, so α² + β² = (α + β)² − 2αβ = 16 + 16 = 32.",
+      "Then α⁴ + β⁴ = (α² + β²)² − 2(αβ)² = 1024 − 2(64) = 1024 − 128 = 896.",
+      "Hence, the answer is option A: 896."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0701065,
+  "duration_seconds": 34.953,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts only the cases with a negative t-root (a = −10 to −7). They miss the repeated-root case a = 3, where t = 3 is a double positive root and x = ±3 still gives exactly two roots. This gives 4.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student also counts a = −6, treating t = 0 as giving two roots ±0. In fact x = 0 is a single root, so a = −6 gives 1 root. This gives 4 + 1 + 1 = 6.",
+        "option": "C"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student includes a = −6 and also a = −2, where D = 0 is taken to mean a valid double root. The double root t = −2 is negative, so |x| = −2 has no solution. This gives 5 + 1 + 1 = 7.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 240,
+    "stem": "For an integer a with −10 ≤ a ≤ 10, consider the equation x² − 2a|x| + (a + 6) = 0 in the real variable x. For how many such values of a does the equation have exactly two distinct real roots?",
+    "step_by_step_solution": [
+      "Put t = |x| ≥ 0. The equation becomes t² − 2at + (a + 6) = 0. Each positive t gives two values of x (±t), t = 0 gives one value of x, and a negative t gives none.",
+      "The discriminant is 4a² − 4(a + 6) = 4(a² − a − 6) = 4(a − 3)(a + 2). The sum of the t-roots is 2a and the product is a + 6.",
+      "Case a < −6: the product is negative, so one t-root is positive and one is negative. This gives exactly 2 real roots in x. The integers are a = −10, −9, −8, −7, which is 4 values.",
+      "Case a = −6: the t-roots satisfy t² + 12t = 0, so t = 0 or t = −12. Only x = 0 works, which is 1 root. This case is rejected.",
+      "Case −6 < a < −2: D > 0, the product is positive and the sum is negative, so both t-roots are negative. There are 0 real roots.",
+      "Case a = −2: D = 0 and the double root is t = −2. There are 0 real roots. For −2 < a < 3, D < 0, so there are also 0 real roots.",
+      "Case a = 3: D = 0 and the double root is t = 3 > 0. Then x = ±3, which is exactly 2 distinct real roots. This case is accepted.",
+      "Case a > 3: D > 0 and the sum and product are both positive, so there are two distinct positive t-roots. This gives 4 real roots, which is rejected.",
+      "The valid values are a = −10, −9, −8, −7 and a = 3, which is 5 values. Hence, the answer is option B: 5."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

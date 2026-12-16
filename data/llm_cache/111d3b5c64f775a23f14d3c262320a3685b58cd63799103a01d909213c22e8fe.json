@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.012969000000000001,
+  "duration_seconds": 5.0,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 93,
+    "reason": "This is a direct two-set Venn problem. The union is 150 - 24 = 126, the overlap is 92 + 70 - 126 = 36, and exactly one is 126 - 36 = 90. The method is obvious at once and takes three short arithmetic steps. The only risk is stopping early at 36 (both) or 126 (at least one), which are offered as options, but few serious aspirants would do so."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

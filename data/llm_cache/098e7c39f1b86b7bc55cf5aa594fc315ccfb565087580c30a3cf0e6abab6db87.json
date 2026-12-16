@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1015869,
+  "duration_seconds": 47.703,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The first half is correct, because the author does grant much of what the saying claims. The student stops there and assumes that the concession must lead to doubt about translations. The author says the opposite: 'A good translation... makes a new one', and FitzGerald's version has 'outlived many faithful versions'.",
+        "option": "B"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student seizes on the Kabir argument, in which the original also changes over time, and turns it into a total rejection. The author says 'I accept most of this' and calls the pessimists 'useful all the same', so 'any truth' is far too strong.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student reads only the closing paragraph, where the saying is called a warning that keeps the translator modest. The question asks for the author's attitude to the saying as a whole. The author engages seriously with its truth, accepting its premises and arguing against its conclusion, so 'indifferent to its truth' is wrong.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Willing to grant much of what it says, but unwilling to accept that translation is therefore a failure",
+      "B": "Willing to grant much of what it says, and so doubtful that a translation can be a real poem",
+      "C": "Unwilling to grant it any truth, since the originals of old poems have changed over time too",
+      "D": "Appreciative of it chiefly as a caution to translators, and otherwise indifferent to its truth"
+    },
+    "passage_or_set_context": "'Poetry is what is lost in translation.' Few remarks about literature are repeated so often, or by so many people who have never tried to translate anything. It is easy to see why it has lasted. A couplet of Ghalib turns on a pun that English cannot match, and a line of Tukaram rides on the beat of the Marathi abhang, which English stress cannot reproduce. The translator can deliver the sense, and sense is the least of what a poem has. What remains, the argument goes, is a paraphrase with line breaks.\n\nI accept most of this. Sound, rhyme and allusion do not travel, and anyone who says otherwise has not tried to carry them. But the conclusion does not follow, because it assumes that the poem sits complete in its original language and that translation can only subtract from it. No reader today hears Kabir as his first listeners did. Idioms have shifted, allusions have gone stale, and the instruments that accompanied the verse have fallen silent. We read the original through footnotes and educated guesses, yet we do not say that poetry is lost between the fifteenth century and the twenty-first. Change across time is called reading; change across languages is called betrayal. The difference is one of degree, and only the degree is easier to see.\n\nNor is loss the whole account. A good translation does not restore the old poem; it makes a new one that stands in some relation to it. Many readers know Omar Khayyam only through FitzGerald, who took liberties that no scholar would forgive and produced a poem that has outlived many faithful versions.\n\nThe pessimists are useful all the same. They keep the translator modest, and they remind us that no version will be final. A reader who takes the saying as a warning will read translations better. One who takes it as a verdict will not read them at all.",
+    "solving_time_seconds": 150,
+    "stem": "Which of the following best describes the author's attitude towards the saying that poetry is what is lost in translation?",
+    "step_by_step_solution": [
+      "The first paragraph reports the saying and the argument behind it: sound and wordplay cannot be carried over, so what remains is 'a paraphrase with line breaks'. This is the view the author reports. It is not yet the author's own view.",
+      "The second paragraph opens with a concession: 'I accept most of this.' The author agrees that 'Sound, rhyme and allusion do not travel'. So the author's attitude is not one of rejection.",
+      "The author then departs from the view: 'But the conclusion does not follow, because it assumes that the poem sits complete in its original language and that translation can only subtract from it.' The author accepts the premises but refuses the verdict that translation fails.",
+      "The third paragraph goes further: 'A good translation does not restore the old poem; it makes a new one that stands in some relation to it.' The FitzGerald example shows that a translation can succeed as a poem. This rules out any doubt about whether translations can be poems.",
+      "The last paragraph keeps both halves of the stance. The pessimists are 'useful all the same', but the saying is wrong when 'taken as a verdict'. The author partly agrees with the saying and rejects its conclusion.",
+      "Option B keeps the concession but reverses the conclusion, which the Omar Khayyam example contradicts. Option C is too strong, because 'I accept most of this' contradicts 'unwilling to grant it any truth'. Option D narrows the attitude to the last paragraph, but the author cares a good deal about whether the saying is true.",
+      "Hence, the answer is option A: Willing to grant much of what it says, but unwilling to accept that translation is therefore a failure."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

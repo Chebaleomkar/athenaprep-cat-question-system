@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.014661,
+  "duration_seconds": 5.453,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 90,
+    "reason": "This is a standard same-selling-price result: equal 20% profit and loss gives a loss of (20/10)^2 = 4%. Direct working is also short: the costs are 2000 and 3000, total 5000 against sales of 4800, a loss of 4%. The only traps are 'neither profit nor loss' and dividing by the selling price (4 1/6%), and both are well known to serious aspirants."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

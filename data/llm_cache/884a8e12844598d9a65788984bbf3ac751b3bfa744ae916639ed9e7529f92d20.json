@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017831999999999997,
+  "duration_seconds": 7.828,
+  "output": {
+    "code": "import json\n\nmatches = [n for n in range(100, 1000)\n           if n % 12 == 5 and n % 8 == 1 and n % 5 != 0]\nanswer = len(matches)\n\noptions = {\"A\": 37, \"B\": 30, \"C\": 7, \"D\": 31}\nvalid = [k for k in sorted(options) if options[k] == answer]\n\n# The asked quantity is a single directly computed count.\nprint(json.dumps({\"solution_count\": 1, \"valid_options\": valid}))\n",
+    "plan": "Enumerate every three-digit integer, keep those with remainder 5 mod 12, remainder 1 mod 8 and not divisible by 5, and count them. Each option's value is then compared independently with that count. The asked quantity is a single count, so solution_count is 1."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

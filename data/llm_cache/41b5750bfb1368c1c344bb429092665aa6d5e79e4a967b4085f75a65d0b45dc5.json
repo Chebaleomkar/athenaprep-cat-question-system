@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016484,
+  "duration_seconds": 8.641,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\nmasons = 12\ntotal_days = 20\nworked_days = 8\nremoved = 4\n\ntotal_work = Fraction(masons * total_days)\ndone = Fraction(masons * worked_days)\nleft = total_work - done\nremaining_masons = masons - removed\n\n# Linear equation remaining_masons * x = left has a single solution\nsolutions = set()\nif remaining_masons > 0 and left >= 0:\n    solutions.add(left / remaining_masons)\n\noptions = {\"A\": Fraction(8), \"B\": Fraction(18), \"C\": Fraction(22), \"D\": Fraction(26)}\n\nvalid = []\nfor letter in sorted(options):\n    x = options[letter]\n    if x in solutions and done + remaining_masons * x == total_work:\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Compute total work as 12*20 mason-days, subtract the 12*8 mason-days done, and divide the remainder by the 8 remaining masons using exact fractions. Each option's value is then tested independently by checking that its days times 8 masons exactly completes the remaining work."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

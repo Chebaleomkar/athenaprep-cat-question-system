@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.025735800000000003,
+  "duration_seconds": 9.953,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nN = 7\nothers = [\"Lakshman\", \"Mohan\", \"Nandini\", \"Omkar\", \"Pooja\", \"Rohit\"]\noptions = {\"A\": \"Pooja\", \"B\": \"Mohan\", \"C\": \"Rohit\", \"D\": \"Lakshman\"}\n\n\ndef gap(a, b):\n    d = (a - b) % N\n    return min(d, N - d)\n\n\n# Seats are numbered clockwise as seen from above; Kavya is fixed at seat 0.\nsolutions = []\nfor perm in permutations(range(1, N)):\n    pos = dict(zip(others, perm))\n    pos[\"Kavya\"] = 0\n    if gap(pos[\"Lakshman\"], pos[\"Kavya\"]) != 2:\n        continue\n    if gap(pos[\"Nandini\"], pos[\"Lakshman\"]) != 1:\n        continue\n    if gap(pos[\"Omkar\"], pos[\"Nandini\"]) != 1:\n        continue\n    if (pos[\"Mohan\"] - pos[\"Nandini\"]) % N != 2:\n        continue\n    if gap(pos[\"Mohan\"], pos[\"Kavya\"]) == 1:\n        continue\n    solutions.append(pos)\n\nvalid = []\nfor letter in sorted(options):\n    name = options[letter]\n    if solutions and all(s[name] == (s[\"Kavya\"] - 1) % N for s in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Fix Kavya at seat 0, number the seats clockwise as seen from above, and enumerate all 720 placements of the other six, keeping those that satisfy all five conditions. An option is valid only if the named person sits in seat 6 (immediately anticlockwise of Kavya) in every consistent arrangement. solution_count is the number of consistent arrangements, with rotations treated as identical."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

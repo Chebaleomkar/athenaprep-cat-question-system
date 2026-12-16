@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0109958,
+  "duration_seconds": 5.578,
+  "output": {
+    "reason": "A counts integers satisfying a sum-of-absolute-values inequality through piecewise or distance analysis, while B counts integers in a range with a common remainder using the LCM of 6 and 8. The methods and reasoning are entirely different; only the 'how many integers' phrasing is shared.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

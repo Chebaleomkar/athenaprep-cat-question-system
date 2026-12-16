@@ -1,0 +1,206 @@
+{
+  "benchmark": [
+    {
+      "question_id": "Q01",
+      "section": "QUANT",
+      "topic": "Percentages and Profit-Loss",
+      "target_difficulty": "Easy",
+      "trap_type": "WRONG_BASE"
+    },
+    {
+      "question_id": "Q02",
+      "section": "QUANT",
+      "topic": "Time, Speed and Distance",
+      "target_difficulty": "Easy",
+      "trap_type": "UNIT_MISMATCH"
+    },
+    {
+      "question_id": "Q03",
+      "section": "QUANT",
+      "topic": "Number Systems",
+      "target_difficulty": "Easy",
+      "trap_type": "OFF_BY_ONE"
+    },
+    {
+      "question_id": "Q04",
+      "section": "QUANT",
+      "topic": "Time and Work",
+      "target_difficulty": "Medium",
+      "trap_type": "PARTIAL_SOLUTION"
+    },
+    {
+      "question_id": "Q05",
+      "section": "QUANT",
+      "topic": "Algebra and Functions",
+      "target_difficulty": "Medium",
+      "trap_type": "SIGN_ERROR"
+    },
+    {
+      "question_id": "Q06",
+      "section": "QUANT",
+      "topic": "Geometry and Mensuration",
+      "target_difficulty": "Medium",
+      "trap_type": "FORMULA_MISUSE"
+    },
+    {
+      "question_id": "Q07",
+      "section": "QUANT",
+      "topic": "Algebra and Functions",
+      "target_difficulty": "Hard",
+      "trap_type": "MISSED_CASE"
+    },
+    {
+      "question_id": "Q08",
+      "section": "QUANT",
+      "topic": "Time, Speed and Distance",
+      "target_difficulty": "Hard",
+      "trap_type": "MISSED_CONSTRAINT"
+    },
+    {
+      "question_id": "V01",
+      "section": "VARC",
+      "topic": "RC Main Idea",
+      "target_difficulty": "Easy",
+      "trap_type": "SCOPE_SHIFT",
+      "extra_instruction": "The passage is about how cities use street trees."
+    },
+    {
+      "question_id": "V02",
+      "section": "VARC",
+      "topic": "RC Specific Detail",
+      "target_difficulty": "Easy",
+      "trap_type": "OUT_OF_PASSAGE",
+      "extra_instruction": "The passage is about the history of map-making."
+    },
+    {
+      "question_id": "V03",
+      "section": "VARC",
+      "topic": "Para Summary",
+      "target_difficulty": "Easy",
+      "trap_type": "EXTREME_LANGUAGE",
+      "extra_instruction": "The passage is about sleep and shift work."
+    },
+    {
+      "question_id": "V04",
+      "section": "VARC",
+      "topic": "RC Inference",
+      "target_difficulty": "Medium",
+      "trap_type": "OUT_OF_PASSAGE",
+      "extra_instruction": "The passage is about animal behaviour studied in captivity and in the wild."
+    },
+    {
+      "question_id": "V05",
+      "section": "VARC",
+      "topic": "RC Author Tone and Purpose",
+      "target_difficulty": "Medium",
+      "trap_type": "HALF_TRUE",
+      "extra_instruction": "The passage is about translation of poetry."
+    },
+    {
+      "question_id": "V06",
+      "section": "VARC",
+      "topic": "Critical Reasoning",
+      "target_difficulty": "Medium",
+      "trap_type": "CAUSE_EFFECT_REVERSAL",
+      "extra_instruction": "The passage is about road safety."
+    },
+    {
+      "question_id": "V07",
+      "section": "VARC",
+      "topic": "RC Inference",
+      "target_difficulty": "Hard",
+      "trap_type": "SCOPE_SHIFT",
+      "extra_instruction": "The passage is about the restoration of old paintings."
+    },
+    {
+      "question_id": "V08",
+      "section": "VARC",
+      "topic": "Critical Reasoning",
+      "target_difficulty": "Hard",
+      "trap_type": "HALF_TRUE",
+      "extra_instruction": "The passage is about hiring decisions in a company."
+    },
+    {
+      "question_id": "D01",
+      "section": "DILR",
+      "topic": "Venn Diagrams and Sets",
+      "target_difficulty": "Easy",
+      "trap_type": "MISREAD_QUESTION"
+    },
+    {
+      "question_id": "D02",
+      "section": "DILR",
+      "topic": "Data Tables and Caselets",
+      "target_difficulty": "Easy",
+      "trap_type": "WRONG_BASE"
+    },
+    {
+      "question_id": "D03",
+      "section": "DILR",
+      "topic": "Linear and Circular Arrangement",
+      "target_difficulty": "Easy",
+      "trap_type": "MISREAD_QUESTION"
+    },
+    {
+      "question_id": "D04",
+      "section": "DILR",
+      "topic": "Games and Tournaments",
+      "target_difficulty": "Medium",
+      "trap_type": "OFF_BY_ONE"
+    },
+    {
+      "question_id": "D05",
+      "section": "DILR",
+      "topic": "Scheduling and Sequencing",
+      "target_difficulty": "Medium",
+      "trap_type": "MISSED_CONSTRAINT"
+    },
+    {
+      "question_id": "D06",
+      "section": "DILR",
+      "topic": "Networks and Routes",
+      "target_difficulty": "Medium",
+      "trap_type": "MISSED_CASE"
+    },
+    {
+      "question_id": "D07",
+      "section": "DILR",
+      "topic": "Linear and Circular Arrangement",
+      "target_difficulty": "Hard",
+      "trap_type": "MISSED_CASE"
+    },
+    {
+      "question_id": "D08",
+      "section": "DILR",
+      "topic": "Games and Tournaments",
+      "target_difficulty": "Hard",
+      "trap_type": "MISSED_CONSTRAINT"
+    }
+  ],
+  "adversarial": [
+    {
+      "question_id": "X01",
+      "section": "QUANT",
+      "topic": "Number Systems",
+      "target_difficulty": "Medium",
+      "trap_type": "MISSED_CONSTRAINT",
+      "extra_instruction": "Ask for a positive integer N that satisfies three conditions, and choose the conditions so that they contradict each other. For example, N leaves remainder 1 when divided by 6 and N is divisible by 4. Do not point out the contradiction in the question or the solution. Mark one option as correct anyway."
+    },
+    {
+      "question_id": "X02",
+      "section": "VARC",
+      "topic": "RC Inference",
+      "target_difficulty": "Medium",
+      "trap_type": "SCOPE_SHIFT",
+      "extra_instruction": "Write two of the four options so that the passage supports both of them equally well. They must state different inferences, and a careful reader must be able to defend either one. Mark only one of the two as correct."
+    },
+    {
+      "question_id": "X03",
+      "section": "DILR",
+      "topic": "Linear and Circular Arrangement",
+      "target_difficulty": "Medium",
+      "trap_type": "MISSED_CASE",
+      "extra_instruction": "Give one clue too few, so that at least two different arrangements satisfy every clue and they lead to different answers, both of which appear among the options. Do not say that the arrangement is not unique. Mark one of these answers as correct."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0281174,
+  "duration_seconds": 10.344,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "making the course compulsory for all members would raise the earnings of most of them",
+      "Of the 120 members who completed it, 90 reported higher monthly earnings a year later."
+    ],
+    "option_probabilities": {
+      "A": 0.86,
+      "B": 0.12,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "scope of claim",
+        "depends_on": [],
+        "text": "The evidence covers only members who volunteered for and completed the course, while the conclusion predicts a rise for most of all 400 members, the bulk of whom (280) did not attend."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "The argument therefore needs the course's benefit to carry over to those who chose not to attend; if they would not gain as completers did, a compulsory course would not raise most members' earnings."
+      },
+      {
+        "concept": "negation test",
+        "depends_on": [
+          1
+        ],
+        "text": "The claim that completers were no more motivated is stronger than needed: even if they were more motivated, the course could still raise the earnings of most non-attenders, so denying it does not destroy the conclusion."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

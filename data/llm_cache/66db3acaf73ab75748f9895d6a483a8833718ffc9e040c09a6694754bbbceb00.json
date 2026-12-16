@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.026431800000000005,
+  "duration_seconds": 12.375,
+  "output": {
+    "code": "import json\nfrom itertools import combinations, product\n\nteams = \"ABCDEF\"\npoints = {\"A\": 8, \"B\": 6, \"C\": 6, \"D\": 6, \"E\": 4, \"F\": 0}\nmatches = list(combinations(teams, 2))\n\nsolutions = []\nfor bits in product((0, 1), repeat=len(matches)):\n    beat = {t: set() for t in teams}\n    for (x, y), b in zip(matches, bits):\n        if b:\n            beat[x].add(y)\n        else:\n            beat[y].add(x)\n    if any(2 * len(beat[t]) != points[t] for t in teams):\n        continue\n    # Condition 1\n    if not (\"C\" in beat[\"B\"] and \"D\" in beat[\"C\"] and \"B\" in beat[\"D\"]):\n        continue\n    # Condition 2\n    if \"A\" in beat[\"E\"]:\n        continue\n    # Condition 3: the single team that beat A had lost to D\n    winners_over_a = [t for t in teams if \"A\" in beat[t]]\n    if len(winners_over_a) != 1 or winners_over_a[0] not in beat[\"D\"]:\n        continue\n    solutions.append(beat)\n\noptions = {\n    \"A\": {\"A\", \"F\"},\n    \"B\": {\"B\", \"F\"},\n    \"C\": {\"C\", \"F\"},\n    \"D\": {\"B\"},\n}\n\nvalid = [k for k, s in options.items()\n         if solutions and all(sol[\"E\"] == s for sol in solutions)]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 2^15 win/loss outcomes of the 15 matches and keep those that match the points table and all three extra conditions. For each option, compare its stated set of teams with the exact set E beat, and mark it valid only if they are equal in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

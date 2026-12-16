@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0207758,
+  "duration_seconds": 7.781,
+  "output": {
+    "reason": "Both are linear seating puzzles with an end-position case split, but the clues and deductions differ: A fixes Anil and Bina, then rules out Chitra at the right end through the Esha/Farid order and end restriction. B rules out Aarav at the right end through Bhavna and Charu's spacing, then places Gauri and finds chair 6 by eliminating Farhan, with Dinesh's seat left undetermined, so A's solution cannot simply be repeated.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.015853000000000003,
+  "duration_seconds": 6.421,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 83,
+    "reason": "This is a standard causal weakener. The stem points to the comparison group by saying boys received no bicycles, and option A supplies the matching 13-point rise among them, which directly suggests a common cause. B is limited to 'some' girls, C concerns usage patterns and is the only mildly tempting distractor, and D compares levels, not change. Most serious aspirants would pick A quickly."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,53 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.11311109999999999,
+  "duration_seconds": 60.859,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student builds a table such as 7, 4, 4, 1 and sees that 4 points can finish second. They answer for what is possible rather than what is certain. Since the two 4-point teams are level, the draw of lots can put one of them third.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student uses the total of 16 points and finds that three teams cannot all have 6, but that three teams could have 5, 5, 5 and 1. They never check that this needs 6 draw-slots, while exactly two draws give only 4. They also skip the case (5, 5, 6, 0). They reject 5 and answer 6.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student ignores that exactly two matches were drawn and uses the usual cases with any number of draws. There, 5, 5, 5, 0 and 6, 6, 6, 0 are possible, so 7 is the first total that is safe. The fixed two-draw condition rules out the 5-point cases.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "passage_or_set_context": "Four teams, Lions, Marlins, Natives and Orcas, play a single round-robin tournament in which each team plays every other team exactly once, so there are 6 matches. A win earns 3 points, a draw earns 1 point to each team and a loss earns 0. The two teams with the most points qualify for the next round. Teams level on points are separated by a draw of lots. A team that is level on points with others must therefore be treated as possibly ranked below them.\n\nIt is known that exactly two of the six matches ended in draws. Which matches were drawn, and who won the other four, is not known.",
+    "solving_time_seconds": 300,
+    "stem": "What is the smallest number of points with which a team is certain to qualify, whatever the results of the individual matches (consistent with exactly two draws) and whatever the outcome of any draw of lots?",
+    "step_by_step_solution": [
+      "Each decisive match gives out 3 points and each drawn match gives out 2 points. With exactly 2 draws and 4 decisive matches, the total points are 4 × 3 + 2 × 2 = 16.",
+      "A team with x points is certain to qualify only if it is impossible for two other teams to have x points or more. If two others could reach x, the team could be ranked third or lower in the draw of lots.",
+      "Each team plays 3 matches, so the possible totals are 0, 1, 2, 3, 4, 5, 6, 7 and 9. A total of 5 can only be 1 win + 2 draws + 0 losses, and 6 can only be 2 wins + 1 loss.",
+      "Test x = 6. Three teams with at least 6 points need at least 18 points, which is more than 16. So 6 is safe.",
+      "Test x = 5. Three teams with at least 5 points have at least 15 points, leaving at most 1 for the fourth team. The only splits of 16 are (5, 5, 5, 1) and (5, 5, 6, 0). Any larger total fails, since for example 5 + 5 + 7 = 17 is already more than 16.",
+      "Case (5, 5, 5, 1): each 5-point team has exactly 2 draws, which needs 6 draw-slots (a draw uses one slot for each of its two teams). Two draws give only 4 draw-slots in total, so this case is impossible.",
+      "Case (5, 5, 6, 0): the 6-point team and the 0-point team have no draws. Each 5-point team needs 2 draws, but its only possible draw partner is the other 5-point team, and they play only once. So this case is impossible too.",
+      "Hence 5 points always guarantees a top-two place. Now test 4 points with an example that has exactly 2 draws. Lions beat Marlins and Orcas and draw with Natives. Marlins beat Natives and draw with Orcas. Natives beat Orcas. The points are Lions 7, Marlins 4, Natives 4 and Orcas 1, a total of 16, and the draws are Lions–Natives and Marlins–Orcas.",
+      "Marlins and Natives are level on 4 points for second place, and the draw of lots could put either one third. So 4 points is not a guarantee, and the smallest guaranteed total is 5.",
+      "Hence, the answer is option B: 5."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

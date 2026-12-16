@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019518,
+  "duration_seconds": 5.89,
+  "output": {
+    "clarity": 4,
+    "comment": "The key 72 is correct and fully proved by 80 − 8, and all three option notes reproduce their values exactly. The weakest point is teaching value: steps 3 and 6 use the multiplication of independent exponent choices and the subtraction of the complement without saying why these methods apply. The reason for choosing \"total minus squares\" over direct counting of non-squares is only implied.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 4,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

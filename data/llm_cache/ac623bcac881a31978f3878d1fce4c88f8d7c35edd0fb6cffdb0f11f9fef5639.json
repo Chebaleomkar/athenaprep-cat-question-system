@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018233,
+  "duration_seconds": 4.86,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 95,
+    "reason": "This is a direct detail-retrieval question. The fourth paragraph states almost verbatim that a steady compass bearing appears as a straight line, which matches option A. B is never mentioned, C contradicts the passage's point about distortion, and D belongs to the medieval mappa mundi. No inference is needed and no distractor is close."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020443799999999998,
+  "duration_seconds": 7.5,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\ndata = {\n    \"Pune\": (80, 72),\n    \"Nagpur\": (60, 57),\n    \"Indore\": (50, 44),\n    \"Surat\": (110, 91),\n}\n\nconsistent = all(actual < target for target, actual in data.values())\ntotal_target = sum(t for t, a in data.values())\ntotal_actual = sum(a for t, a in data.values())\nshortfall_pct = Fraction(total_target - total_actual, total_target) * 100\n\noptions = {\n    \"A\": Fraction(\"11.07\"),\n    \"B\": Fraction(\"13.64\"),\n    \"C\": Fraction(\"17.27\"),\n    \"D\": Fraction(\"12.00\"),\n}\n\n# Options are quoted to two decimals, so allow only rounding error\ntol = Fraction(5, 1000)\nvalid = []\nif consistent:\n    for letter, value in options.items():\n        if abs(value - shortfall_pct) <= tol:\n            valid.append(letter)\n\nprint(json.dumps({\"solution_count\": 1 if consistent else 0, \"valid_options\": valid}))\n",
+    "plan": "Sum the targets and actual sales of the four branches and compute the exact combined shortfall as a percentage of the combined target using Fractions. Each option is then compared independently with that value, within the half-unit rounding tolerance of two decimal places."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

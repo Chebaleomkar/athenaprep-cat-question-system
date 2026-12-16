@@ -1,0 +1,62 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.029301400000000002,
+  "duration_seconds": 10.063,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.5,
+      "B": 0.5,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "other_defensible_options": [
+      "A"
+    ],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "If Aarav were in chair 7, Bhavna would be in chair 6 and Charu in chair 8, which does not exist. So Aarav is in chair 1 and Bhavna in chair 2."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Charu is two chairs to the right of Bhavna, so Charu is in chair 4."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Gauri is at an end and chair 1 is taken, so Gauri is in chair 7."
+      },
+      {
+        "concept": "elimination",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Farhan cannot be in chair 6 next to Gauri, and Dinesh must be in chair 3 or 5 next to Charu, so Eshan is in chair 6."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          1,
+          3
+        ],
+        "text": "Dinesh and Farhan fill chairs 3 and 5 in either order. Both orders satisfy every clue, so chair 3 can be Dinesh or Farhan and is not uniquely determined."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

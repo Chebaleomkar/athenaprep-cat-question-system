@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.035659800000000005,
+  "duration_seconds": 15.484,
+  "output": {
+    "code": "import json\nfrom itertools import combinations, product\n\nteams = [\"Lions\", \"Marlins\", \"Natives\", \"Orcas\"]\nmatches = list(combinations(range(len(teams)), 2))\n\narrangements = []\nfor res in product((0, 1, 2), repeat=len(matches)):\n    # 0: first team wins, 1: second team wins, 2: draw\n    if res.count(2) != 2:\n        continue\n    pts = [0] * len(teams)\n    for (i, j), r in zip(matches, res):\n        if r == 0:\n            pts[i] += 3\n        elif r == 1:\n            pts[j] += 3\n        else:\n            pts[i] += 1\n            pts[j] += 1\n    arrangements.append(tuple(pts))\n\n# certain[p] is True if every team finishing on p points surely qualifies\ncertain = {}\nfor pts in arrangements:\n    for t, p in enumerate(pts):\n        level_or_above = sum(1 for u, q in enumerate(pts) if u != t and q >= p)\n        safe = level_or_above <= 1\n        certain[p] = certain.get(p, True) and safe\n\nguaranteed = [p for p in certain if certain[p]]\nsmallest = min(guaranteed) if guaranteed else None\n\noptions = {\"A\": 4, \"B\": 5, \"C\": 6, \"D\": 7}\nvalid = [k for k, v in options.items() if smallest is not None and v == smallest]\n\nprint(json.dumps({\"solution_count\": len(arrangements), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 3^6 results of the six matches and keep those with exactly two draws. For each points total, check whether a team with that total always has at most one other team level or above it, so it qualifies even if it loses every draw of lots. An option is valid only if it equals the smallest attainable total that is certain to qualify."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

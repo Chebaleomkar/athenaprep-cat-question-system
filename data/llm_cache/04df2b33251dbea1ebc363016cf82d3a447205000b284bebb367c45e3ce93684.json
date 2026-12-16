@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1777001,
+  "duration_seconds": 98.89,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student overlooks clue 1 and treats points as if draws were possible. With a minimum of 4 points, four teams on p points and two teams on at least 4 points give 4p + 8 ≤ 30, so p ≤ 5.5 and p = 5. This looks reachable when all 15 matches are drawn and every team gets 5 points. But there are no ties, so every total is even and 5 cannot occur.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student overlooks clue 2, that every team has at least 4 points. Without it a distribution of wins such as 3, 3, 3, 3, 2, 1 adds up to 15, and a team on 3 wins (6 points) finishes 4th. With the lowest total at 4 points, the last two teams need at least 2 wins each, so four teams on 3 wins would need 16 wins, which is more than 15.",
+        "option": "C"
+      },
+      {
+        "error_type": "UNIT_MISMATCH",
+        "explanation": "The student finds the correct bound of 2 wins but gives the number of wins instead of the number of points. Each win earns 2 points, so the answer is 4 points.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "2"
+    },
+    "passage_or_set_context": "Six cricket teams (Chennai, Delhi, Kochi, Lucknow, Mumbai and Pune) played a league in which every team played every other team exactly once. A win earns 2 points and a loss earns 0 points. The top three teams in the final table qualify for the semi-finals. If teams are level on points around the qualifying position, net run rate decides who goes through, and this can favour either team.\n\nThe following is known.\n\n1. No match ended in a tie or was abandoned, so every match had a winner.\n2. The lowest points total in the final table was 4.",
+    "solving_time_seconds": 240,
+    "stem": "What is the greatest number of points that a team can have scored in this league and still have failed to qualify for the semi-finals?",
+    "step_by_step_solution": [
+      "There are 6 teams, so 15 matches are played. By clue 1 each match gives exactly one win, so the teams' wins add up to 15 and their points add up to 30. Points are always even, because a team's points equal 2 times its number of wins.",
+      "By clue 2 the lowest total is 4 points. So every team has at least 4 points, which means at least 2 wins.",
+      "Suppose a team with w wins fails to qualify. It finished 4th or lower, so at least three other teams have w or more wins. Net run rate can only separate teams that are level, so it cannot help a team with fewer wins than the others.",
+      "Then at least four teams (the team itself and the three above it) have w or more wins, and the other two teams have at least 2 wins each. This gives 4w + 2 × 2 ≤ 15, so 4w ≤ 11 and w ≤ 2.",
+      "Check w = 3. Four teams with 3 wins give 12 wins, and the other two teams need at least 2 wins each, so the total is at least 16. This is more than 15, so it is impossible. A non-qualifier therefore has at most 2 wins, which is 4 points.",
+      "Show that 4 points is reached. Let the teams be C, D, K (3 wins each in the final table) and L, M, P (2 wins each). Let C beat D, D beat K and K beat C. Let L beat M, M beat P and P beat L.",
+      "In the matches between the two groups, let C beat L and M but lose to P. Let D beat M and P but lose to L. Let K beat P and L but lose to M. Each of C, D and K then has 1 + 2 = 3 wins. Each of L, M and P has 1 + 1 = 2 wins.",
+      "The wins add up to 9 + 6 = 15 and the lowest total is 4 points. So both clues hold, and the three teams on 4 points finish 4th to 6th and do not qualify. The greatest possible number of points of a non-qualifier is 4.",
+      "Hence, the answer is option A: 4."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

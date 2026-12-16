@@ -1,0 +1,45 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027065399999999996,
+  "duration_seconds": 6.844,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [
+      "A rule that cannot be fully met can still discipline conduct, and the discipline is lost if the standard is lowered to what is always achievable.",
+      "It can rank one treatment above another, but it cannot say whether to treat at all."
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.97
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "author's position",
+        "depends_on": [],
+        "text": "The author concedes that strict reversibility is rarely attainable but says dropping the term on those grounds would be a mistake, so the author rejects replacing it with retreatability."
+      },
+      {
+        "concept": "inference from argument",
+        "depends_on": [
+          0
+        ],
+        "text": "The principle's value lies in disciplining the conservator's frame of mind and conduct, so it is worth keeping even when it cannot be fully met."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [],
+        "text": "The principle can rank treatments but cannot say whether to treat at all, since abstention may itself be irreversible; the decision to intervene comes from elsewhere."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

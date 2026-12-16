@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.015333,
+  "duration_seconds": 5.359,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 88,
+    "reason": "The method is obvious at once: selected counts are 120, 100, 60 and 60, totalling 340, and Patna plus Kochi give 160, so 160/340 = 47.06% (D). The arithmetic is light and the options are well separated. The only traps are using applicants as the base (14.55% or 36.36%) or quoting the 40% rate common to both centres, and careful aspirants will mostly avoid these."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

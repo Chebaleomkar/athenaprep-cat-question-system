@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0652464,
+  "duration_seconds": 30.937,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds that 3 full cycles take 6 hours and gives that as the answer. The cistern holds only 21 of 24 units then, and the remaining 3 units in the next hour with P open are left out.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student averages the net rate over a cycle (7/2 = 3.5 units/h) and divides the capacity by it: 24 ÷ 3.5 = 6 6/7 h, about 6 h 51 min. This ignores that the cistern fills during a P hour before the cycle ends, which is why the last stretch is shorter.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student ignores the drain R. Each cycle then adds 8 + 3 = 11 units, so 2 cycles give 22 units in 4 hours. P then needs 2/8 = 0.25 h more, giving 4 h 15 min.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "6 hours",
+      "B": "6 hours 30 minutes",
+      "C": "6 hours 51 minutes (approximately)",
+      "D": "4 hours 15 minutes"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "A cistern can be filled by pipe P alone in 3 hours and by pipe Q alone in 8 hours. A drain pipe R, which stays open all the time, can empty the full cistern in 12 hours. Starting with the cistern empty, P is kept open for the first hour, then closed, and Q is kept open for the next hour, then closed. This alternation (P, Q, P, Q, ...) continues, one hour for each pipe, with R open throughout. After how much time from the start is the cistern full for the first time?",
+    "step_by_step_solution": [
+      "Take the capacity as 24 units (LCM of 3, 8 and 12). P adds 8 units/h, Q adds 3 units/h and R removes 2 units/h.",
+      "In an hour with P open, the net gain is 8 − 2 = 6 units. In an hour with Q open, the net gain is 3 − 2 = 1 unit.",
+      "One 2-hour cycle (P then Q) gives a net gain of 6 + 1 = 7 units.",
+      "After 3 cycles (6 hours) the cistern holds 21 units. It is not yet full, and it was never full earlier because the level only rises.",
+      "The 7th hour has P open, with a net rate of 6 units/h. The remaining 24 − 21 = 3 units need 3/6 = 0.5 hour.",
+      "Total time = 6 + 0.5 = 6.5 hours = 6 hours 30 minutes.",
+      "Hence, the answer is option B: 6 hours 30 minutes."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,53 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.051524,
+  "duration_seconds": 24.688,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts only the k < 0 case (k = −15 to −1), which is 15 values. They miss the repeated root at k = 9, which gives t = 3 and so x = ±3.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student adds k = 0 to the 16 correct values and gets 17. They forget that t = 0 gives only x = 0, so k = 0 yields three roots (0, 6, −6) and not two.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student counts k = 1 to 8, where both roots of t are positive and distinct. That gives four real roots in x, not two, so the student has answered a different question.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "15",
+      "B": "17",
+      "C": "16",
+      "D": "8"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 240,
+    "stem": "For how many integer values of k with −15 ≤ k ≤ 15 does the equation x² − 6|x| + k = 0 have exactly two distinct real roots?",
+    "step_by_step_solution": [
+      "Put t = |x|, so t ≥ 0 and the equation becomes t² − 6t + k = 0.",
+      "Each positive value of t gives two real values of x (t and −t). The value t = 0 gives only one value, x = 0. A negative t gives none.",
+      "The roots of the quadratic in t have sum 6 and product k. The discriminant is 36 − 4k, so real roots need k ≤ 9.",
+      "Case k < 0: the product is negative, so one root is positive and one is negative. Only the positive root is usable, so there are exactly 2 values of x. This holds for k = −15, ..., −1, which is 15 values.",
+      "Case k = 0: t = 0 or t = 6. This gives x = 0, 6, −6, which is 3 roots. So k = 0 is rejected.",
+      "Case 0 < k < 9: both roots of t are positive and distinct, so there are 4 values of x. These k are rejected.",
+      "Case k = 9: the quadratic has the repeated root t = 3, which is positive, so x = 3 and x = −3. This gives exactly 2 distinct roots, so k = 9 is accepted.",
+      "Case k > 9: there are no real t, hence no real x.",
+      "The total is 15 + 1 = 16 values of k.",
+      "Hence, the answer is option C: 16."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

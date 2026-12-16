@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.014053,
+  "duration_seconds": 5.765,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 83,
+    "reason": "The equal remainders immediately give N = 63k + 4, since LCM(7, 9) = 63. For three-digit values, k runs from 2 (130) to 15 (949), giving 14 numbers, option C. This is a standard one-step LCM idea with a short count. The only risk is an off-by-one slip or wrongly including k = 1 (67), which the nearby options 13 and 15 would catch."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

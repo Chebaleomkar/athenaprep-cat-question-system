@@ -1,0 +1,1815 @@
+[
+  {
+    "case_id": "DEF-01",
+    "defect": "wrong_key",
+    "section": "QUANT",
+    "expected_codes": [
+      "WRONG_KEY"
+    ],
+    "found_codes": [
+      "WRONG_KEY"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Program found 1 solution(s); valid options: ['B']. The key is C.",
+        "suggested_option": "B",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Votes from 3 blind solvers: B (18): 3. All chose B (18), but the key is C (22).",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.0036666666666666666,
+          "probability_gap": 0.984,
+          "key_votes": 0.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-05 (text 0.693, template 0.870) is a different problem: A combines two different individual work rates (1/20 and 1/30) and asks for the total time after one person leaves, while B uses identical workers and man-days (12×12 = 8×d) to find only the remaining days. They share the theme of workers leaving partway, but the setup and the solution steps differ. QA-06 (text 0.677, template 0.760) is a different problem: A is a cyclic alternating-pipes problem with an emptying pipe, needing per-cycle net work and a check of the final partial cycle, while B is a man-days problem where the workforce drops partway through. They share only the broad work-rate topic, and A's solution steps would not answer B.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6931236539171851,
+          "structure_score": 0.870055293668391
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 93% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: This is a standard man-days problem: total work is 240, 96 is done in 8 days, and the remaining 144 divided by 8 masons gives 18 days (option B). The method is obvious at once, takes two or three steps of simple arithmetic, and has no real trap beyond reading 'remaining masons' as 8 rather than 4. Solvers used a median of 2 steps, a longest dependency chain of 2 and 1 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 93.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 1.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-02",
+    "defect": "wrong_key",
+    "section": "QUANT",
+    "expected_codes": [
+      "WRONG_KEY"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH",
+      "WRONG_KEY"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key is A.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Votes from 3 blind solvers: C (33/16): 3. All chose C (33/16), but the key is A (65/16).",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.003,
+          "probability_gap": 0.9863333333333333,
+          "key_votes": 0.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-08 (text 0.756, template 0.801) is a different problem: A counts integer values of k for which a composed quadratic equation f(f(x)) = f(x) has four distinct real roots, using fixed points and discriminant conditions. B evaluates a symmetric function of the roots of a given quadratic using Vieta's formulas, so the method and the question asked are different. QA-07 (text 0.673, template 0.775) is a different problem: A counts integers satisfying a sum-of-absolute-values inequality by piecewise/distance analysis, while B uses Vieta's formulas to evaluate a symmetric function of quadratic roots. The methods and the quantities asked for are entirely different. QA-10 (text 0.674, template 0.758) is a different problem: A counts divisors of a factorised number satisfying a remainder condition modulo 8, while B uses the sum and product of quadratic roots to evaluate a symmetric expression. The topics and solution methods are entirely different.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7560063040071214,
+          "structure_score": 0.8007177826944225
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 88% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: Standard Vieta's application: p+q = 7/2, pq = 2, so p^2+q^2 = 49/4 - 4 = 33/4, and dividing by (pq)^2 = 4 gives 33/16 (option C). The method is obvious at once and takes few steps. The only risks are stopping at 33/4 (option D) or forgetting to subtract 2pq (option B), which few serious aspirants would do. Solvers used a median of 3 steps, a longest dependency chain of 3 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 88.0,
+          "steps": 3.0,
+          "depth": 3.0,
+          "concepts": 2.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-03",
+    "defect": "wrong_key",
+    "section": "DILR",
+    "expected_codes": [
+      "WRONG_KEY"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH",
+      "WRONG_KEY"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key is A.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Votes from 3 blind solvers: C (6): 3. All chose C (6), but the key is A (3).",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.0023333333333333335,
+          "probability_gap": 0.9896666666666666,
+          "key_votes": 0.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-06 (text 0.640, template 0.729).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6402077676035132,
+          "structure_score": 0.7293647967764667
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 88% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: There are 15 matches. A decisive match gives 3 points in total and a draw gives 2, so 45 - D = 39 and D = 6. This is a standard, immediately recognisable one-step method with small numbers. The only slips are miscounting the matches or giving the number of decisive games (9), which is offered as an option. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 88.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-04",
+    "defect": "wrong_key",
+    "section": "VARC",
+    "expected_codes": [
+      "WRONG_KEY"
+    ],
+    "found_codes": [
+      "WRONG_KEY"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "WRONG_KEY"
+        ],
+        "evidence": "Votes from 3 blind solvers: B (Private lighthouse owners in England relied on the state for their right to collect payment.): 3. All chose B (Private lighthouse owners in England relied on the state for their right to collect payment.), but the key is D (Private lighthouses in England show that public services can be provided without any help from the state.). 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.015,
+          "probability_gap": 0.9516666666666667,
+          "key_votes": 0.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "VA-03 (text 0.777, template 0.767) is a different problem: The passages make different arguments: A is about Ragusa's plague law acting on observed patterns without support from medical theory, while B is about private lighthouses depending on Crown patents and port toll collection. They share only a generic inference stem, and the reasoning to A's answer does not yield B's answer.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.77660937928159,
+          "structure_score": 0.7674651176283056
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Medium, measured Medium: about 80% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The third paragraph directly supports B: the Crown patent fixed the toll and customs officers commonly collected it in port. A and C have no support in the passage. D is the only real trap, since it matches a popular reading of Coase, but the patent, the customs collection and the closing line about market versus state all contradict it. The passage is short and clear, and the inference is only a small step from the text, so most serious aspirants should get it right. Solvers used a median of 3 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 80.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-05",
+    "defect": "ambiguous",
+    "section": "QUANT",
+    "expected_codes": [
+      "MULTIPLE_VALID_OPTIONS",
+      "AMBIGUOUS"
+    ],
+    "found_codes": [
+      "AMBIGUOUS",
+      "DIFFICULTY_MISMATCH",
+      "MULTIPLE_VALID_OPTIONS"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "MULTIPLE_VALID_OPTIONS"
+        ],
+        "evidence": "Program found 2 solution(s); valid options: ['A', 'D']. More than one option is correct.",
+        "suggested_option": null,
+        "metrics": {
+          "solution_count": 2.0,
+          "valid_option_count": 2.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "AMBIGUOUS"
+        ],
+        "evidence": "Votes from 3 blind solvers: A (28): 3. The top two options are only 0.00 apart in averaged probability (minimum 0.25). 3 solvers found a second defensible option: D (91).",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.5,
+          "probability_gap": 0.0,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-09 (text 0.763, template 0.873) is a different problem: A is solved by taking the LCM of 8, 12 and 15 and finding the largest three-digit multiple plus 3, while B filters two-digit numbers by digit sum, divisibility by 7 and remainder mod 3. The LCM-plus-remainder method of A does not solve B, so they only share the topic of remainders. QA-07 (text 0.737, template 0.756) is a different problem: A counts integers satisfying a sum-of-absolute-values inequality, while B finds a two-digit number from digit-sum and divisibility conditions. The methods and reasoning are entirely different.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7626888398733964,
+          "structure_score": 0.8730634353264054
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 90% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: The item is flawed because it has two correct options. 28 and 91 both have digit sum 10, are multiples of 7, and leave remainder 1 when divided by 3. The remainder condition is redundant, since any number with digit sum 10 leaves remainder 1 mod 3, so it cannot separate A from D. The method itself is trivial: checking the options for divisibility by 7 takes well under a minute. The rating and percentage assume the item is repaired to have one answer, or that both A and D are accepted. With a single key as written, the score would mostly reflect which valid option candidates happened to pick. It should not be used until fixed, for example by adding a condition such as 'the number is odd' (91) or 'the number is even' (28). Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 90.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-06",
+    "defect": "ambiguous",
+    "section": "DILR",
+    "expected_codes": [
+      "MULTIPLE_VALID_OPTIONS",
+      "AMBIGUOUS"
+    ],
+    "found_codes": [
+      "AMBIGUOUS",
+      "DIFFICULTY_MISMATCH",
+      "NO_VALID_OPTION"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "NO_VALID_OPTION"
+        ],
+        "evidence": "Program found 2 solution(s); valid options: none. No option is correct.",
+        "suggested_option": null,
+        "metrics": {
+          "solution_count": 2.0,
+          "valid_option_count": 0.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "AMBIGUOUS"
+        ],
+        "evidence": "Votes from 3 blind solvers: C (Kunal): 3. The top two options are only 0.00 apart in averaged probability (minimum 0.25). 3 solvers found a second defensible option: D (Leela).",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.49666666666666665,
+          "probability_gap": 0.0,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "DI-01 (text 0.637, template 0.839) is a different problem: A is a linear row arrangement solved with fixed chairs, end positions and left/right order, while B is a circular arrangement solved with opposite and clockwise placements. The clues and deduction chain differ, so they share only the generic seating-puzzle type.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6369786715400648,
+          "structure_score": 0.8390505697927692
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Hard: about 48% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: The item is flawed: it has no unique answer. Going clockwise with Gopal at seat 1, Irfan is at 2, Hema at 4 and Jyoti at 5, leaving seats 3 and 6 for Kunal and Leela. Those seats are opposite each other, so the 'not next to each other' clue is always satisfied and adds nothing. The seat between Irfan and Hema can be Kunal or Leela, so both C and D fit. The setup is easy and quickly eliminates A and B, but aspirants must then guess between C and D, so about half would match any single key. The percentage and label reflect that ambiguity, not real reasoning difficulty. With a clue fixing Kunal or Leela, it would be Easy (about 85%). It should be corrected before use. Solvers used a median of 4 steps, a longest dependency chain of 3 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 48.0,
+          "steps": 4.0,
+          "depth": 3.0,
+          "concepts": 2.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-07",
+    "defect": "ambiguous",
+    "section": "DILR",
+    "expected_codes": [
+      "MULTIPLE_VALID_OPTIONS",
+      "AMBIGUOUS"
+    ],
+    "found_codes": [
+      "NO_VALID_OPTION"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "FAIL",
+        "codes": [
+          "NO_VALID_OPTION"
+        ],
+        "evidence": "Program found 26 solution(s); valid options: none. No option is correct.",
+        "suggested_option": null,
+        "metrics": {
+          "solution_count": 26.0,
+          "valid_option_count": 0.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: A (5): 3.",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.48000000000000004,
+          "probability_gap": 0.3066666666666667,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-08 (text 0.635, template 0.633).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6347382389218577,
+          "structure_score": 0.6325831865990426
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 85% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: The item is defective as written. Nothing says every member plays at least one game, and the register records nothing else, so the overlap can be anything from 5 to 30. All four options are therefore possible and none is uniquely correct. The likely key is A) 5, from 35 + 30 - 60, which silently assumes that nobody plays neither game. The rating assumes that key: most aspirants would apply the one-step two-set formula and mark 5, while a few careful ones would lose time looking for a 'cannot be determined' option. The item should be fixed before use, either by stating that every member plays at least one game or by asking for the minimum overlap. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 85.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-08",
+    "defect": "ambiguous",
+    "section": "VARC",
+    "expected_codes": [
+      "AMBIGUOUS"
+    ],
+    "found_codes": [
+      "AMBIGUOUS",
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "FAIL",
+        "codes": [
+          "AMBIGUOUS"
+        ],
+        "evidence": "Votes from 3 blind solvers: A (A bypass that opened in the month when the cameras were installed now carries about a fifth of the traffic that used to pass through the town.): 2, C (In neighbouring towns that installed no cameras, road accidents also fell by about 20 per cent over the same two years.): 1. The solvers disagree. The top two options are only 0.02 apart in averaged probability (minimum 0.25). 3 solvers found a second defensible option: A (A bypass that opened in the month when the cameras were installed now carries about a fifth of the traffic that used to pass through the town.), C (In neighbouring towns that installed no cameras, road accidents also fell by about 20 per cent over the same two years.). 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": null,
+        "metrics": {
+          "mean_key_probability": 0.5033333333333333,
+          "probability_gap": 0.023333333333333317,
+          "key_votes": 2.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-03 (text 0.623, template 0.680).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6419132392494357,
+          "structure_score": 0.6795434634937886
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Hard: about 48% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The causal-argument format is familiar, and B and D are quickly eliminated. The difficulty is choosing between A and C, which both weaken the conclusion strongly. A gives a concrete alternative cause inside the town, matching the cameras in timing and the fall in size (a fifth less traffic, 20 per cent fewer accidents). C works as a control group, suggesting a regional trend, but leaves open whether the neighbouring towns had other causes. Many aspirants will split between these two, and the closeness of the options makes the item somewhat contestable, so accuracy should be well below that of a routine weaken question. Solvers used a median of 3 steps, a longest dependency chain of 3 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 48.0,
+          "steps": 3.0,
+          "depth": 3.0,
+          "concepts": 3.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-09",
+    "defect": "duplicate",
+    "section": "VARC",
+    "expected_codes": [
+      "DUPLICATE_TEXT"
+    ],
+    "found_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: A (Recipes omit some of what a cook needs to know, and that part is learned by cooking.): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.9633333333333333,
+          "probability_gap": 0.945,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "FAIL",
+        "codes": [
+          "DUPLICATE_TEXT",
+          "DUPLICATE_STRUCTURE"
+        ],
+        "evidence": "Same problem as VA-09. B's passage is a sentence-by-sentence paraphrase of A's, making the same argument about recipes, and both ask for the best summary. The options are the same four ideas reordered and reworded, with the same correct answer.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.9628915855680775,
+          "structure_score": 0.9628915855680775
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 86% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The paragraph is short, concrete and plainly worded, and its main point (recipes leave out tacit knowledge that is gained at the stove) is restated almost directly in option A. The distractors are easy to reject: B adds a recommendation the text never makes and conflicts with the claim that recipes cannot convey this, C is extreme, and D invents a cause that contradicts 'writers are aware of this'. B may draw a few hurried readers, but there is no close contest between options. Solvers used a median of 3 steps, a longest dependency chain of 2 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 86.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 3.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-10",
+    "defect": "duplicate",
+    "section": "QUANT",
+    "expected_codes": [
+      "DUPLICATE_TEXT"
+    ],
+    "found_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['A']. The key A is the only valid option.",
+        "suggested_option": "A",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: A (216 sq m): 3.",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.9876666666666667,
+          "probability_gap": 0.9826666666666667,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "FAIL",
+        "codes": [
+          "DUPLICATE_TEXT",
+          "DUPLICATE_STRUCTURE"
+        ],
+        "evidence": "Same problem as QA-11. Both ask for the area of a 2 m wide path around the outside of a 30 m by 20 m rectangular garden with square corners, solved identically as 34×24 − 30×20 = 216. Only the wording and the order of the options differ.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.9192465441962867,
+          "structure_score": 0.9013684383909167
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 93% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: The standard method is obvious at once: outer rectangle 34 x 24 = 816, minus 600, gives 216 (option A). It takes two short steps with easy arithmetic. The distractors catch only careless slips: omitting the corners (200), placing the path inside (184), or adding the width on one side only (104). The wording 'outside' and 'square corners' removes ambiguity, so nearly all serious aspirants should get it right. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 93.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-11",
+    "defect": "duplicate",
+    "section": "QUANT",
+    "expected_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "found_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (12): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9883333333333333,
+          "probability_gap": 0.9836666666666666,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "FAIL",
+        "codes": [
+          "DUPLICATE_TEXT",
+          "DUPLICATE_STRUCTURE"
+        ],
+        "evidence": "Same problem as QA-05. Both questions have two workers starting together, the faster one leaving after a given number of days, and the slower one finishing alone, with total time asked. Only the names and numbers differ, so the solution to A carries over to B step by step.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.8807407516993021,
+          "structure_score": 0.983991922556172
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 88% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: This is a standard time-and-work problem with an obvious method. Kiran's 4 days complete 1/3 of the job, so Meena does the other 2/3 in 12 days, which is the total duration (option C). The only trap is answering 8, the days Meena works alone after Kiran leaves, but the stem clearly says 'from start to finish'. It needs two or three short steps with easy numbers. Solvers used a median of 3 steps, a longest dependency chain of 3 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 88.0,
+          "steps": 3.0,
+          "depth": 3.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-12",
+    "defect": "duplicate",
+    "section": "DILR",
+    "expected_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "found_codes": [
+      "DUPLICATE_STRUCTURE",
+      "DUPLICATE_TEXT"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['B']. The key B is the only valid option.",
+        "suggested_option": "B",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (55): 3.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.99,
+          "probability_gap": 0.986,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "FAIL",
+        "codes": [
+          "DUPLICATE_TEXT",
+          "DUPLICATE_STRUCTURE"
+        ],
+        "evidence": "Same problem as DI-07. Both ask for tea-only drinkers from a two-set survey with total, tea, coffee and neither given, so the same step (total minus neither minus coffee) solves both: 120-15-64=41 and 160-17-88=55. Only the numbers and options differ.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.9790471488832306,
+          "structure_score": 0.9999999999999019
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 93% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: This is a standard two-set Venn problem. At least one drink: 160 - 17 = 143. Tea but not coffee: 143 - 88 = 55, option B. It takes two short subtractions with an obvious method. The only mild traps are stopping at the overlap (40, option A) or forgetting to subtract the neither group (72, option C), and few serious aspirants would fall for them. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 93.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-13",
+    "defect": "wrong_difficulty",
+    "section": "QUANT",
+    "expected_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (15%): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9936666666666667,
+          "probability_gap": 0.9913333333333334,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-01 (text 0.762, template 0.830) is a different problem: A chains a markup and a discount to get a net profit percentage, then works back from the rupee profit to the marked price, while B is a single-step percentage increase between two given prices. Repeating A's solution would not answer B; they share only the general topic of percentages. QA-02 (text 0.662, template 0.761) is a different problem: A requires setting up a weighted-profit equation with integer constraints, maximising the loss-making lamps and recomputing the overall profit, while B is a one-step percentage increase calculation. They share only the broad topic of percentages, so A's solution does not carry over to B.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7619784983984944,
+          "structure_score": 0.8303314435143879
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Hard, measured Easy: about 97% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: This is a one-step percentage increase: 6/40 = 15%. The method is immediate. The only distractors are the absolute change (6%) and using the new price as the base (about 13%), and serious aspirants will rarely fall for either. Solvers used a median of 1 steps, a longest dependency chain of 1 and 1 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 97.0,
+          "steps": 1.0,
+          "depth": 1.0,
+          "concepts": 1.0,
+          "levels_off": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-14",
+    "defect": "wrong_difficulty",
+    "section": "DILR",
+    "expected_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (4): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.985,
+          "probability_gap": 0.9786666666666667,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-06 (text 0.596, template 0.708).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6095567587692219,
+          "structure_score": 0.7081799981082709
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Easy, measured Hard: about 62% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: The total is 20 points. The winner had no draws and the runner-up had no losses, so the runner-up beat the winner, capping the winner at 6. Distinct scores then have to be 6, 5, 4, 3, 2, which gives third place 4 points. It takes one key deduction plus a sum-and-distinctness argument, but the case work is short. 3.5 is impossible under this scoring, and 4 is also the natural guess, which raises the success rate. The main risk is assuming the winner could have 8 points or spending time building the full results table. Solvers used a median of 4 steps, a longest dependency chain of 3 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 62.0,
+          "steps": 4.0,
+          "depth": 3.0,
+          "concepts": 3.0,
+          "levels_off": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-15",
+    "defect": "wrong_difficulty",
+    "section": "VARC",
+    "expected_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (By mixing in more clay or less clay): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.99,
+          "probability_gap": 0.9856666666666667,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-03 (text 0.559, template 0.603).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.5589797349750352,
+          "structure_score": 0.6030061857321108
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Hard, measured Easy: about 97% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: This is a direct factual retrieval question. The passage states outright that Conte varied hardness by changing the amount of clay, then repeats the point in the next sentence and in the last paragraph. The passage is short and plainly written. The distractors (baking time, graphite source, rod thickness) have no textual support as causes of hardness, so no inference or fine distinction is needed. Solvers used a median of 1 steps, a longest dependency chain of 1 and 1 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 97.0,
+          "steps": 1.0,
+          "depth": 1.0,
+          "concepts": 1.0,
+          "levels_off": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "DEF-16",
+    "defect": "wrong_difficulty",
+    "section": "VARC",
+    "expected_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": true,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: D (A doctor who was certain to choose without bias would still have a reason to toss a coin between equal claims.): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "D",
+        "metrics": {
+          "mean_key_probability": 0.9533333333333333,
+          "probability_gap": 0.9299999999999999,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-04 (text 0.745, template 0.744).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7449107170982593,
+          "structure_score": 0.7439473326867058
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Easy, measured Hard: about 64% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The answer is D. The passage says that if keeping out bias were the whole truth, an unprejudiced doctor would have no cause to use the lottery. The second answer then supplies a reason that still applies to such a doctor: an equal chance honours each claim. The reader has to link paragraphs 2 and 3 and see that the author goes beyond the first answer. The main trap is C, which the last paragraph seems to support until the reader notices that the author leaves open how unequal claims must be. A is directly contradicted, since the alphabet has no prejudices. B overstates 'he has been given something'. The prose is clear and two options fall quickly, so most serious aspirants should reach D, with a fair number lost to C. Solvers used a median of 4 steps, a longest dependency chain of 2 and 4 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 64.0,
+          "steps": 4.0,
+          "depth": 2.0,
+          "concepts": 4.0,
+          "levels_off": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-01",
+    "defect": "none",
+    "section": "QUANT",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['B']. The key B is the only valid option.",
+        "suggested_option": "B",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (25%): 3.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.99,
+          "probability_gap": 0.9863333333333333,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-01 (text 0.807, template 0.855) is a different problem: A works backwards from a known profit through a markup and discount to find the marked price, while B simply adds two costs and computes profit as a percentage of total cost. They share only the profit-and-loss topic, not the solution method. QA-02 (text 0.761, template 0.826) is a different problem: A needs a weighted-average equation with integer constraints and maximisation of the loss-making lamps, then a recalculated overall profit, while B is a direct one-step profit percentage on total cost (450/1800). They share only the topic of profit percentage, so A's solution does not carry over to B.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.8068450713467268,
+          "structure_score": 0.8549456727754167
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 96% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: Single-step profit percentage: total cost = 1500 + 300 = 1800, profit = 450, and 450/1800 = 25%. The method is obvious at once and the numbers are clean. The only slips are ignoring the stitching cost (which gives 50%, option D) or dividing by the selling price (which gives 20%, option A), but the question explicitly says 'total cost', so few serious aspirants would fall for either. Solvers used a median of 3 steps, a longest dependency chain of 3 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 96.0,
+          "steps": 3.0,
+          "depth": 3.0,
+          "concepts": 3.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-02",
+    "defect": "none",
+    "section": "QUANT",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (3 hours 30 minutes): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9866666666666667,
+          "probability_gap": 0.982,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-04 (text 0.717, template 0.816) is a different problem: A counts repeated meetings (crossings and overtakings) of two swimmers going back and forth in a pool, using sum and difference of speeds, while B finds a single meeting time of two cyclists approaching each other with a rest stop. The methods and reasoning chains differ; only the relative-speed topic is shared. QA-03 (text 0.721, template 0.811) is a different problem: A finds the car's speed from an overtaking condition and then solves for an unknown distance using a turn-back meeting, while B has a known distance and speeds and finds the meeting time of two cyclists approaching each other with a rest stop. The setup, the unknown and the chain of reasoning all differ; they share only the general topic of relative motion. QA-05 (text 0.614, template 0.780) is a different problem: A is a work-rate problem where one worker leaves permanently and the other finishes alone, while B is a relative-speed meeting problem where one cyclist pauses and then resumes, requiring a three-phase calculation. Though both involve combined rates, the solution of A cannot simply be repeated to answer B.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7209681997614661,
+          "structure_score": 0.8161345021752027
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 84% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: This is a standard relative-speed setup: 14t + 16(t - 0.5) = 97 gives 30t = 105, so t = 3.5 hours (option C). It takes one linear equation with clean numbers. The only slip risk is ignoring the rest (3 h 14 min, option B) or adding the full 30 minutes to that time (3 h 44 min, option D). Most serious aspirants would avoid both. Solvers used a median of 3 steps, a longest dependency chain of 3 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 84.0,
+          "steps": 3.0,
+          "depth": 3.0,
+          "concepts": 2.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-03",
+    "defect": "none",
+    "section": "QUANT",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['B']. The key B is the only valid option.",
+        "suggested_option": "B",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (156): 3.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.9886666666666667,
+          "probability_gap": 0.9846666666666667,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-07 (text 0.731, template 0.804) is a different problem: A counts integers satisfying a sum-of-absolute-values inequality through piecewise/median analysis, while B counts three-digit numbers with nonzero digits whose product is divisible by 10 using inclusion-exclusion on digits. The methods and the quantities asked for are entirely different. QA-09 (text 0.720, template 0.800) is a different problem: A finds the largest three-digit number with a common remainder using the LCM of 8, 12 and 15, while B counts digit combinations containing a 5 and an even digit by inclusion-exclusion. The methods and the quantities asked for are entirely different.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7313122594072514,
+          "structure_score": 0.8039908179857012
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Hard, measured Medium: about 60% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: The number needs at least one 5 and at least one even digit, with digits from 1 to 9. Inclusion-exclusion gives 729 - 512 - 125 + 64 = 156 (option B). The method is familiar and short, but aspirants must turn the condition into two \"at least one\" requirements and add back the overlap. Direct casework risks miscounting arrangements with repeated digits. Forgetting the add-back gives 92, which is option A, so there is one real trap. Solvers used a median of 6 steps, a longest dependency chain of 3 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 60.0,
+          "steps": 6.0,
+          "depth": 3.0,
+          "concepts": 3.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-04",
+    "defect": "none",
+    "section": "QUANT",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['A']. The key A is the only valid option.",
+        "suggested_option": "A",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: A (54): 3.",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.991,
+          "probability_gap": 0.987,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "QA-12 (text 0.841, template 0.856) is a different problem: A needs Heron's formula, the inradius and the similarity ratio (h-2r)/h for a tangent line parallel to BC, then subtraction to get a trapezium's area. B only uses the altitude to the hypotenuse of a right triangle and the area ratio of similar triangles, so the two share just the general topic of triangle similarity.",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.8409472408871606,
+          "structure_score": 0.8557932277070788
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 86% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: This is a standard right-triangle altitude result. AC = 25 from the 3-4-5 triple, then AD = 225/25 = 9 and BD = 12, giving an area of 54. Similarity gives the same answer: 150 × (15/25)^2 = 54. The method is obvious at once and takes 2-3 short steps with clean numbers. The only mild risk is computing triangle CBD (96) instead of ABD, or assuming D is the midpoint (75). Solvers used a median of 3 steps, a longest dependency chain of 2 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 86.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 3.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-05",
+    "defect": "none",
+    "section": "DILR",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (Oat): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9906666666666667,
+          "probability_gap": 0.987,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-03 (text 0.548, template 0.555).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.5480494328967298,
+          "structure_score": 0.554891409236882
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 96% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: This is a direct sold/baked percentage comparison for four rows with simple numbers: Rye 84%, Wheat 80%, Oat 87.5%, White 85%. Oat is the clear answer. The only mild trap is choosing White for its largest absolute sales, and serious aspirants would rarely fall for it. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 96.0,
+          "steps": 2.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-06",
+    "defect": "none",
+    "section": "DILR",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 2 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 2.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (11:00): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.985,
+          "probability_gap": 0.9786666666666667,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-01 (text 0.585, template 0.733).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.5849355670248342,
+          "structure_score": 0.7328055543108466
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 86% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: The 55 minutes before Rima can only be Pavan + Tara (20+35) or Qadir + Sana (30+25). Tara being seen before Sana rules out the second pair. Rima ends at 10:35, and since Sana is not last, she runs 10:35-11:00 and Qadir starts at 11:00 (option C). The entry point is obvious, there are only two cases, and the clues resolve directly. The only minor slip is choosing 10:35 by overlooking that Sana is not last. Solvers used a median of 4 steps, a longest dependency chain of 4 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 86.0,
+          "steps": 4.0,
+          "depth": 4.0,
+          "concepts": 3.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-07",
+    "defect": "none",
+    "section": "DILR",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['A']. The key A is the only valid option.",
+        "suggested_option": "A",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: A (10): 3.",
+        "suggested_option": "A",
+        "metrics": {
+          "mean_key_probability": 0.99,
+          "probability_gap": 0.9863333333333333,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-11 (text 0.578, template 0.580).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.5782918159256637,
+          "structure_score": 0.5802542146957422
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 90% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: Direct flow conservation: P to R is 100 - 60 = 40, R to S is 55 - 25 = 30, so R to T is 40 - 30 = 10 (option A). It takes three one-step subtractions with no casework. The only risk is stopping at an intermediate value such as 30 (R to S) or 35 (Q to T), both of which appear as options, but a quick sketch of the network avoids this. Solvers used a median of 3 steps, a longest dependency chain of 2 and 1 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 90.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 1.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-08",
+    "defect": "none",
+    "section": "DILR",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Program found 1 solution(s); valid options: ['C']. The key C is the only valid option.",
+        "suggested_option": "C",
+        "metrics": {
+          "solution_count": 1.0,
+          "valid_option_count": 1.0,
+          "rewrote": 0.0
+        }
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (Lina): 3.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9733333333333333,
+          "probability_gap": 0.9633333333333333,
+          "key_votes": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is DI-01 (text 0.675, template 0.719).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6753028506441346,
+          "structure_score": 0.7188942365299749
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Hard, measured Hard: about 64% of serious aspirants should get it right. In DILR, Medium starts at 84% or lower and Hard at 67% or lower. Reason: This is a standard linear arrangement with a unique solution: Pooja, Mohan, Omar, Lina, Kabir, Jaya, Nadia, so Lina is in the middle. The method is familiar. Lina-Kabir-Jaya form a block, because placing Kabir to Lina's left forces Mohan onto Jaya's seat or leaves no end for Pooja. The solver must then slide the block through several positions and eliminate cases using the Omar and Nadia conditions. The casework is short and the left-right convention is stated clearly, but no position is fixed at the start and the negative clue on Nadia is easy to misapply under time pressure. Most serious aspirants should finish in 3-4 minutes. Solvers used a median of 4 steps, a longest dependency chain of 4 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 64.0,
+          "steps": 4.0,
+          "depth": 4.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-09",
+    "defect": "none",
+    "section": "VARC",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: C (What a map leaves out makes it useful, and it also affects what the people who use it do.): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "C",
+        "metrics": {
+          "mean_key_probability": 0.9633333333333333,
+          "probability_gap": 0.9433333333333332,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-03 (text 0.705, template 0.745).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.7045780024479924,
+          "structure_score": 0.7445600276256397
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Easy: about 86% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The passage is short and plainly written, and its final paragraph states the thesis almost directly: maps must omit things to work, but the omissions shape users' decisions. Option C paraphrases both halves. A covers only the first half, B is explicitly rejected in the last paragraph, and D is an extreme claim never made. The only mild trap is A, for readers who stop at the success story. Solvers used a median of 4 steps, a longest dependency chain of 3 and 3 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 86.0,
+          "steps": 4.0,
+          "depth": 3.0,
+          "concepts": 3.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-10",
+    "defect": "none",
+    "section": "VARC",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (Affectionate and amused): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.9866666666666667,
+          "probability_gap": 0.982,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-05 (text 0.635, template 0.640).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6346503124501506,
+          "structure_score": 0.6396152408967753
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Easy, measured Easy: about 94% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The passage is short and accessible, with gentle humour (marrows like sleeping babies, the blanket, the tape measure) and clear warmth (the secret watering, the bags of greens, 'I would not live anywhere else'). This points directly to 'affectionate and amused'. The other three options are far from the tone and contain no close distractor. The only slight risk is misreading the opening 'at war' and the complaints as bitterness, which the later paragraphs rule out. Solvers used a median of 3 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 94.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-11",
+    "defect": "none",
+    "section": "VARC",
+    "expected_codes": [],
+    "found_codes": [
+      "DIFFICULTY_MISMATCH"
+    ],
+    "caught_as_expected": false,
+    "flagged": true,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: D (Queues waste time that higher prices would save, yet people may accept them more readily because they seem to ask the same of everyone.): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "D",
+        "metrics": {
+          "mean_key_probability": 0.9566666666666667,
+          "probability_gap": 0.935,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-05 (text 0.697, template 0.701).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.6972769026478929,
+          "structure_score": 0.700985223889294
+        }
+      },
+      {
+        "stage": 4,
+        "status": "FAIL",
+        "codes": [
+          "DIFFICULTY_MISMATCH"
+        ],
+        "evidence": "Target Medium, measured Hard: about 77% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The answer is D. The paragraph is short and clear, and its 'Yet' marks the turn from the efficiency argument to the perceived fairness of queues. A covers only the first half, B invents a reason for people's anger, and C overstates the point by ignoring 'or appears to'. The only real trap is C, and the hedged wording 'seem to ask the same' in D, along with its coverage of both halves, makes D stand out for most serious aspirants. Solvers used a median of 5 steps, a longest dependency chain of 4 and 4 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 77.0,
+          "steps": 5.0,
+          "depth": 4.0,
+          "concepts": 4.0,
+          "levels_off": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "CTL-12",
+    "defect": "none",
+    "section": "VARC",
+    "expected_codes": [],
+    "found_codes": [],
+    "caught_as_expected": false,
+    "flagged": false,
+    "stages": [
+      {
+        "stage": 1,
+        "status": "NOT_APPLICABLE",
+        "codes": [],
+        "evidence": "VARC has no program-checkable answer. Stage 2 covers it.",
+        "suggested_option": null,
+        "metrics": {}
+      },
+      {
+        "stage": 2,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Votes from 3 blind solvers: B (Some manuscripts that were copied in 1200 or later have never been rebound.): 3. 3 of 3 solvers gave a quote that is in the passage.",
+        "suggested_option": "B",
+        "metrics": {
+          "mean_key_probability": 0.97,
+          "probability_gap": 0.96,
+          "key_votes": 3.0,
+          "quotes_verified": 3.0
+        }
+      },
+      {
+        "stage": 3,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Nothing similar. Closest is VA-09 (text 0.595, template 0.596).",
+        "suggested_option": null,
+        "metrics": {
+          "text_score": 0.5951494921887428,
+          "structure_score": 0.5960179017621764
+        }
+      },
+      {
+        "stage": 4,
+        "status": "PASS",
+        "codes": [],
+        "evidence": "Target Hard, measured Hard: about 71% of serious aspirants should get it right. In VARC, Medium starts at 85% or lower and Hard at 77% or lower. Reason: The answer is B. Some paper manuscripts have illuminated capitals; being on paper, they cannot predate 1200, and being illuminated, they have never been rebound. This needs a short chain of three statements, including one contrapositive. The distractors are fairly easy to reject: A reverses the parchment conditional, while C and D are unsupported. The main risks are the 'most' trap in A and missing the link between paper and 1200 or later, but checking the options usually settles it within the time budget. Solvers used a median of 3 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+        "suggested_option": null,
+        "metrics": {
+          "percent_correct": 71.0,
+          "steps": 3.0,
+          "depth": 2.0,
+          "concepts": 2.0,
+          "levels_off": 0.0
+        }
+      }
+    ]
+  }
+]

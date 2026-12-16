@@ -1,0 +1,43 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0199494,
+  "duration_seconds": 6.266,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.99,
+      "C": 0.004,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "cost price from selling price",
+        "depends_on": [],
+        "text": "Cost price of the saree sold at 20% profit = 2400/1.2 = ₹2,000."
+      },
+      {
+        "concept": "cost price from selling price",
+        "depends_on": [],
+        "text": "Cost price of the saree sold at 20% loss = 2400/0.8 = ₹3,000."
+      },
+      {
+        "concept": "overall profit or loss percentage",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Total cost is ₹5,000 and total selling price is ₹4,800, so the loss is ₹200, which is 200/5000 = 4% of cost."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.028136,
+  "duration_seconds": 10.125,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction as F\n\n# Numbers u + v*sqrt(D) are stored as (u, v) with exact rationals.\n# x^2 - 6x - 4 = 0  ->  x = 3 +/- sqrt(13)\nD = 13\n\n\ndef add(a, b):\n    return (a[0] + b[0], a[1] + b[1])\n\n\ndef mul(a, b):\n    return (a[0] * b[0] + D * a[1] * b[1], a[0] * b[1] + a[1] * b[0])\n\n\ndef div(a, b):\n    n = b[0] * b[0] - D * b[1] * b[1]\n    return mul(a, (b[0] / n, -b[1] / n))\n\n\nr1 = (F(3), F(1))\nr2 = (F(3), F(-1))\n\n# Verify both roots satisfy the equation\nfor r in (r1, r2):\n    val = add(add(mul(r, r), mul((F(-6), F(0)), r)), (F(-4), F(0)))\n    assert val == (0, 0)\n\nvalues = set()\nfor a, b in ((r1, r2), (r2, r1)):\n    values.add(add(div(mul(a, a), b), div(mul(b, b), a)))\n\n# Cross-check: (s^3 - 3ps) / p\ns, p = F(6), F(-4)\nvieta = (s**3 - 3 * p * s) / p\nassert all(v == (vieta, 0) for v in values)\n\noptions = {\"A\": F(-72), \"B\": F(72), \"C\": F(-36), \"D\": F(36)}\nvalid = []\nfor k in sorted(options):\n    if len(values) == 1 and all(v == (options[k], 0) for v in values):\n        valid.append(k)\n\nprint(json.dumps({\"solution_count\": len(values), \"valid_options\": valid}))\n",
+    "plan": "The program represents the roots exactly as 3 ± sqrt(13) using Fraction pairs, checks that they satisfy the equation, and evaluates α²/β + β²/α for both labellings. It cross-checks the result with Vieta's formulas, then compares each option separately with the exact value. It avoids sympy, whose slow import or simplification probably caused the timeout."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

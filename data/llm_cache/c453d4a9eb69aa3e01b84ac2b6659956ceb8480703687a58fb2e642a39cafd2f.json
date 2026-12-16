@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.06507750000000001,
+  "duration_seconds": 26.813,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts only the D-E branch (2 ways to reach D × 2 routes from E = 4) and forgets that D-Q also avoids P and gives 2 × 2 = 4 more routes.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student counts the routes that pass through both D and P (2 × 3 = 6), which is the group to be excluded, not the group asked for.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student counts all routes through D (2 × 7 = 14) and ignores the condition that the route must not pass through P.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "14"
+    },
+    "passage_or_set_context": "A dairy cooperative sends milk tankers from the chilling centre S to the processing plant T along one-way roads. The table lists every road. A route is a sequence of towns from S to T in which each step follows a road in its permitted direction.\n\n| From | Roads lead to |\n|---|---|\n| S | A, B |\n| A | C, D, P |\n| B | D, P |\n| C | E, Q |\n| D | E, P, Q |\n| P | Q, F |\n| Q | F, T |\n| E | F, T |\n| F | T |",
+    "solving_time_seconds": 150,
+    "stem": "How many different routes from S to T pass through town D but not through town P?",
+    "step_by_step_solution": [
+      "Count the routes to T from each town, working backwards. F: 1 (F-T). E: F or T directly, so 2. Q: F or T directly, so 2. P: Q (2) or F (1), so 3.",
+      "D has roads to E, P and Q, so D has 2 + 3 + 2 = 7 routes to T.",
+      "D is reached from A or from B, so there are 2 ways to reach D from S.",
+      "Routes through D: 2 × 7 = 14.",
+      "Remove the routes from D that go through P. D-P has 3 routes to T, so 2 × 3 = 6 routes pass through both D and P.",
+      "Routes through D but not P: 14 − 6 = 8. Check by direct count: from D the allowed starts are E (2 routes) and Q (2 routes), giving 4 routes from D that avoid P, and 2 × 4 = 8.",
+      "Hence, the answer is option C: 8."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

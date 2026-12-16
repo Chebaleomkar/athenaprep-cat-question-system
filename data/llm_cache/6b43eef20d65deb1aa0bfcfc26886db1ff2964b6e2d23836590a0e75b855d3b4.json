@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.05302140000000001,
+  "duration_seconds": 14.766,
+  "output": {
+    "clarity": 3,
+    "comment": "Step 6 is false: if Hawks beat Lions, Tigers and Bears can each get their third win by beating Hawks, so a valid table exists and \"Lions beat Hawks\" is not forced. Steps 2-4 already settle the key, since Eagles and Wolves are the only teams with fewer wins, so steps 5-6 are an unnecessary and misleading detour. The same error carries into the notes for B (third win must be over Tigers or Bears) and D (Hawks \"lost to Lions\").",
+    "completeness": 4,
+    "correctness": 2,
+    "distractor_accuracy": 3,
+    "teaching_value": 2
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

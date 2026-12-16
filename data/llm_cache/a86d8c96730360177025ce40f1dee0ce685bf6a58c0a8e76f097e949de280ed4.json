@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1480696,
+  "duration_seconds": 80.281,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "Agra has 2 draws and Erode has 2 draws, so a student who forgets clue 2 may pair them. That gives Agra–Bhopal and Agra–Erode as Agra's draws. Clue 2 rules out this draw.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student finds one valid arrangement in which Erode draws Cuttack and Agra draws Durg, and stops there. The mirror arrangement, with Erode drawing Durg, also fits all the clues, so Cuttack is not certain.",
+        "option": "C"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "Erode drawing Durg is possible, and the student sees that Cuttack and Durg each have one draw. But it holds in only one of the two valid arrangements, so it is not certain.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Agra",
+      "B": "Bhopal",
+      "C": "Cuttack",
+      "D": "Durg"
+    },
+    "passage_or_set_context": "Five teams, Agra, Bhopal, Cuttack, Durg and Erode, play a single round-robin league in which every team plays every other team exactly once. A win earns 3 points, a draw earns 1 point to each team, and a loss earns 0 points. The final points table is given below. Erode's entry was smudged and cannot be read.\n\n| Team | Points |\n|---|---|\n| Agra | 8 |\n| Bhopal | 8 |\n| Cuttack | 4 |\n| Durg | 4 |\n| Erode | (unreadable) |\n\nThe following is also known.\n\n1. Exactly four of the ten matches in the league ended in draws.\n2. Agra did not draw its match against Erode.",
+    "solving_time_seconds": 420,
+    "stem": "Which team is certain to have drawn its match against Erode?",
+    "step_by_step_solution": [
+      "Each match gives 3 points in total if decided and 2 points if drawn. With 10 matches and 4 draws, the total is 6 × 3 + 4 × 2 = 26 points. The four known teams have 8 + 8 + 4 + 4 = 24, so Erode has 2 points.",
+      "Each team plays 4 matches. 8 points can only be 2 wins and 2 draws (3a + b = 8 with a + b ≤ 4 gives a = 2, b = 2). So Agra and Bhopal each have 2 wins, 2 draws and no loss. 2 points can only be 2 draws and 2 losses, so Erode has no win.",
+      "4 points is either 1 win, 1 draw and 2 losses, or 4 draws. Count wins and losses, which must be equal. Agra, Bhopal and Erode together have 4 wins and 2 losses, since Erode has 2 losses.",
+      "If Cuttack and Durg are both 1W 1D 2L, wins are 4 + 2 = 6 and losses are 2 + 4 = 6, which is consistent. If one of them has 4 draws, wins are 5 and losses are 4. If both have 4 draws, wins are 4 and losses are 2. Both fail. So Cuttack and Durg each have exactly 1 draw.",
+      "Agra and Bhopal have no losses, so their match cannot have a winner. Hence Agra and Bhopal drew with each other.",
+      "Erode has 2 draws, and by clue 2 neither is with Agra, so both are among Bhopal, Cuttack and Durg. Cuttack and Durg have only one draw each. If Erode drew both of them, the draws would be Erode–Cuttack, Erode–Durg and Agra–Bhopal, which is 3 draws. Agra's second draw would then have to be with Bhopal, Cuttack, Durg or Erode, and all of those are used up or excluded. This is impossible.",
+      "So Erode drew Bhopal and exactly one of Cuttack and Durg. Bhopal's two draws are then Agra and Erode. Agra's second draw goes to whichever of Cuttack and Durg did not draw Erode. Both versions fit all the clues, so that detail is open, but Bhopal–Erode is a draw in each.",
+      "Hence, the answer is option B: Bhopal."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

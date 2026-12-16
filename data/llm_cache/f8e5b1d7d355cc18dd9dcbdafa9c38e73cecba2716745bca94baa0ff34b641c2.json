@@ -1,0 +1,69 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.029777400000000002,
+  "duration_seconds": 9.844,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.003,
+      "C": 0.004,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "If Aarav were in chair 7, Bhavna would be in chair 6 and Charu in chair 8, which does not exist. So Aarav is in chair 1 and Bhavna is in chair 2."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Charu sits two chairs to the right of Bhavna, so Charu is in chair 4."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Gauri sits at an end and chair 1 is taken, so Gauri is in chair 7."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Dinesh is next to Charu in chair 4, so he is in chair 3 or 5 and not in chair 6."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          2
+        ],
+        "text": "Farhan cannot be next to Gauri in chair 7, so he is not in chair 6."
+      },
+      {
+        "concept": "elimination",
+        "depends_on": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Chairs 3, 5 and 6 are left for Dinesh, Eshan and Farhan. Dinesh and Farhan are both excluded from chair 6, so Eshan sits there."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

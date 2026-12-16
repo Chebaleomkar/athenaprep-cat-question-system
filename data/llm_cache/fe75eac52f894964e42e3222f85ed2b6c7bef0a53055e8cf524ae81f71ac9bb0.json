@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.048155199999999995,
+  "duration_seconds": 20.454,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student converts the speed correctly to 10 m/s but uses only the platform length: 200/10 = 20 s. This ignores the train's own length.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds the time to pass a fixed point, using only the train's length: 100/10 = 10 s. The question asks about the platform.",
+        "option": "C"
+      },
+      {
+        "error_type": "UNIT_MISMATCH",
+        "explanation": "The student adds the lengths correctly to get 300 m but divides by 36 without converting km/h to m/s, so 300/36 = 25/3 s.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "30 s",
+      "B": "20 s",
+      "C": "10 s",
+      "D": "25/3 s"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 60,
+    "stem": "A train 100 m long runs at a constant speed of 36 km/h. It passes completely over a platform 200 m long, that is, from the moment its front reaches the start of the platform to the moment its rear leaves the end of the platform. How much time does it take?",
+    "step_by_step_solution": [
+      "Convert the speed to m/s: 36 km/h = 36 × 5/18 = 10 m/s.",
+      "To clear the platform completely, the train must cover its own length plus the platform length: 100 + 200 = 300 m.",
+      "Time = distance / speed = 300 / 10 = 30 s.",
+      "Hence, the answer is option A: 30 s."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

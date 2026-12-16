@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022933,
+  "duration_seconds": 9.0,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 60,
+    "reason": "This is a standard three-set Venn problem. Let Chess-Music only = x, Chess-Drama only = 2x and all three = g. The Music total and the union give 2x + g = 25 and Drama-Music only = 20 + x, so exactly two = 20 + 4x. The condition g > x gives x ≤ 8, so the maximum is 52 (option A), and all regions are non-negative. The method is familiar, but it needs several linked equations, reduction to one variable and correct use of the strict integer inequality. Option B (56) catches those who take x = 9. Most serious aspirants should finish within 3-4 minutes, with some losses to algebra slips or misreading 'only' regions."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

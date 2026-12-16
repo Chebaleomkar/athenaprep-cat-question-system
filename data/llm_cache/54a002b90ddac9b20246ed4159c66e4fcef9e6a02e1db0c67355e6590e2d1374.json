@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016609,
+  "duration_seconds": 5.859,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 94,
+    "reason": "Irfan in 4 and Gauri in 3 are fixed at once. Harsh at chair 6 would put Jaya in 5 and leave Kiran no seat to the right of Irfan, so Harsh is in 1 and Jaya in 2. Only one short two-way case check is needed, and the answer is Jaya. The only minor distractor is Harsh, and the undetermined order of Kiran and Lata does not matter."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

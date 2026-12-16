@@ -1,0 +1,60 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0268614,
+  "duration_seconds": 10.265,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.49,
+      "C": 0.01,
+      "D": 0.49
+    },
+    "other_defensible_options": [
+      "B"
+    ],
+    "steps": [
+      {
+        "concept": "circular arrangement",
+        "depends_on": [],
+        "text": "Number the seats 0 to 5 clockwise with Gopal at 0. Hema, directly opposite, is at seat 3."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [],
+        "text": "Irfan is immediately clockwise from Gopal, so he is at seat 1."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Jyoti is directly opposite Irfan, so she is at seat 4."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "Seats 2 and 5 remain for Kunal and Leela. The seat between Irfan (1) and Hema (3) is seat 2, so it holds Kunal or Leela."
+      },
+      {
+        "concept": "data sufficiency",
+        "depends_on": [
+          3
+        ],
+        "text": "Seats 2 and 5 are opposite each other, so the condition that Kunal and Leela are not adjacent always holds and does not separate the two cases. Both Kunal and Leela are possible at seat 2, so the answer is not uniquely determined."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

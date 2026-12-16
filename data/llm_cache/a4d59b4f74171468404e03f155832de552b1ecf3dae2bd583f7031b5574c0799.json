@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0760205,
+  "duration_seconds": 36.515,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds that 8 units remain after 6 days, sees that day 7 can finish them, and counts day 7 as a whole day. The job actually ends 0.8 of the way through that day.",
+        "option": "A"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student counts only the 2 complete cycles (52 units in 6 days) and stops there, forgetting the 8 units that are still left.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student correctly finds that 8 units remain after 6 days and that 0.8 day is needed. They then add this to 7 days, as if day 7 were already over, which gives 7.8.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "7 days",
+      "B": "6 days",
+      "C": "7.8 days",
+      "D": "6.8 days"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "Meera, Naveen and Omar can each complete a wall-painting job alone in 10 days, 15 days and 20 days respectively. Every day exactly two of them work together, and the pairs rotate in this order: Meera and Naveen on day 1, Naveen and Omar on day 2, Omar and Meera on day 3, then Meera and Naveen again on day 4, and so on in the same cycle. Each pair works at the same pace throughout the day, and the job stops the moment it is finished. How long after the start is the job completed?",
+    "step_by_step_solution": [
+      "Take the job as 60 units. Meera does 6 units a day, Naveen 4 and Omar 3.",
+      "Day 1 (Meera and Naveen) gives 10 units. Day 2 (Naveen and Omar) gives 7 units. Day 3 (Omar and Meera) gives 9 units.",
+      "One 3-day cycle therefore completes 10 + 7 + 9 = 26 units.",
+      "After 2 cycles (6 days) the work done is 52 units, so 8 units remain. The job is not finished, and 3 cycles would overshoot it (78 > 60).",
+      "Day 7 starts a new cycle, so Meera and Naveen work and do 10 units a day. The 8 units left need 8/10 = 0.8 day.",
+      "Total time = 6 + 0.8 = 6.8 days.",
+      "Hence, the answer is option D: 6.8 days."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

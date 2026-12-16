@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0199374,
+  "duration_seconds": 6.75,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.0,
+      "C": 0.01,
+      "D": 0.0
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "combined work rate",
+        "depends_on": [],
+        "text": "Working together, they complete 1/20 + 1/30 = 1/12 of the job per day."
+      },
+      {
+        "concept": "work done",
+        "depends_on": [
+          0
+        ],
+        "text": "In the first 6 days they complete 6/12 = 1/2 of the job, leaving 1/2."
+      },
+      {
+        "concept": "individual work rate",
+        "depends_on": [
+          1
+        ],
+        "text": "Babita alone needs (1/2) x 30 = 15 days for the remaining half."
+      },
+      {
+        "concept": "total time",
+        "depends_on": [
+          2
+        ],
+        "text": "Total duration from start to finish is 6 + 15 = 21 days."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

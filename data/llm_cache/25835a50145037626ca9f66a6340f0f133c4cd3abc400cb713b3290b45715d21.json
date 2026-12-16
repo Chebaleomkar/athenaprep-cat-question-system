@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022285,
+  "duration_seconds": 10.157,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 42,
+    "reason": "The self-selection flaw is easy to spot, but options A and B both address it. A is the familiar 'no more motivated' answer, and many aspirants will pick it. It is stronger than needed, since completers could be somewhat more motivated and the course could still help most members. B links the completers' results to the non-attenders, which is what the compulsory-course conclusion needs, though its 'most' is also slightly stronger than strictly necessary. C (cost) and D (informal learning) are easy to eliminate. The item therefore turns on a fine distinction between two close options, and a large share of serious aspirants will choose A."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

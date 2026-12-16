@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.059318600000000006,
+  "duration_seconds": 21.031,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds the full seating correctly but swaps left and right, taking the clockwise neighbour of Komal (seat 5) instead of the anticlockwise one. That gives Jatin.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student moves two seats anticlockwise from Komal (seat 4) instead of one, and lands on seat 2, which is Indu.",
+        "option": "B"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student confuses 'immediately to the right of Komal' with the person that clue 4 links to Komal, who is the one directly opposite her. That is Harsh.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Jatin",
+      "B": "Indu",
+      "C": "Geeta",
+      "D": "Harsh"
+    },
+    "passage_or_set_context": "Six friends, Farhan, Geeta, Harsh, Indu, Jatin and Komal, sit around a circular table with six equally spaced seats, all facing the centre. Each friend sits in a different seat. For a person facing the centre, 'immediately to the left' means the next seat in the clockwise direction, and 'immediately to the right' means the next seat in the anticlockwise direction.\n\n1. Geeta sits directly opposite Farhan.\n2. Harsh sits immediately to the left of Farhan.\n3. Indu sits immediately to the right of Geeta.\n4. Komal sits directly opposite Harsh.",
+    "solving_time_seconds": 75,
+    "stem": "Who sits immediately to the right of Komal?",
+    "step_by_step_solution": [
+      "Number the seats 0 to 5 clockwise and put Farhan in seat 0. Rotating the table does not change who sits next to whom, so this is allowed.",
+      "Geeta is opposite Farhan, so Geeta is in seat 3 (clue 1).",
+      "Harsh is immediately to the left of Farhan, which is the next seat clockwise, so Harsh is in seat 1 (clue 2).",
+      "Indu is immediately to the right of Geeta, which is the next seat anticlockwise from seat 3, so Indu is in seat 2 (clue 3).",
+      "Komal is opposite Harsh (seat 1), so Komal is in seat 4 (clue 4). The only seat left is seat 5, so Jatin is there. The arrangement is fixed.",
+      "The person immediately to the right of Komal is in the next seat anticlockwise from seat 4, which is seat 3. That is Geeta.",
+      "Hence, the answer is option C: Geeta."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

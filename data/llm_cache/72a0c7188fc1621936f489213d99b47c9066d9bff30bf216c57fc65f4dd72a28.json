@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.079753,
+  "duration_seconds": 39.016,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "A student notices the praise for the moneylender's speed and discretion and turns it into a total rejection. The author never says his bargain was better. The author says his rates were often indefensible and that he was no benefactor.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The first half is correct, since the author does accept the exploitation charge. The student stops reading there, or confuses the economists' view with the author's. The author calls the 'ignorance' explanation 'too easy', so the second half is wrong.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "A student takes the criticism of the banks' paperwork and opening hours and makes it the whole point. The author does fault the banks, but not alone. The main criticism is of the economists' assumption that he sold only credit, and the author does not say the economists' aims were right.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Accepting its picture of exploitation, but finding its explanation of the moneylender's survival incomplete",
+      "B": "Rejecting it entirely, because the moneylender gave farmers a better bargain than the banks did",
+      "C": "Accepting its picture of exploitation, and agreeing that farmers who stayed with him were poorly informed",
+      "D": "Agreeing with its aims, but blaming the banks alone for failing to replace the moneylender"
+    },
+    "passage_or_set_context": "Economists writing about rural credit in the middle of the twentieth century had a settled view of the village moneylender. He was a parasite. He charged interest of sixty or even a hundred per cent a year, took land in settlement of debts that he had helped to create, and kept the farmer bound to him from one harvest to the next. Cooperative banks and, later, nationalised lending were designed largely to drive him out. The reasoning was simple: once cheap formal credit arrived, he would have no customers left.\n\nHe did not disappear. Surveys conducted decades afterwards still found farmers borrowing from him, often while holding an account at a bank branch a short walk away. It is tempting to treat this as proof either of the farmers' ignorance or of the moneylender's grip on them. I think that explanation is too easy. The moneylender knew whose daughter was to be married and whose well had failed. He lent at midnight, without forms, against a promise that no court would recognise. The bank, by contrast, asked for papers that many farmers could not produce, and it was open when the farmer was busy and shut when he was desperate. What the farmer was paying for was not merely money but speed and discretion, and these have a price.\n\nNone of this makes the moneylender a benefactor. His rates were often indefensible, and the stories of seized land are not invented by his critics. But the older view erred in assuming that the only thing he sold was credit, and that a cheaper seller of credit must therefore beat him. The better lesson is for the reformers. One lender displaces another only when it offers what the borrower actually values. Instead of simply trying to abolish the moneylender, policy might have asked what he was doing right, and then learned to do it at a fairer rate.",
+    "solving_time_seconds": 90,
+    "stem": "Which of the following best describes the author's attitude towards the older economists' view of the village moneylender?",
+    "step_by_step_solution": [
+      "The question asks for the author's own attitude to the older economists' view, not for the view itself. First separate what the economists believed from what the author says in reply.",
+      "The economists held that the moneylender was a parasite and that cheap formal credit would drive him out. The author does not dispute the first part: 'His rates were often indefensible, and the stories of seized land are not invented by his critics.'",
+      "The author departs from the second part. When farmers kept borrowing from him, the author says of the 'proof of ignorance' explanation: 'I think that explanation is too easy.'",
+      "The author then names the flaw: 'the older view erred in assuming that the only thing he sold was credit.' Farmers were also paying for speed and discretion. So the author accepts the picture of exploitation but finds the account of why he survived incomplete. This is option A.",
+      "Option C copies the first half of A but adds agreement that farmers were poorly informed. The author calls that explanation 'too easy', so C is only half true.",
+      "Option B is too strong: the author says 'None of this makes the moneylender a benefactor.' Option D narrows the criticism to the banks alone, but the author's main charge is against the economists' assumption about what the moneylender sold.",
+      "Hence, the answer is option A: Accepting its picture of exploitation, but finding its explanation of the moneylender's survival incomplete."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

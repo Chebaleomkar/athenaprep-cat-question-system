@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019221000000000002,
+  "duration_seconds": 6.703,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 80,
+    "reason": "Option C closely paraphrases the final lines ('Something is missing when she defers. It does not follow that she should not have deferred'). A is directly rejected in paragraph 2, where the oddity survives even with an infallible friend. B's 'only if' has no support, and D distorts the doctor example. The passage is abstract but clearly signposted, and the only mild traps are A and D for hasty readers."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

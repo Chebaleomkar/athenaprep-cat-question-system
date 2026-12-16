@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019556999999999998,
+  "duration_seconds": 8.718,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 66,
+    "reason": "The two congruences combine to N ≡ 17 (mod 24), giving 37 three-digit values (113 to 977). Removing the 7 multiples of 5 leaves 30, option B. This is a standard remainder/LCM method with a short count. The non-coprime moduli, the endpoint counting and the final exclusion add some room for slips, and 37, 31 and 7 are trap options, but most serious aspirants should finish within 2 minutes."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0312014,
+  "duration_seconds": 11.203,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.97,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "subset sum",
+        "depends_on": [],
+        "text": "Appointments before Arjun must fill 9:00 to 11:00, i.e. 120 minutes, and cannot include Dev. From 30, 45, 45 and 75, the only sets are {Chitra, Farhan}, {Esha, Farhan} and {Bela, Chitra, Esha}."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          0
+        ],
+        "text": "If Bela, Chitra and Esha were all before Arjun, two appointments between Bela and Arjun would force Bela to be first, contradicting Esha being before Bela. So this set is rejected and exactly two patients precede Arjun, one of them Farhan."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Arjun is therefore third, Dev fourth and Bela sixth, with the fifth place going to whichever of Chitra or Esha is not before Arjun."
+      },
+      {
+        "concept": "elapsed time",
+        "depends_on": [
+          2
+        ],
+        "text": "Chitra and Esha both take 45 minutes, so in either case Bela starts at 11:00 + 30 + 30 + 45 minutes = 12:45."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

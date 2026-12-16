@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021261,
+  "duration_seconds": 9.844,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 82,
+    "reason": "Chemistry before Astronomy before Design rules out Monday for Astronomy, leaving Wednesday or Friday. If it is Friday, Design is immediately Saturday. If it is Wednesday, the Economics-Finance gap and Botany before Economics force Finance on Tuesday, Economics on Friday, Botany on Thursday and Design on Saturday. The answer is D. This is a standard single-line arrangement with only two short cases, and both give the same day. Even aspirants who check only one case reach the right option, so accuracy should be high."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

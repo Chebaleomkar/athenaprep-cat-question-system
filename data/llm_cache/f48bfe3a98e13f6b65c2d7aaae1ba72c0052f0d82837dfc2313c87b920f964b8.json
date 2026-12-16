@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0602304,
+  "duration_seconds": 27.406,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student finds N = 24k + 17 with k from 4 to 40 and counts 37 values. They forget to remove the numbers that are divisible by 5.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student correctly finds that 7 values of k give multiples of 5, but reports this count. The question asks for the numbers that are not divisible by 5.",
+        "option": "C"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student finds 37 values and removes only 6 of the multiples of 5. They count (37 − 7)/5 = 6 and forget to add 1 for the first term, so they get 37 − 6 = 31.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "37",
+      "B": "30",
+      "C": "7",
+      "D": "31"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "How many three-digit positive integers N leave remainder 5 when divided by 12 and remainder 1 when divided by 8, and are not divisible by 5?",
+    "step_by_step_solution": [
+      "Remainder 5 on division by 12 and remainder 1 on division by 8 are compatible, since both give remainder 1 on division by 4. The smallest common solution is 17, because 17 = 12 + 5 = 2 × 8 + 1.",
+      "LCM(12, 8) = 24, so all numbers satisfying both conditions have the form N = 24k + 17.",
+      "For N to be three-digit, 100 ≤ 24k + 17 ≤ 999. This gives 83 ≤ 24k ≤ 982, so k runs from 4 to 40 (k = 3 gives 89 and k = 41 gives 1001).",
+      "The number of values of k is 40 − 4 + 1 = 37. These are the numbers that satisfy both remainder conditions.",
+      "Now apply the restriction that N is not divisible by 5. N is divisible by 5 when 24k + 17 ≡ 0 (mod 5), that is 4k + 2 ≡ 0, so 4k ≡ 3 (mod 5). Since 4 × 2 = 8 ≡ 3, this means k ≡ 2 (mod 5).",
+      "The values of k in 4 to 40 with k ≡ 2 (mod 5) are 7, 12, 17, 22, 27, 32, 37. That is 7 values, for example N = 185 and N = 905.",
+      "The required count is 37 − 7 = 30.",
+      "Hence, the answer is option B: 30."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

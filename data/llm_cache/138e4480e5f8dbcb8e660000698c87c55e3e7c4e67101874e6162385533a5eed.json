@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0485781,
+  "duration_seconds": 20.14,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student starts from k = 1 and drops the number 4, thinking a number equal to the remainder is not allowed. Counting k = 1 to 10 gives 10.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student counts k = 0 to 11 and includes 202, which is not less than 200. Using 200 ÷ 18 ≈ 11 as the top value of k and then adding 1 gives 12.",
+        "option": "C"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses the product 6 × 9 = 54 in place of the LCM 18. The numbers are then 54k + 4 below 200, which are 4, 58, 112 and 166, giving 4.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "4"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 60,
+    "stem": "How many positive integers less than 200 leave a remainder of 4 when divided by each of 6 and 9?",
+    "step_by_step_solution": [
+      "A number that leaves remainder 4 on division by both 6 and 9 is 4 more than a common multiple of 6 and 9. The remainder 4 is less than both divisors, so this is valid.",
+      "LCM(6, 9) = 18, so the numbers have the form N = 18k + 4, where k is a non-negative integer.",
+      "Upper bound: 18k + 4 < 200 gives 18k < 196, so k ≤ 10. Check: k = 10 gives 184, and k = 11 gives 202, which is too large.",
+      "The smallest value is k = 0, which gives N = 4. This is a positive integer and it leaves remainder 4 on division by 6 and by 9, so it counts.",
+      "The values of k run from 0 to 10 inclusive, so the count is 10 − 0 + 1 = 11.",
+      "Hence, the answer is option B: 11."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

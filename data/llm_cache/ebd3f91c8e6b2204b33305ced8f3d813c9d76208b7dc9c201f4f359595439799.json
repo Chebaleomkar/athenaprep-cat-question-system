@@ -1,0 +1,44 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0239054,
+  "duration_seconds": 8.578,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.985,
+      "C": 0.005,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "Chinese remainder theorem",
+        "depends_on": [],
+        "text": "N ≡ 5 (mod 12) and N ≡ 7 (mod 10) combine, with LCM 60 and smallest solution 17, to give N = 60k + 17."
+      },
+      {
+        "concept": "modular arithmetic",
+        "depends_on": [
+          0
+        ],
+        "text": "Divisibility by 7 requires 4k + 3 ≡ 0 (mod 7), so k ≡ 1 (mod 7), giving N = 420m + 77."
+      },
+      {
+        "concept": "arithmetic progression",
+        "depends_on": [
+          1
+        ],
+        "text": "The three-digit values are 497 and 917 only (77 is too small, 1337 too large), and their sum is 1414."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

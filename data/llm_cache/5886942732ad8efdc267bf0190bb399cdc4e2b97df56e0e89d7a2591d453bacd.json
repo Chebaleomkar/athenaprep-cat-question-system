@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10869920000000001,
+  "duration_seconds": 44.14,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student sees that the principle cannot justify treatment and assumes that doing nothing is the reversible default. The author blocks this: 'abstention is itself irreversible'. Non-intervention is also a decision with a possible permanent loss, so the principle gives no ground for treating only when loss is certain.",
+        "option": "A"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The first half is true, since the passage says cleaning and adhesives cannot be wholly undone. The student then adopts the conclusion of the conservators the author argues against. The author calls dropping the older term 'a mistake' and says lowering the standard loses the discipline.",
+        "option": "B"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student takes the passage's remark that retouching is 'reversible in principle' and makes it a boundary for the whole principle. The passage uses retouching only as one example, notes that even it may disturb the paint beneath, and defends the principle as a general guide to the restorer's conduct.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "Because leaving a painting untouched is the one fully reversible course, a conservator should intervene only when loss would otherwise be certain.",
+      "B": "Because cleaning and adhesives cannot be undone, the principle of reversibility is best replaced by the weaker standard of retreatability.",
+      "C": "Because only retouching can even in principle be fully undone, the principle should be applied to retouching and not to other treatments.",
+      "D": "The principle is worth keeping for the care it induces in the conservator even though it is never fully met, but it cannot settle whether to intervene."
+    },
+    "passage_or_set_context": "Modern codes of conservation hold that any treatment of an old painting should be reversible: whatever the conservator adds ought to be removable later without harm to the original. The reasoning is a kind of humility. Today's best practice will look like tomorrow's error, and the earlier restorers who overpainted whole skies, lined canvases with hot wax or scrubbed surfaces with strong solvents were not careless people. They were confident ones, and their successors have spent decades undoing their work.\n\nYet strict reversibility is rarely attainable. Varnish removed in cleaning cannot be put back as the same layer. An adhesive that has soaked into a cracked panel can be softened but never wholly drawn out. Even retouching, which is reversible in principle, may need solvents that disturb the paint beneath it. Some conservators conclude that the word is a kind of false advertising and propose 'retreatability' in its place: a treatment should at least not prevent future treatment. This is a weaker promise but, they say, the only one that can honestly be kept.\n\nIt would be a mistake to drop the older term on those grounds. The principle was never chiefly a description of what happens to the object. It governs the frame of mind of the person who works on it. A conservator who must plan for the removal of what she adds will choose the gentler material, test it in an inconspicuous corner and record what she has done. A rule that cannot be fully met can still discipline conduct, and the discipline is lost if the standard is lowered to what is always achievable.\n\nThe same reasoning shows where the principle stops. It can rank one treatment above another, but it cannot say whether to treat at all. A flaking surface left alone may be lost, and so abstention is itself irreversible. Reversibility tells the conservator how to act once she has decided to act. The decision comes from elsewhere.",
+    "solving_time_seconds": 200,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "Find the author's position on the principle. The author rejects the proposal to abandon it: 'It would be a mistake to drop the older term on those grounds.' The reason given is that the principle 'governs the frame of mind of the person who works on it', so that 'A rule that cannot be fully met can still discipline conduct'.",
+      "Find the qualification. The author adds that the principle has a limit: 'It can rank one treatment above another, but it cannot say whether to treat at all.' The decision to intervene 'comes from elsewhere'.",
+      "The correct option must hold both parts together. The principle is valuable for the conduct it shapes although it is never fully achieved, and it does not decide whether to treat. This is option D.",
+      "Option A uses the idea that leaving a painting alone is the safe, reversible course. The passage denies this: 'A flaking surface left alone may be lost, and so abstention is itself irreversible.'",
+      "Option B restates the view of the conservators whom the author answers. The author says it is a mistake to drop the term, and argues that 'the discipline is lost if the standard is lowered to what is always achievable.'",
+      "Option C turns one example into a rule. Retouching is called reversible 'in principle', but it 'may need solvents that disturb the paint beneath it'. The passage never restricts the principle to retouching, and it defends the principle as a guide to conduct in all treatment.",
+      "Hence, the answer is option D: The principle is worth keeping for the care it induces in the conservator even though it is never fully met, but it cannot settle whether to intervene."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.20170939999999998,
+  "duration_seconds": 102.907,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student builds the positional layouts and then does not use clue 8 properly. They accept X2 (Farhan 1, Esha 3, Gauri 5, Harsh 7) or Y3, where both of Dev's neighbours face outward. In both, Gauri is opposite Farhan, giving Gauri.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student stops at the first layout that fits the positional clues, X4 (Harsh 1, Esha 3, Gauri 5, Farhan 7). Esha is then opposite Farhan. They do not carry the other layouts through clues 7 and 8, so they miss that X4 puts two outward-facing people next to Dev.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student answers who sits next to Farhan instead of who sits opposite him. In X1 and Y4, Charu is Farhan's neighbour, so Charu looks plausible.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Gauri",
+      "B": "Harsh",
+      "C": "Esha",
+      "D": "Charu"
+    },
+    "passage_or_set_context": "Eight friends, Aarav, Bhavna, Charu, Dev, Esha, Farhan, Gauri and Harsh, sit around a circular table with eight equally spaced seats. Each person faces either the centre of the table or outward, away from the centre. \"Next to\" means in an adjacent seat. \"Opposite\" means directly across the table. \"Two seats away\" means exactly one person sits between them. The following are known.\n\n1. Aarav sits directly opposite Dev.\n2. Bhavna sits exactly two seats away from Aarav (on either side).\n3. Charu sits next to neither Aarav nor Dev.\n4. Esha sits next to Bhavna.\n5. Farhan sits next to Aarav.\n6. Gauri sits next to Charu.\n7. Esha and Gauri face outward, and Harsh faces the centre.\n8. The two people sitting next to Dev face opposite directions, so one faces the centre and the other faces outward.",
+    "solving_time_seconds": 330,
+    "stem": "Who sits directly opposite Farhan?",
+    "step_by_step_solution": [
+      "Number the seats 0 to 7 around the table with Aarav in seat 0. By clue 1, Dev is in seat 4. Opposite seats are 0-4, 1-5, 2-6 and 3-7.",
+      "Clue 2 puts Bhavna in seat 2 or 6. Clue 3 rules out the seats next to Aarav (1, 7) and next to Dev (3, 5) for Charu, so Charu is in seat 2 or 6. Hence Bhavna and Charu take seats 2 and 6 in some order, which gives two cases. Esha, Farhan, Gauri and Harsh fill seats 1, 3, 5 and 7.",
+      "Case X (Bhavna in 2, Charu in 6). Esha is in 1 or 3 (clue 4), Farhan in 1 or 7 (clue 5) and Gauri in 5 or 7 (clue 6). The layouts (seats 1, 3, 5, 7) are: X1 = Esha, Harsh, Gauri, Farhan; X2 = Farhan, Esha, Gauri, Harsh; X3 = Farhan, Esha, Harsh, Gauri; X4 = Harsh, Esha, Gauri, Farhan.",
+      "Case Y (Bhavna in 6, Charu in 2). Esha is in 5 or 7, Farhan in 1 or 7 and Gauri in 1 or 3. The layouts (seats 1, 3, 5, 7) are: Y1 = Farhan, Gauri, Esha, Harsh; Y2 = Gauri, Harsh, Esha, Farhan; Y3 = Harsh, Gauri, Esha, Farhan; Y4 = Farhan, Gauri, Harsh, Esha.",
+      "Apply clues 7 and 8. Dev's neighbours are in seats 3 and 5. Esha and Gauri both face outward, so they cannot be Dev's two neighbours together. X2 (Esha 3, Gauri 5) and X4 (Esha 3, Gauri 5) fail. Y1 (Gauri 3, Esha 5) and Y3 (Gauri 3, Esha 5) fail.",
+      "The survivors are X1 (Harsh 3, Gauri 5), X3 (Esha 3, Harsh 5), Y2 (Harsh 3, Esha 5) and Y4 (Gauri 3, Harsh 5). In each, Dev has one outward-facing neighbour and Harsh, who faces the centre, is the other. All four are consistent with every clue.",
+      "Find Farhan's opposite in each survivor. X1: Farhan 7, opposite seat 3 = Harsh. X3: Farhan 1, opposite seat 5 = Harsh. Y2: Farhan 7, opposite seat 3 = Harsh. Y4: Farhan 1, opposite seat 5 = Harsh. The rest of the arrangement is not fixed, but the answer is the same in all four.",
+      "Hence, the answer is option B: Harsh."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

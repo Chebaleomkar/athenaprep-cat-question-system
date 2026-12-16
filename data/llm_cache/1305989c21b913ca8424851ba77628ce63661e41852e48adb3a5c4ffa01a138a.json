@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.016869000000000002,
+  "duration_seconds": 7.391,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 62,
+    "reason": "The 13-14-15 triangle is very familiar: area 84, inradius 4, altitude to BC 12. The line is the other tangent parallel to BC, so it lies 2r = 8 from BC, leaving a small similar triangle of height 4 (ratio 1/3) and area 28/3. The quadrilateral is 84 - 28/3 = 224/3. The one real insight is that the distance is 2r, followed by standard similarity. Mild traps are using r instead of 2r, or marking the small triangle's area (28/3), which is an option. Serious aspirants should finish within 2 minutes, though some will miss the tangent set-up."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018723999999999998,
+  "duration_seconds": 7.109,
+  "output": {
+    "code": "import json\nfrom sympy import symbols, solve, simplify, Rational\n\nx = symbols('x')\nroots = solve(x**2 + 3*x - 2, x)\na, b = roots\n\n# Evaluate for both labelings of the roots\nvalues = set()\nfor p, q in ((a, b), (b, a)):\n    values.add(simplify(p**2/q + q**2/p))\n\n# Cross-check with Vieta: (s^3 - 3ps)/p\ns, pr = Rational(-3), Rational(-2)\nvieta = (s**3 - 3*pr*s) / pr\nassert all(simplify(v - vieta) == 0 for v in values)\n\noptions = {\n    \"A\": Rational(-45, 2),\n    \"B\": Rational(9, 2),\n    \"C\": Rational(-9, 2),\n    \"D\": Rational(45, 2),\n}\nvalid = [k for k in sorted(options)\n         if all(simplify(v - options[k]) == 0 for v in values)]\nprint(json.dumps({\"solution_count\": len(values), \"valid_options\": valid}))\n",
+    "plan": "The program solves the quadratic exactly with sympy and evaluates α²/β + β²/α for both orderings of the roots, cross-checking with Vieta's formulas. It then compares each option's exact rational value with the derived value independently."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

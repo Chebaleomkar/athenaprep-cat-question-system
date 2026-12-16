@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.014924,
+  "duration_seconds": 5.687,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\ntrain = Fraction(100)\nplatform = Fraction(200)\nspeed = Fraction(36) * Fraction(1000, 3600)  # m/s\n\n# Front at platform start at t=0; rear leaves platform end when\n# speed * t - train = platform\ntime_taken = (train + platform) / speed\n\noptions = {\n    \"A\": Fraction(30),\n    \"B\": Fraction(20),\n    \"C\": Fraction(10),\n    \"D\": Fraction(25, 3),\n}\n\nvalid = [k for k in sorted(options) if options[k] == time_taken]\nprint(json.dumps({\"solution_count\": 1, \"valid_options\": valid}))\n",
+    "plan": "Convert 36 km/h to m/s exactly, then divide the total distance covered by the front (train length plus platform length) by the speed to get the crossing time. Each option's value is compared separately with this exact time using Fractions."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

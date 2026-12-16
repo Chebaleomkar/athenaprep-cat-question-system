@@ -1,0 +1,220 @@
+{
+  "fitted": {
+    "text": 0.81,
+    "structure": 0.85
+  },
+  "in_dedup_py": {
+    "text": 0.81,
+    "structure": 0.85
+  },
+  "with_judge": {
+    "all": {
+      "duplicates": 23,
+      "caught": 23,
+      "not_duplicates": 21,
+      "false_alarms": 0
+    },
+    "heldout": {
+      "duplicates": 9,
+      "caught": 9,
+      "not_duplicates": 10,
+      "false_alarms": 0
+    },
+    "semantic": {
+      "duplicates": 4,
+      "caught": 4,
+      "not_duplicates": 0,
+      "false_alarms": 0
+    }
+  },
+  "pairs": 40,
+  "splits": {
+    "calibration": {
+      "pairs": 22,
+      "duplicates": 11,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    },
+    "heldout": {
+      "pairs": 18,
+      "duplicates": 8,
+      "tp": 8,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "errors": [
+        {
+          "pair_id": "P08",
+          "kind": "same_topic",
+          "label": "not_duplicate",
+          "section": "QUANT",
+          "text": 0.774,
+          "structure": 0.88
+        }
+      ]
+    }
+  },
+  "score_ranges": {
+    "duplicate_text": {
+      "n": 13,
+      "text_min": 0.873,
+      "text_max": 1.0,
+      "structure_min": 0.845,
+      "structure_max": 1.0
+    },
+    "duplicate_structure": {
+      "n": 6,
+      "text_min": 0.803,
+      "text_max": 0.921,
+      "structure_min": 0.905,
+      "structure_max": 1.0
+    },
+    "not_duplicate": {
+      "n": 21,
+      "text_min": 0.31,
+      "text_max": 0.774,
+      "structure_min": 0.452,
+      "structure_max": 0.88
+    }
+  },
+  "semantic_pairs": [
+    {
+      "pair_id": "P39",
+      "section": "VARC",
+      "split": "calibration",
+      "text": 0.842,
+      "structure": 0.842,
+      "flagged": true
+    },
+    {
+      "pair_id": "P40",
+      "section": "VARC",
+      "split": "heldout",
+      "text": 0.771,
+      "structure": 0.771,
+      "flagged": false
+    },
+    {
+      "pair_id": "P41",
+      "section": "VARC",
+      "split": "calibration",
+      "text": 0.887,
+      "structure": 0.887,
+      "flagged": true
+    },
+    {
+      "pair_id": "P42",
+      "section": "DILR",
+      "split": "calibration",
+      "text": 0.809,
+      "structure": 0.809,
+      "flagged": false
+    }
+  ],
+  "by_kind": {
+    "generic_stem_other_passage": {
+      "n": 3,
+      "text": [
+        0.452,
+        0.628
+      ],
+      "structure": [
+        0.452,
+        0.628
+      ]
+    },
+    "number_swap": {
+      "n": 6,
+      "text": [
+        0.803,
+        0.921
+      ],
+      "structure": [
+        0.905,
+        1.0
+      ]
+    },
+    "options_changed": {
+      "n": 6,
+      "text": [
+        0.977,
+        1.0
+      ],
+      "structure": [
+        0.99,
+        1.0
+      ]
+    },
+    "paraphrase": {
+      "n": 7,
+      "text": [
+        0.873,
+        0.917
+      ],
+      "structure": [
+        0.845,
+        0.943
+      ]
+    },
+    "same_passage_other_question": {
+      "n": 2,
+      "text": [
+        0.585,
+        0.7
+      ],
+      "structure": [
+        0.585,
+        0.7
+      ]
+    },
+    "same_set_other_question": {
+      "n": 1,
+      "text": [
+        0.69,
+        0.69
+      ],
+      "structure": [
+        0.639,
+        0.639
+      ]
+    },
+    "same_topic": {
+      "n": 6,
+      "text": [
+        0.583,
+        0.774
+      ],
+      "structure": [
+        0.583,
+        0.88
+      ]
+    },
+    "same_topic_same_domain": {
+      "n": 2,
+      "text": [
+        0.728,
+        0.742
+      ],
+      "structure": [
+        0.728,
+        0.742
+      ]
+    },
+    "unrelated": {
+      "n": 7,
+      "text": [
+        0.31,
+        0.686
+      ],
+      "structure": [
+        0.463,
+        0.806
+      ]
+    }
+  }
+}

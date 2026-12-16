@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10845199999999999,
+  "duration_seconds": 52.094,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "It is attractive because it gives a believable mechanism for why the task would improve retention, so it seems to support the argument. But a supporting mechanism is not a required assumption. The task could improve retention by screening candidates, even if hires do not say it showed them the job accurately. It also does nothing about the unequal time windows of the two figures.",
+        "option": "A"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student notices that the evidence is stated as percentages and assumes the conclusion needs the number of hires to be comparable, as in share-versus-amount arguments. But the conclusion is about the likelihood of staying, which is a share. Negating B, with fewer hires later, leaves the comparison of 15 per cent with 24 per cent unaffected.",
+        "option": "B"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student is drawn to the idea that retention for a year matters because it leads to longer service. The conclusion, however, is only that hires are more likely to stay for a full year. Negating D leaves that claim intact.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Hires who completed the task generally say that it gave them an accurate picture of the work they would be doing.",
+      "B": "Dhanvi made at least as many hires in the two years since the task began as it did in the two years before it.",
+      "C": "Recent hires who have yet to complete a year will not leave in their remaining months at a rate that pushes the first-year share back towards 24 per cent.",
+      "D": "A new hire who stays with Dhanvi for a full year is likely to remain with the firm for several years after that."
+    },
+    "passage_or_set_context": "Two years ago Dhanvi Engineering began requiring every shortlisted candidate to complete a paid work-sample task. Before then, 24 per cent of new hires left within their first year. Of the people hired in the two years since, 15 per cent have already left within their first year. The head of HR concludes that the task has made new hires more likely to stay for a full year.",
+    "solving_time_seconds": 120,
+    "stem": "Which of the following is an assumption on which the head of HR's conclusion depends?",
+    "step_by_step_solution": [
+      "The evidence compares two figures: 24 per cent of earlier hires left within a year, and 15 per cent of later hires 'have already left within their first year'. The conclusion is that the task made new hires more likely to stay for a full year.",
+      "Check whether the two figures measure the same thing. The 24 per cent covers hires who all completed their first year. The 15 per cent covers hires from the last two years, and those hired in the past twelve months have not yet had a full year in which to leave.",
+      "So 15 per cent may understate the final first-year share for the recent group. If those still inside their first year leave later at the usual rate, the share could rise towards 24 per cent and the apparent improvement would disappear.",
+      "The argument therefore needs the recent hires still inside their first year not to leave at a rate that closes the gap. This is option C. Negation test: if they do leave at such a rate, the final share is near 24 per cent and the conclusion fails. So C is required.",
+      "Option A would make the task's benefit more plausible, but negating it does not damage the conclusion. Hires could stay longer because the task screened out unsuitable candidates, even if they do not feel it gave an accurate picture.",
+      "Option B treats a share as an amount. The conclusion compares rates of leaving, so the number of hires in each period does not matter. Option D goes beyond the conclusion, which concerns only the first year.",
+      "Hence, the answer is option C: Recent hires who have yet to complete a year will not leave in their remaining months at a rate that pushes the first-year share back towards 24 per cent."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

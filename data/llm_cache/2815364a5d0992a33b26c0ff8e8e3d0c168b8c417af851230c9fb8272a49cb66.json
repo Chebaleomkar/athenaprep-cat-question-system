@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021677,
+  "duration_seconds": 8.844,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 74,
+    "reason": "This is a standard alternating-pipes problem. With a capacity of 24 units, P nets +6 per hour and Q nets +1 with the drain open, so each 2-hour cycle adds 7. After 6 hours the cistern holds 21 units, and P fills the last 3 in half an hour, giving 6 h 30 min (B). The method is obvious and the arithmetic is light. The only real trap is averaging the rate over the cycle, which gives 6 h 51 min (C), and most serious aspirants know to avoid it."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

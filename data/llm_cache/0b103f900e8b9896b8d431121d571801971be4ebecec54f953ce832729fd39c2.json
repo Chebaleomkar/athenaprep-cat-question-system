@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0654234,
+  "duration_seconds": 28.219,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "In the case x < −3 the student solves 2 − 3x = 13 but writes x = +11/3, losing the negative sign when dividing by −3. They then add 5 + 11/3 = 26/3, ignoring that 11/3 does not lie in x < −3.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student keeps x = −5 from the middle case without checking it against −3 ≤ x < 5/2. They also keep x = −11/3 and x = 5, so the sum is 5 − 5 − 11/3 = −11/3.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student solves only the case x ≥ 5/2, gets x = 5, and never examines x < −3. They report 5 as the sum.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "4/3",
+      "B": "26/3",
+      "C": "−11/3",
+      "D": "5"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "What is the sum of all real values of x that satisfy |2x − 5| + |x + 3| = 13?",
+    "step_by_step_solution": [
+      "The expressions inside the moduli change sign at x = 5/2 and x = −3. So consider three intervals: x ≥ 5/2, −3 ≤ x < 5/2 and x < −3.",
+      "For x ≥ 5/2, both expressions are non-negative. The equation becomes (2x − 5) + (x + 3) = 3x − 2 = 13, so x = 5. This satisfies x ≥ 5/2, so it is valid.",
+      "For −3 ≤ x < 5/2, |2x − 5| = 5 − 2x and |x + 3| = x + 3. The equation becomes 8 − x = 13, so x = −5. This is not in the interval, so it is rejected.",
+      "For x < −3, both expressions are negative. The equation becomes (5 − 2x) + (−x − 3) = 2 − 3x = 13, so 3x = −11 and x = −11/3. Since −11/3 ≈ −3.67 < −3, it is valid.",
+      "Check: x = 5 gives 5 + 8 = 13. x = −11/3 gives 37/3 + 2/3 = 13.",
+      "The valid solutions are 5 and −11/3, and their sum is 5 − 11/3 = 4/3.",
+      "Hence, the answer is option A: 4/3."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

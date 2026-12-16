@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0494089,
+  "duration_seconds": 21.531,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student assumes that equal profit and loss percentages cancel out. This holds only when the cost prices are equal. Here the cost prices are ₹2,000 and ₹3,000, so it does not hold.",
+        "option": "B"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student finds the loss of ₹200 correctly but divides it by the total selling price (₹4,800) instead of the total cost price. This gives 200/4,800 = 4 1/6%.",
+        "option": "C"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student finds the 4% difference but reverses the sign. They treat the saree with the lower cost price as the one that carries more weight, and so conclude a profit.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "A loss of 4%",
+      "B": "Neither profit nor loss",
+      "C": "A loss of 4 1/6%",
+      "D": "A profit of 4%"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 75,
+    "stem": "Meera sells two sarees at ₹2,400 each. On one saree she makes a profit of 20% on its cost price, and on the other she makes a loss of 20% on its cost price. What is her overall result on the two sarees together?",
+    "step_by_step_solution": [
+      "For the saree sold at 20% profit, 1.2 × CP = 2,400, so CP = ₹2,000.",
+      "For the saree sold at 20% loss, 0.8 × CP = 2,400, so CP = ₹3,000.",
+      "Total cost price = 2,000 + 3,000 = ₹5,000. Total selling price = 2 × 2,400 = ₹4,800.",
+      "Since 4,800 < 5,000, there is a loss of ₹200. As a percentage of the total cost price, this is 200/5,000 × 100 = 4%.",
+      "Hence, the answer is option A: A loss of 4%."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

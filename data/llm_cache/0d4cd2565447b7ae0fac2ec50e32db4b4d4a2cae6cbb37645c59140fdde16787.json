@@ -1,0 +1,53 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0324614,
+  "duration_seconds": 13.157,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.005,
+      "C": 0.01,
+      "D": 0.98
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "workload lower bound",
+        "depends_on": [],
+        "text": "Total work is 7+3+2+2+2+5+5 = 26 hours, so two cooks need at least 13 hours, and 13 is possible only if neither cook is ever idle."
+      },
+      {
+        "concept": "precedence constraint",
+        "depends_on": [
+          0
+        ],
+        "text": "To finish in 13 hours, G must start by hour 8, so A, E and F must be done by hour 8. This forces A (7 h) on one cook and E and F (7 h) on the other, so G starts at hour 7 or 8."
+      },
+      {
+        "concept": "idle time analysis",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "The cook doing G then has exactly 1 spare hour besides 7 h of A or E+F and 5 h of G. No job lasts 1 hour, so that cook must be idle and 13 hours is impossible."
+      },
+      {
+        "concept": "schedule construction",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "A 14-hour schedule exists: one cook does A (0-7), G (7-12), C (12-14); the other does E and F (0-7), B (7-10), D (10-12). So the minimum is 14 hours."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

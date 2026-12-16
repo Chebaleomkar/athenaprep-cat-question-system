@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.09464700000000001,
+  "duration_seconds": 43.219,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student overlooks clue 5, which keeps Aarav out of slot 6. Aarav in slot 6 with Bhavna in slot 3 then gives Farhan, Chirag, Bhavna, Eshwar, Divya, Aarav. Here Bhavna follows Chirag, so the student picks Bhavna.",
+        "option": "B"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student finds the right orders but reverses the direction of the question. Farhan is immediately before Chirag in both valid orders, so the student picks Farhan.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student mixes up the person named in clue 3. Divya is the one immediately after Eshwar, not after Chirag, so the student picks Divya.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Aarav",
+      "B": "Bhavna",
+      "C": "Farhan",
+      "D": "Divya"
+    },
+    "passage_or_set_context": "Six students, Aarav, Bhavna, Chirag, Divya, Eshwar and Farhan, each give a presentation in a seminar. The presentations are in six consecutive slots numbered 1 to 6, one student per slot, and no student presents twice.\n\n1. Exactly two presentations take place between Aarav's and Bhavna's presentations. They can be in either order.\n2. Chirag presents before Aarav.\n3. Divya presents in the slot immediately after Eshwar's slot.\n4. Farhan presents before Chirag.\n5. Aarav does not present in slot 6.",
+    "solving_time_seconds": 180,
+    "stem": "Who presents in the slot immediately after Chirag's slot?",
+    "step_by_step_solution": [
+      "Clue 1 puts Aarav and Bhavna three slots apart: slots (1,4), (2,5) or (3,6), in either order.",
+      "Pair (1,4): Chirag is before Aarav, so Aarav is not in slot 1. Aarav is in slot 4 and Bhavna in slot 1. Slots 2, 3, 5 and 6 remain. Eshwar and Divya need consecutive slots, which are (2,3) or (5,6). With (2,3), Chirag has no slot before slot 4. So Eshwar is in 5 and Divya in 6. Chirag and Farhan take slots 2 and 3, and clue 4 gives Farhan 2 and Chirag 3. Order: Bhavna, Farhan, Chirag, Aarav, Eshwar, Divya.",
+      "Pair (2,5): If Aarav is in slot 2, Chirag is in slot 1, and Farhan cannot be before him. If Aarav is in slot 5, Bhavna is in slot 2. Eshwar and Divya must take slots 3 and 4, so Chirag and Farhan take slots 1 and 6. Chirag must be before Aarav, so he is in slot 1, and Farhan in slot 6 is not before him. Both fail.",
+      "Pair (3,6): Clue 5 rules out Aarav in slot 6. So Aarav is in slot 3 and Bhavna in slot 6. Chirag is in slot 1 or 2. Eshwar and Divya cannot use slots 1 and 2, because Chirag needs one of them. So they take slots 4 and 5, and Chirag and Farhan take slots 1 and 2. Clue 4 gives Farhan 1 and Chirag 2. Order: Farhan, Chirag, Aarav, Eshwar, Divya, Bhavna.",
+      "Only two orders survive. In the first, Chirag is in slot 3 and Aarav in slot 4. In the second, Chirag is in slot 2 and Aarav in slot 3. In both, Aarav presents immediately after Chirag.",
+      "Hence, the answer is option A: Aarav."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.06285,
+  "duration_seconds": 24.563,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student finds N = 77 + 420t correctly but forgets that N must have exactly three digits. They include 77 and get 77 + 497 + 917 = 1491.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds the valid numbers 497 and 917 but reports only the largest, 917. The question asks for the sum of all such integers.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student includes 1337, the next term of the sequence, which is already a four-digit number. They get 497 + 917 + 1337 = 2751. They also drop 77, so they apply the digit bound at one end only.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "1491",
+      "B": "917",
+      "C": "1414",
+      "D": "2751"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 170,
+    "stem": "A positive integer N has exactly three digits. When N is divided by 12 the remainder is 5, and when N is divided by 10 the remainder is 7. N is also a multiple of 7. What is the sum of all such integers N?",
+    "step_by_step_solution": [
+      "N leaves remainder 5 on division by 12, so N ≡ 1 (mod 4) and N ≡ 2 (mod 3). N leaves remainder 7 on division by 10, so N ≡ 1 (mod 2) and N ≡ 2 (mod 5).",
+      "Combine the conditions: N ≡ 1 (mod 4), N ≡ 2 (mod 3) and N ≡ 2 (mod 5). Since 17 satisfies all three (17 = 4×4+1 = 3×5+2 = 5×3+2), N ≡ 17 (mod 60).",
+      "Now N is a multiple of 7. Write N = 17 + 60k. Then 17 + 60k ≡ 3 + 4k ≡ 0 (mod 7), so 4k ≡ 4 (mod 7), which gives k ≡ 1 (mod 7).",
+      "With k = 1 + 7t, N = 77 + 420t. The values are 77, 497, 917, 1337, ...",
+      "Only 497 and 917 have exactly three digits. 77 has two digits and 1337 has four.",
+      "Check: 497 = 12×41 + 5 = 10×49 + 7 = 7×71, and 917 = 12×76 + 5 = 10×91 + 7 = 7×131.",
+      "The sum is 497 + 917 = 1414.",
+      "Hence, the answer is option C: 1414."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

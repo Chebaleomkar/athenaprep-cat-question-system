@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017977,
+  "duration_seconds": 5.75,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 80,
+    "reason": "The passage is short and clear, and option A closely paraphrases its central contrast: the councillors saw that sickness followed ships, while the corrupted-air theory implied that keeping strangers away did little good. B is the only mildly tempting distractor, but the text says the council did not refute the physicians or wait for the argument to be settled, and nothing supports a private belief. C claims an effectiveness that is never stated, and D invents an objection by the physicians. Elimination is quick, with no fine distinction between close options."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

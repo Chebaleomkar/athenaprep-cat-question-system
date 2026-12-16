@@ -1,0 +1,43 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020189399999999996,
+  "duration_seconds": 7.203,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.004,
+      "C": 0.002,
+      "D": 0.004
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "Pythagoras theorem",
+        "depends_on": [],
+        "text": "Hypotenuse AC = sqrt(15^2 + 20^2) = 25 cm."
+      },
+      {
+        "concept": "area of triangle",
+        "depends_on": [],
+        "text": "Area of triangle ABC = (1/2)(15)(20) = 150 sq cm."
+      },
+      {
+        "concept": "similar triangles",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Triangle ABD is similar to triangle ACB with hypotenuses AB = 15 and AC = 25, so the area ratio is (15/25)^2 = 9/25 and the area of ABD = 150 × 9/25 = 54 sq cm."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

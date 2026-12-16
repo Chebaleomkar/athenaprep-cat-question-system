@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0416662,
+  "duration_seconds": 18.094,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student gets α³ + β³ = 288 correctly but divides by αβ taking it as +4 instead of −4. This gives 288/4 = 72.",
+        "option": "B"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student treats αβ as +4 inside the cube formula, so 3αβ(α + β) is subtracted: 216 − 72 = 144. They then divide by the correct −4 and get −36.",
+        "option": "C"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student makes both sign slips. They take αβ = +4 in the cube formula, which gives 144, and also in the denominator, which gives 144/4 = 36.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "−72",
+      "B": "72",
+      "C": "−36",
+      "D": "36"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 90,
+    "stem": "The roots of the equation x² − 6x − 4 = 0 are α and β. What is the value of α²/β + β²/α?",
+    "step_by_step_solution": [
+      "From x² − 6x − 4 = 0, the sum of the roots is α + β = 6 and the product is αβ = −4.",
+      "Combine the fractions: α²/β + β²/α = (α³ + β³)/(αβ).",
+      "Use α³ + β³ = (α + β)³ − 3αβ(α + β).",
+      "Substitute: α³ + β³ = 216 − 3(−4)(6) = 216 + 72 = 288.",
+      "Divide by the product: 288/(−4) = −72.",
+      "Check: α = 3 + √13 and β = 3 − √13 give α³ = 144 + 40√13 and β³ = 144 − 40√13. Their sum is 288, which agrees.",
+      "Hence, the answer is option A: −72."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

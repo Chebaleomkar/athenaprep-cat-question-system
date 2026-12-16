@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0629139,
+  "duration_seconds": 26.016,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student thinks a single solution needs a root to be excluded and overlooks the repeated-root case k = 9. They add only 8 + (−16) = −8.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student remembers that x = 2 is excluded but forgets that the denominator also vanishes at x = −2. They add only 9 + 8 = 17.",
+        "option": "C"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student writes 4 + 12 + k = 0 correctly but then takes k = +16 instead of −16. They add 9 + 8 + 16 = 33.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "−8",
+      "B": "1",
+      "C": "17",
+      "D": "33"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 200,
+    "stem": "For a real number k, consider the equation (x² − 6x + k)/(x² − 4) = 0 in the real variable x. Find the sum of all values of k for which the equation has exactly one distinct real solution.",
+    "step_by_step_solution": [
+      "A solution must make the numerator zero and the denominator non-zero, so x ≠ 2 and x ≠ −2. The equation therefore has the same solutions as x² − 6x + k = 0 with x = ±2 removed.",
+      "Case 1: the discriminant is negative, that is 36 − 4k < 0, so k > 9. The numerator has no real root, so there are 0 solutions. This case is rejected.",
+      "Case 2: the discriminant is zero, so k = 9. The repeated root is x = 3, which is allowed. This gives exactly one solution, so k = 9 qualifies.",
+      "Case 3: the discriminant is positive (k < 9), so there are two distinct roots r₁ and r₂ with r₁ + r₂ = 6. Exactly one solution remains only if exactly one root is excluded.",
+      "If x = 2 is a root, then 4 − 12 + k = 0, so k = 8. The roots are 2 and 4, and only x = 4 remains. This gives exactly one solution, so k = 8 qualifies.",
+      "If x = −2 is a root, then 4 + 12 + k = 0, so k = −16. The roots are −2 and 8, and only x = 8 remains. This gives exactly one solution, so k = −16 qualifies.",
+      "Both roots cannot be excluded, because 2 + (−2) = 0 ≠ 6. Every other k < 9 gives two valid solutions.",
+      "The qualifying values are 9, 8 and −16, and their sum is 9 + 8 − 16 = 1. Hence, the answer is option B: 1."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

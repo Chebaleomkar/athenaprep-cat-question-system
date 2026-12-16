@@ -1,0 +1,60 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.034657400000000005,
+  "duration_seconds": 12.141,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.005,
+      "C": 0.985,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "alternating arrangement",
+        "depends_on": [],
+        "text": "Four people face outside and no two of them are adjacent, so directions alternate. Number the seats 0 to 7 clockwise with Arjun at 0: even seats face the centre and odd seats face outside."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "Esha is opposite Arjun at seat 4. Bhavna and Charu are at seats 1 and 2, or at seats 7 and 6, so Charu is in an even seat and faces the centre."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Deepak is opposite Bhavna, which puts him next to Esha. Farhan therefore takes Esha's other neighbouring seat, leaving Arjun's other neighbouring seat and the seat beyond it for Gauri and Harsh."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          0,
+          1,
+          2
+        ],
+        "text": "Gauri faces the centre like Charu, so she takes the even vacant seat, and Harsh takes the odd one, next to Arjun on the side away from Bhavna."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          3
+        ],
+        "text": "Harsh is not immediately anticlockwise of Arjun, so he is immediately clockwise of Arjun, with Bhavna on the anticlockwise side."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

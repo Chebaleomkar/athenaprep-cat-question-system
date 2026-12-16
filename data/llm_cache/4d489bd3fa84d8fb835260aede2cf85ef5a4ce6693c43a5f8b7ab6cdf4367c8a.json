@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.036378,
+  "duration_seconds": 11.078,
+  "output": {
+    "clarity": 4,
+    "comment": "The weakest point is step 4, repeated in the note on B: it claims the passage says a haat does not survive 'merely because it is old', but the passage says a haat does not decline merely because it is old. The quoted phrase therefore does not rule out familiarity as a reason for survival, although B still fails on 'everywhere' and on the passage's actual reason (credit, news and acquaintance). Key A is still proved by the final-paragraph thesis in steps 2 and 3, but the solution never says why a main-point answer should be tested for scope.",
+    "completeness": 4,
+    "correctness": 3,
+    "distractor_accuracy": 2,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

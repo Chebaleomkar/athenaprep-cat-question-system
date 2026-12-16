@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0243854,
+  "duration_seconds": 8.593,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "fish bones make up 40 per cent of the animal bones in the lower, older layers, but only 10 per cent in the upper, more recent layers",
+      "the later inhabitants ate less fish than the earlier inhabitants had eaten"
+    ],
+    "option_probabilities": {
+      "A": 0.96,
+      "B": 0.02,
+      "C": 0.005,
+      "D": 0.015
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "percentage versus absolute amount",
+        "depends_on": [],
+        "text": "The evidence is only a fall in fish bones' share of all animal bones, while the conclusion is about the absolute amount of fish eaten; a share can fall simply because other bones increased."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "Since years, inhabitants and methods are matched, the conclusion needs the upper layers to hold fewer fish bones in absolute number, so total bones must not have risen enough (about fourfold) to offset the lower share. Negating this destroys the argument."
+      },
+      {
+        "concept": "necessary assumption",
+        "depends_on": [
+          0
+        ],
+        "text": "The claim that fish bones preserve as well as land animal bones is not required: equally poor fish bone preservation in both sets of layers would leave the comparison between periods intact."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

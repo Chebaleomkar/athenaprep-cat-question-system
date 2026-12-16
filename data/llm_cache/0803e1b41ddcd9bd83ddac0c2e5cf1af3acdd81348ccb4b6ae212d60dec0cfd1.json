@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.043911500000000006,
+  "duration_seconds": 19.86,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student takes the sum of roots as +3 instead of −3, using the wrong sign for −b/a. Then α³ + β³ = 27 − 3(−2)(3) = 45, and dividing by αβ = −2 gives −45/2.",
+        "option": "A"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student gets the sum and product right but drops a sign in the subtraction term, computing −27 + 18 = −9 instead of −27 − 18 = −45. Dividing by −2 gives 9/2.",
+        "option": "B"
+      },
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student takes the sum as +3 and also mishandles the sign of the product term, getting 27 − 18 = 9. Dividing by αβ = −2 gives −9/2.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "−45/2",
+      "B": "9/2",
+      "C": "−9/2",
+      "D": "45/2"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 120,
+    "stem": "The quadratic equation x² + 3x − 2 = 0 has roots α and β. What is the value of α²/β + β²/α?",
+    "step_by_step_solution": [
+      "For x² + 3x − 2 = 0, the sum of the roots is α + β = −3 and the product is αβ = −2. The discriminant is 9 + 8 = 17 > 0, so the roots are real, and αβ ≠ 0, so the expression is defined.",
+      "Combine the fractions: α²/β + β²/α = (α³ + β³)/(αβ).",
+      "Use the identity α³ + β³ = (α + β)³ − 3αβ(α + β).",
+      "Substitute: (−3)³ − 3(−2)(−3) = −27 − 18 = −45.",
+      "Divide by the product: (−45)/(−2) = 45/2.",
+      "Hence, the answer is option D: 45/2."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

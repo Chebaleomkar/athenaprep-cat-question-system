@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0700362,
+  "duration_seconds": 32.234,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses πr²h for the cone volume and leaves out the factor 1/3. One cone then has volume π × 2.25 × 2 = 4.5π, so the count is 36π/4.5π = 8 cones. Then 8 × 6π = 48π.",
+        "option": "B"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student counts 24 cones correctly but adds only the curved surface area of each cone, π × 1.5 × 2.5 = 3.75π. Then 24 × 3.75π = 90π. The base areas are left out.",
+        "option": "C"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student divides the area by the perimeter 32 instead of the semi-perimeter 16, getting r = 1.5 cm. The sphere volume is then 4.5π, giving 3 cones. Then 3 × 6π = 18π.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "144π sq cm",
+      "B": "48π sq cm",
+      "C": "90π sq cm",
+      "D": "18π sq cm"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 180,
+    "stem": "The sides of a triangle are 10 cm, 10 cm and 12 cm. A solid metal sphere has a radius equal to the inradius of this triangle. The sphere is melted completely, with no wastage, and recast into identical solid right circular cones. Each cone has a base radius of 1.5 cm and a height of 2 cm. What is the sum of the total surface areas of all these cones, with each cone's circular base included?",
+    "step_by_step_solution": [
+      "Drop the altitude to the 12 cm side of the isosceles triangle. It splits that side into 6 cm and 6 cm, so the altitude is √(100 − 36) = 8 cm.",
+      "Area of the triangle = (1/2) × 12 × 8 = 48 sq cm.",
+      "Semi-perimeter s = (10 + 10 + 12)/2 = 16 cm, so the inradius r = 48/16 = 3 cm.",
+      "Volume of the sphere = (4/3)π × 3³ = 36π cubic cm.",
+      "Volume of one cone = (1/3)π × (1.5)² × 2 = 1.5π cubic cm. The number of cones = 36π / 1.5π = 24.",
+      "Slant height of each cone = √(1.5² + 2²) = √6.25 = 2.5 cm.",
+      "Total surface area of one cone = πr(l + r) = π × 1.5 × (2.5 + 1.5) = 6π sq cm.",
+      "Total for 24 cones = 24 × 6π = 144π sq cm.",
+      "Hence, the answer is option A: 144π sq cm."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0202518,
+  "duration_seconds": 5.093,
+  "output": {
+    "reason": "B's passage is a paraphrase of A's, making the same argument about index insurance (basis risk, premium timing, trust), and both ask the same EXCEPT question with matching options. The answer is also the same: payment after damage inspection, which describes ordinary insurance rather than index insurance.",
+    "same_problem": true
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

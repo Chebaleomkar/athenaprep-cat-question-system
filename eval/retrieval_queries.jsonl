@@ -1,0 +1,18 @@
+{"query_id": "RQ-01", "section": "QUANT", "kind": "natural", "relevant_ids": ["QA-01", "QA-02"], "text": "I need a question about a markup followed by a discount and the overall profit"}
+{"query_id": "RQ-02", "section": "QUANT", "kind": "natural", "relevant_ids": ["QA-03", "QA-04"], "text": "problems where two travellers move at different speeds and one of them starts later"}
+{"query_id": "RQ-03", "section": "QUANT", "kind": "natural", "relevant_ids": ["QA-05", "QA-06"], "text": "pipes filling and emptying a tank, or people finishing a job together"}
+{"query_id": "RQ-04", "section": "QUANT", "kind": "slot", "relevant_ids": ["QA-07", "QA-08"], "topic": "Algebra and Functions", "difficulty": "Medium", "trap_type": "MISSED_CONSTRAINT"}
+{"query_id": "RQ-05", "section": "QUANT", "kind": "slot", "relevant_ids": ["QA-09", "QA-10"], "topic": "Number Systems", "difficulty": "Hard", "trap_type": "MISSED_CASE"}
+{"query_id": "RQ-06", "section": "QUANT", "kind": "slot", "relevant_ids": ["QA-11", "QA-12"], "topic": "Geometry and Mensuration", "difficulty": "Easy", "trap_type": "MISSED_CASE"}
+{"query_id": "RQ-07", "section": "VARC", "kind": "natural", "relevant_ids": ["VA-01", "VA-02"], "text": "a reading comprehension question asking for the central point of the passage"}
+{"query_id": "RQ-08", "section": "VARC", "kind": "natural", "relevant_ids": ["VA-11", "VA-12"], "text": "which statement weakens the argument, or which assumption does the conclusion depend on"}
+{"query_id": "RQ-09", "section": "VARC", "kind": "natural", "relevant_ids": ["VA-05", "VA-06"], "text": "how does the author feel about the subject, what is the tone of the writer"}
+{"query_id": "RQ-10", "section": "VARC", "kind": "slot", "relevant_ids": ["VA-03", "VA-04"], "topic": "RC Inference", "difficulty": "Medium", "trap_type": "OUT_OF_PASSAGE"}
+{"query_id": "RQ-11", "section": "VARC", "kind": "slot", "relevant_ids": ["VA-07", "VA-08"], "topic": "RC Specific Detail", "difficulty": "Easy", "trap_type": "OUT_OF_PASSAGE"}
+{"query_id": "RQ-12", "section": "VARC", "kind": "slot", "relevant_ids": ["VA-09", "VA-10"], "topic": "Para Summary", "difficulty": "Hard", "trap_type": "HALF_TRUE"}
+{"query_id": "RQ-13", "section": "DILR", "kind": "natural", "relevant_ids": ["DI-01", "DI-02"], "text": "who sits next to whom when people are placed in a row or around a table"}
+{"query_id": "RQ-14", "section": "DILR", "kind": "natural", "relevant_ids": ["DI-03", "DI-04"], "text": "a table of sales figures where we compute a percentage change or a difference"}
+{"query_id": "RQ-15", "section": "DILR", "kind": "natural", "relevant_ids": ["DI-05", "DI-06"], "text": "teams play matches against each other, find the winner or the scores"}
+{"query_id": "RQ-16", "section": "DILR", "kind": "slot", "relevant_ids": ["DI-07", "DI-08"], "topic": "Venn Diagrams and Sets", "difficulty": "Medium", "trap_type": "WRONG_BASE"}
+{"query_id": "RQ-17", "section": "DILR", "kind": "slot", "relevant_ids": ["DI-09", "DI-10"], "topic": "Scheduling and Sequencing", "difficulty": "Easy", "trap_type": "MISSED_CASE"}
+{"query_id": "RQ-18", "section": "DILR", "kind": "slot", "relevant_ids": ["DI-11", "DI-12"], "topic": "Networks and Routes", "difficulty": "Hard", "trap_type": "MISSED_CONSTRAINT"}

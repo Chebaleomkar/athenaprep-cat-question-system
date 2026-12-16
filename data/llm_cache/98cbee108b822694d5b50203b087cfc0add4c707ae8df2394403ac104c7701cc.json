@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.028617,
+  "duration_seconds": 12.063,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 45,
+    "reason": "The item looks flawed: the clues do not fix a unique answer. With Kavya at seat 0 and seats numbered clockwise, Lakshman is at 2 or 5. Lakshman at 5 forces Nandini 4, Omkar 3 and Mohan 6, which puts Mohan next to Kavya and breaks clue 5. Lakshman at 2 forces Nandini 3, Omkar 4 and Mohan 5. Pooja and Rohit are then left for seats 1 and 6 with no clue to separate them, so both A and C are possible for the seat anticlockwise of Kavya. The deduction itself is a short, familiar two-case circular arrangement, and most serious aspirants would eliminate B and D. They would then have to guess between A and C, so expected accuracy on any single key is about half. With a clue separating Pooja and Rohit, it would be an Easy item at roughly 75-80%. It needs that fix before use."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

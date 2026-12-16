@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022591800000000002,
+  "duration_seconds": 9.0,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nsolutions = []\nfor A, B, C, D, E, F in permutations(range(1, 7)):\n    if abs(A - B) != 3:  # exactly two talks between Anand and Bhavna\n        continue\n    if D != C + 1:  # Charan immediately before Divya\n        continue\n    if not (E > A and E > B):  # Eshwar later than both\n        continue\n    if not F < B:  # Farida earlier than Bhavna\n        continue\n    solutions.append({\"A\": A, \"B\": B, \"C\": C, \"D\": D, \"E\": E, \"F\": F})\n\noptions = {\"A\": 2, \"B\": 3, \"C\": 4, \"D\": 5}\nvalid = []\nfor letter, slot in options.items():\n    if solutions and all(s[\"D\"] == slot for s in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 720 assignments of the six speakers to slots 1-6 and keep those satisfying all four conditions. Each option's slot is then tested separately: it is valid only if Divya's talk is in that slot in every consistent arrangement."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

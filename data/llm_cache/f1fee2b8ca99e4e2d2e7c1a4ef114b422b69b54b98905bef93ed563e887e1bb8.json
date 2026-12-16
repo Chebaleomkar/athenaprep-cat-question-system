@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.049984799999999996,
+  "duration_seconds": 19.0,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student counts the multiples of 6 correctly as 4 × 5 × 4 = 80. They then forget to exclude the perfect squares.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts perfect squares among all divisors, with a in {0, 2, 4}, b in {0, 2, 4} and c in {0, 2}, which gives 3 × 3 × 2 = 18. They subtract this from 80 to get 62. But a perfect square that is a multiple of 6 must have a ≥ 1 and b ≥ 1, so only 8 of those 18 squares lie among the 80 multiples.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student correctly finds that 8 of the multiples of 6 are perfect squares, but reports that count instead of the number of non-squares.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "80",
+      "B": "62",
+      "C": "72",
+      "D": "8"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 120,
+    "stem": "How many positive divisors of 2⁴ × 3⁵ × 7³ are multiples of 6 but are not perfect squares?",
+    "step_by_step_solution": [
+      "A divisor has the form 2^a × 3^b × 7^c with 0 ≤ a ≤ 4, 0 ≤ b ≤ 5 and 0 ≤ c ≤ 3.",
+      "For the divisor to be a multiple of 6, it needs at least one factor of 2 and at least one factor of 3. So 1 ≤ a ≤ 4, 1 ≤ b ≤ 5 and 0 ≤ c ≤ 3.",
+      "The number of multiples of 6 is 4 × 5 × 4 = 80.",
+      "A divisor is a perfect square only if all three exponents are even.",
+      "Among these multiples of 6, a can be 2 or 4 (2 choices), b can be 2 or 4 (2 choices), and c can be 0 or 2 (2 choices). That gives 2 × 2 × 2 = 8 perfect squares.",
+      "Remove them: 80 − 8 = 72.",
+      "Hence, the answer is option C: 72."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

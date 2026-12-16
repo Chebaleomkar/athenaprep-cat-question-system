@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.032094,
+  "duration_seconds": 12.344,
+  "output": {
+    "reason": "Both are six-slot ordering puzzles sharing a 'two talks between' clue and a 'before' clue, but A relies on a Chemistry-Astronomy-Design chain with a day restriction, while B relies on an adjacent Charan-Divya block and Eshwar coming after both members of the gapped pair. The chains of deduction therefore differ, and repeating A's solution would not answer B.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

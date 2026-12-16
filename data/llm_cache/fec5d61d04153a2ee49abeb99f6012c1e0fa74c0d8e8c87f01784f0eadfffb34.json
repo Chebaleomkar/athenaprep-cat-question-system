@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.024429399999999997,
+  "duration_seconds": 8.11,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "average daily attendance of girls in Class 10 in that district rose from 58 per cent to 71 per cent",
+      "Boys in the district received no bicycles.",
+      "she takes the rise as proof that the distance to school had been the main barrier keeping girls away"
+    ],
+    "option_probabilities": {
+      "A": 0.97,
+      "B": 0.005,
+      "C": 0.015,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "causal assumption",
+        "depends_on": [],
+        "text": "The secretary infers from a before-and-after rise in girls' attendance that the bicycles caused it, and hence that distance was the main barrier; this assumes no other factor would have raised attendance anyway."
+      },
+      {
+        "concept": "control group comparison",
+        "depends_on": [
+          0
+        ],
+        "text": "Boys got no bicycles, so they act as a comparison group: an equal rise of about 13 points among them indicates a common cause other than bicycles, removing the support for the causal claim."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [
+          0
+        ],
+        "text": "The report that some girls use the bicycles mainly for errands covers only an unspecified number of girls and leaves the overall rise unexplained, so it weakens the argument far less."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

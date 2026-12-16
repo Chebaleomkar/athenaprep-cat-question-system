@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0378558,
+  "duration_seconds": 14.484,
+  "output": {
+    "code": "import json\nfrom itertools import permutations, product\n\npeople = [\"Aarav\", \"Bhavna\", \"Charu\", \"Dev\", \"Esha\", \"Farhan\", \"Gauri\", \"Harsh\"]\nothers = people[1:]\n\n\ndef dist(a, b):\n    d = (a - b) % 8\n    return min(d, 8 - d)\n\n\nsolutions = []\nfor perm in permutations(range(1, 8)):\n    s = dict(zip(others, perm))\n    s[\"Aarav\"] = 0  # fixed to remove rotational duplicates\n    if dist(s[\"Aarav\"], s[\"Dev\"]) != 4:\n        continue\n    if dist(s[\"Bhavna\"], s[\"Aarav\"]) != 2:\n        continue\n    if dist(s[\"Charu\"], s[\"Aarav\"]) == 1 or dist(s[\"Charu\"], s[\"Dev\"]) == 1:\n        continue\n    if dist(s[\"Esha\"], s[\"Bhavna\"]) != 1:\n        continue\n    if dist(s[\"Farhan\"], s[\"Aarav\"]) != 1:\n        continue\n    if dist(s[\"Gauri\"], s[\"Charu\"]) != 1:\n        continue\n    neighbours = [p for p in people if dist(s[p], s[\"Dev\"]) == 1]\n    for faces in product([\"in\", \"out\"], repeat=8):\n        f = dict(zip(people, faces))\n        if f[\"Esha\"] != \"out\" or f[\"Gauri\"] != \"out\" or f[\"Harsh\"] != \"in\":\n            continue\n        if f[neighbours[0]] == f[neighbours[1]]:\n            continue\n        solutions.append((s, f))\n\noptions = {\"A\": \"Gauri\", \"B\": \"Harsh\", \"C\": \"Esha\", \"D\": \"Charu\"}\nvalid = []\nfor letter, person in options.items():\n    if solutions and all(dist(s[person], s[\"Farhan\"]) == 4 for s, f in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Fix Aarav at seat 0 to remove rotations, then enumerate every seating of the other seven people and every facing assignment, keeping those that satisfy all eight conditions. For each option separately, check whether that person sits directly opposite Farhan in every consistent arrangement. solution_count is the number of complete arrangements (seating plus facings), with rotations treated as identical and reflections as distinct."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

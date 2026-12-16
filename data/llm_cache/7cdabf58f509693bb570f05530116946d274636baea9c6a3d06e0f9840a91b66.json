@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021702,
+  "duration_seconds": 6.907,
+  "output": {
+    "clarity": 4,
+    "comment": "The weakest point is teaching value: step 3 equates 0.22C with ₹330 but never states the reusable idea that, on a common cost-price base, a 12% loss and a 10% profit are 22 percentage points apart. The reason for choosing the cost price as the variable is only implied in the main steps and surfaces mainly in the note on option D. The working is otherwise correct, and the three notes produce exactly ₹1,500, ₹1,650 and ₹3,300.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 4,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

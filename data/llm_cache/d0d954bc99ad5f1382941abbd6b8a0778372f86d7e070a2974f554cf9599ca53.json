@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0221718,
+  "duration_seconds": 8.875,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nduration = {\"Pavan\": 20, \"Qadir\": 30, \"Rima\": 40, \"Sana\": 25, \"Tara\": 35}\noptions = {\n    \"A\": 9 * 60 + 25,\n    \"B\": 10 * 60 + 35,\n    \"C\": 11 * 60,\n    \"D\": 11 * 60 + 30,\n}\n\nsolutions = []\nfor order in permutations(duration):\n    start = {}\n    t = 9 * 60\n    for p in order:\n        start[p] = t\n        t += duration[p]\n    if start[\"Rima\"] != 9 * 60 + 55:\n        continue\n    if not start[\"Tara\"] < start[\"Sana\"]:\n        continue\n    if order[-1] == \"Sana\":\n        continue\n    solutions.append(start)\n\nvalid = [k for k, v in options.items()\n         if solutions and all(s[\"Qadir\"] == v for s in solutions)]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 120 orders of the five patients, compute start times from 9:00, and keep the orders where Rima starts at 9:55, Tara precedes Sana and Sana is not last. An option is valid only if Qadir's start time equals it in every consistent order; solution_count is the number of consistent orders."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0172478,
+  "duration_seconds": 6.344,
+  "output": {
+    "reason": "Both count routes in a one-way road table, but the networks have different structures, and A asks for routes through exactly one of two towns while B asks for at least one. B therefore needs a fresh count with different logic (e.g. total minus routes avoiding both), not a repeat of A's solution.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027521399999999998,
+  "duration_seconds": 10.281,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [
+      "the number of road accidents in the town has been 20 per cent lower than in the two years before",
+      "The council has concluded that the cameras caused the fall in accidents."
+    ],
+    "option_probabilities": {
+      "A": 0.005,
+      "B": 0.54,
+      "C": 0.005,
+      "D": 0.45
+    },
+    "other_defensible_options": [
+      "D"
+    ],
+    "steps": [
+      {
+        "concept": "causal assumption",
+        "depends_on": [],
+        "text": "The council moves from a before-and-after correlation to a causal claim, so it assumes that nothing else that changed at the same time explains the 20 per cent fall."
+      },
+      {
+        "concept": "alternative cause",
+        "depends_on": [
+          0
+        ],
+        "text": "A bypass that opened in the same month and took about a fifth of the town's traffic is a rival cause operating in the town itself, and it matches both the timing and the size of the fall."
+      },
+      {
+        "concept": "control group comparison",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "The similar fall in neighbouring towns without cameras is a seriously tempting rival, since it suggests the fall would have happened anyway. However, it names no cause and relies on those towns being comparable, so it is at best marginally weaker than the bypass."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

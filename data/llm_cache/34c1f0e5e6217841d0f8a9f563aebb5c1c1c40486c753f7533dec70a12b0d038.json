@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.015255999999999999,
+  "duration_seconds": 6.047,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction as F\n\nsp = F(2400)\ncp1 = sp / (1 + F(20, 100))\ncp2 = sp / (1 - F(20, 100))\ntotal_cp = cp1 + cp2\ntotal_sp = 2 * sp\nresult = (total_sp - total_cp) / total_cp * 100\n\noptions = {\n    \"A\": F(-4),\n    \"B\": F(0),\n    \"C\": -(4 + F(1, 6)),\n    \"D\": F(4),\n}\n\nvalid = [k for k in sorted(options) if options[k] == result]\nprint(json.dumps({\"solution_count\": len({result}), \"valid_options\": valid}))\n",
+    "plan": "Compute each saree's cost price exactly from its selling price and profit or loss rate, then find the overall signed percentage result on total cost. Each option is encoded as a signed exact percentage (loss negative, 4 1/6% as 25/6) and compared independently with the derived value."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

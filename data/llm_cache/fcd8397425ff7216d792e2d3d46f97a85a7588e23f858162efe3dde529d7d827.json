@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.019416999999999997,
+  "duration_seconds": 9.297,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 82,
+    "reason": "The points convert directly to wins (A4, B3, C3, D3, E2, F0), so F lost every match and E beat F plus one other team. Clue 3 means the team that beat A lost to D. C beat D and E did not beat A, so that team is B. B's three wins are then A, C and F, so B lost to E, and E beat B and F (option B). This is a short, linear deduction with a unique answer and no casework. The only mild trap is misreading clue 3, and the options also help with elimination."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

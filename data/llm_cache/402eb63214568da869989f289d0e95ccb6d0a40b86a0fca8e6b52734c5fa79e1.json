@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.023854,
+  "duration_seconds": 7.672,
+  "output": {
+    "clarity": 4,
+    "comment": "The weakest point is the note on option C: it needs two separate errors, with the product's sign mishandled in the numerator (27 − 18) but correct in the denominator (−2), and a consistent product of +2 would give 9/2 instead. The working is fully correct and proves 45/2. Steps 2–3 never say why one should rewrite a symmetric expression in terms of α + β and αβ, so the reusable idea is only implied.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 3,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

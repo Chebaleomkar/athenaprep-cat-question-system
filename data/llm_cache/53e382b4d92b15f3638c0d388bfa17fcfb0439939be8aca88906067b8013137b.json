@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021453,
+  "duration_seconds": 8.266,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 77,
+    "reason": "The passage is accessible and its causal chain is clear: village upkeep ended, repairs were underfunded, and silting grew worse. Option A restates this with the safe hedge 'at least in part'. B invents a motive, C is extreme and contradicted by the last paragraph, and D reverses the causation. The only mild snag is that the engineers noted silt early on, which may make some aspirants hesitate over A, but no other option is a close rival."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

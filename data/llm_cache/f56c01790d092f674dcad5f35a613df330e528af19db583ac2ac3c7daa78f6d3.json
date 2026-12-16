@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0965173,
+  "duration_seconds": 45.5,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student sees that the village arrangements ended and that canals were preferred. The student then supplies a deliberate colonial motive of forcing dependence on canals. The passage gives no motive for the revenue change, and it says only that the routine 'did not survive' it.",
+        "option": "B"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student takes the passage's sympathy for tanks to mean that canals had no merit. The passage says canals 'did carry water to land that tanks could never reach', so 'no real advantage ... in any part' is too strong.",
+        "option": "C"
+      },
+      {
+        "error_type": "CAUSE_EFFECT_REVERSAL",
+        "explanation": "The student links silting and the loss of upkeep but gets the direction wrong. In the passage, upkeep lapsed first, and 'in the decades that followed, silting grew worse'. Silting was the result, not the reason.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "The silting that the engineers counted against tanks was, at least in part, a result of the end of village maintenance.",
+      "B": "Officials ended the village's customary duties so as to push cultivators towards dependence on canal water.",
+      "C": "Canals offered no real advantage over tanks in any part of southern India, whatever the engineers reported.",
+      "D": "Villages gave up their customary upkeep of tanks because the tanks had already silted beyond repair."
+    },
+    "passage_or_set_context": "In the nineteenth century, British engineers surveying southern India found thousands of small tanks, each fed by seasonal runoff and serving a handful of villages. Their reports judged these works harshly. Tanks lost water to evaporation, filled steadily with silt, and watered only small patches of land when compared with canals drawn from perennial rivers. Many officials concluded that public money should go to canals and that tanks should be left to look after themselves.\n\nThe reports seldom asked how the tanks had lasted for centuries without a department of irrigation. Under older custom, a village set aside a portion of each harvest to pay a tank-keeper, and every household owed some days of labour each year to clear the bed and mend the embankment before the rains. The village assembly settled disputes over turns at the sluice and fined those who skipped their days of labour. The work was unglamorous and it never stopped. A tank was less a structure than a routine.\n\nThat routine did not survive the new revenue system, under which the state collected cash taxes directly from individual cultivators. Once the village's customary shares and labour duties dropped out of the arrangement, responsibility for repairs passed, on paper, to the government, which set aside small and irregular sums for the purpose. In the decades that followed, silting grew worse. The engineers, who had listed silt among the defects of tanks, found their forecast borne out, and later reports quoted the earlier ones as authority.\n\nIt would be too simple to say that the engineers were mistaken about canals, which did carry water to land that tanks could never reach. But a tank judged after its routine had been withdrawn is not the tank that the villagers had known.",
+    "solving_time_seconds": 120,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "The engineers listed silt among the defects of tanks, and they judged the tanks harshly for it. The question asks what follows about the cause of that silting.",
+      "The second paragraph says each household owed labour 'to clear the bed and mend the embankment before the rains'. Upkeep was therefore what kept silt in check, and it was regular: 'A tank was less a structure than a routine.'",
+      "The third paragraph says the customary 'shares and labour duties dropped out of the arrangement' under the new revenue system. It adds that the government set aside only 'small and irregular sums'. It then says: 'In the decades that followed, silting grew worse.'",
+      "Combining the two paragraphs, silting worsened after the labour that controlled it was withdrawn. So the silt the engineers blamed on tanks was at least partly a result of the change in maintenance. This is what A says, and the hedge 'at least in part' matches the passage's caution.",
+      "B gives the officials a motive, to force dependence on canals. The passage never says why the revenue system was changed or that the loss of village duties was intended. The passage says only that the 'routine did not survive' the new revenue system.",
+      "C is too strong. The last paragraph concedes that canals 'did carry water to land that tanks could never reach', so canals did have an advantage.",
+      "D reverses the order of events. The routine lapsed first and 'in the decades that followed, silting grew worse'.",
+      "Hence, the answer is option A: The silting that the engineers counted against tanks was, at least in part, a result of the end of village maintenance."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

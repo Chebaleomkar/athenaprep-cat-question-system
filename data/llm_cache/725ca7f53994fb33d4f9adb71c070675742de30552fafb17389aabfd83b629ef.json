@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.024171799999999997,
+  "duration_seconds": 8.297,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nnames = [\"Aarav\", \"Bela\", \"Charu\", \"Dev\", \"Esha\", \"Farhan\", \"Gita\"]\noptions = {\"A\": \"Dev\", \"B\": \"Bela\", \"C\": \"Esha\", \"D\": \"Farhan\"}\n\nsolutions = []\nfor chairs in permutations(range(1, 8)):\n    p = dict(zip(names, chairs))\n    if p[\"Aarav\"] not in (1, 7):\n        continue\n    if abs(p[\"Aarav\"] - p[\"Bela\"]) != 2:\n        continue\n    if p[\"Charu\"] != p[\"Dev\"] + 1:\n        continue\n    if abs(p[\"Esha\"] - p[\"Bela\"]) != 1:\n        continue\n    if p[\"Gita\"] not in (1, 7):\n        continue\n    if p[\"Gita\"] <= p[\"Aarav\"]:\n        continue\n    if abs(p[\"Farhan\"] - p[\"Gita\"]) == 1:\n        continue\n    solutions.append(p)\n\nvalid = [k for k, person in options.items()\n         if solutions and all(s[person] == 4 for s in solutions)]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 7! seatings and keep those satisfying all seven conditions. Each option names a person, and it is valid only if that person sits in chair 4 in every consistent seating. solution_count is the number of consistent seatings."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

@@ -1,0 +1,46 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0266894,
+  "duration_seconds": 8.016,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "It declines when the credit, news and acquaintance it provides can be had elsewhere.",
+      "It is better understood as a meeting place whose trading is only the most visible of several services, and its future depends on whether those other services are still needed."
+    ],
+    "option_probabilities": {
+      "A": 0.98,
+      "B": 0.005,
+      "C": 0.005,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "central argument",
+        "depends_on": [],
+        "text": "Haats have survived better roads, phones and delivery vans because they supply credit, news and social ties as well as goods, so the view of them as a mere stopgap for distance is inadequate."
+      },
+      {
+        "concept": "conditional claim",
+        "depends_on": [],
+        "text": "Haats decline only when those other functions can be had elsewhere, not because they are old or because faster ways of buying exist."
+      },
+      {
+        "concept": "main idea",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "The closing lesson combines these points: the haat is a meeting place offering several services, and its future depends on whether the non-trade services are still needed."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

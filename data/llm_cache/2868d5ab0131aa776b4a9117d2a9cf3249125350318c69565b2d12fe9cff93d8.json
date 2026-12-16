@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.014351800000000001,
+  "duration_seconds": 4.906,
+  "output": {
+    "reason": "A deduces an individual match score from a round-robin table of goals scored and conceded, while B counts matches in a knockout bracket with byes by working out the round in which Esha lost. The two need entirely different reasoning and share only a sports tournament theme.",
+    "same_problem": false
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DuplicateVerdict",
+  "schema_sha256": "25be60a1a31a6e7346ea33d2003b2ea55b25b26e77fd3b435a15a9ba1b8200ef",
+  "version": 1
+}

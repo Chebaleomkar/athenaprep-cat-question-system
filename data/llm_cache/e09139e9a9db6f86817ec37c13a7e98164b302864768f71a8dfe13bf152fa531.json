@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0527491,
+  "duration_seconds": 23.609,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student sees that the paragraph criticises loan counts and pushes it to 'worthless' and 'only'. The paragraph says a library's worth lies 'partly' in the use of the room, so loans may still count for something.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student summarises the illustration, which is accurate, but drops the point that loan counts fail to capture a library's worth. It is true but incomplete.",
+        "option": "C"
+      },
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student turns the benefits described into a call for more funding. The paragraph makes no recommendation about money or policy.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Loan figures miss much of what a library offers, as the shared use of a small-town reading room shows.",
+      "B": "Counting loans is a worthless way to judge a library, whose real value lies only in the community that gathers there.",
+      "C": "Small-town reading rooms draw many visitors who borrow nothing, such as retired clerks, schoolchildren and travellers.",
+      "D": "Small towns should fund their reading rooms more generously, because these rooms help children study and bring generations together."
+    },
+    "passage_or_set_context": "A library is usually judged by the number of books it lends. By that measure the reading room of a small town in Kerala would count as a failure, for most of its visitors borrow nothing. Retired clerks come to read the morning papers, schoolchildren come because their homes are crowded, and a stranger waiting for a bus comes for the shade. Yet over the years the clerks begin to help the children with sums, and the children begin to ask for books they had never heard of. The loan register records none of this. A library's worth lies partly in the use made of the room, which no count of loans can capture.",
+    "solving_time_seconds": 60,
+    "stem": "Which of the following best summarises the paragraph?",
+    "step_by_step_solution": [
+      "Identify the main claim: the paragraph opens by noting that libraries are judged by books lent, then argues that this measure misses something. It says, 'The loan register records none of this. A library's worth lies partly in the use made of the room, which no count of loans can capture.'",
+      "Identify the illustration: the Kerala reading room, where visitors borrow nothing yet the clerks help the children and the children discover new books. A good summary must keep both the claim and this support.",
+      "Option A states that loan figures miss much of a library's value and points to the reading room as the example. It matches the claim and adds nothing else.",
+      "Option B turns 'partly' into 'only' and 'no count... can capture' into 'worthless'. The paragraph never says loans are worthless or that the community is the sole source of value. B is therefore too strong.",
+      "Option C reports only the illustration, the visitors who borrow nothing, and leaves out the conclusion about how libraries should be judged. Option D gives advice on funding, which the paragraph never offers.",
+      "Hence, the answer is option A: Loan figures miss much of what a library offers, as the shared use of a small-town reading room shows."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

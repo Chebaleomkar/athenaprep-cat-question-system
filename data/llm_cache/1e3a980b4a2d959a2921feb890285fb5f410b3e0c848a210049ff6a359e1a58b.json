@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018069,
+  "duration_seconds": 7.36,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 97,
+    "reason": "This is a direct factual retrieval question. The passage states outright that Conte varied hardness by changing the amount of clay, then repeats the point in the next sentence and in the last paragraph. The passage is short and plainly written. The distractors (baking time, graphite source, rod thickness) have no textual support as causes of hardness, so no inference or fine distinction is needed."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0253134,
+  "duration_seconds": 8.391,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [
+      "The builder of a light first obtained a patent from the Crown.",
+      "The patent fixed the toll that each passing ship was to pay.",
+      "in the ports, commonly by customs officers, when a ship came in to unload"
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.97,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "inference from detail",
+        "depends_on": [],
+        "text": "The builder had to obtain a patent from the Crown, and that patent fixed the toll each ship paid, so the entitlement to charge came from the state."
+      },
+      {
+        "concept": "inference from detail",
+        "depends_on": [],
+        "text": "Tolls were collected in ports, commonly by customs officers, so state machinery also supported the actual collection of payment."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Because both the toll and its collection rested on the state, the claim that the lights show services can be provided without any state help is contradicted, although the private ownership and profit make it tempting."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

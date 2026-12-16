@@ -1,0 +1,59 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0265694,
+  "duration_seconds": 10.0,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.97
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "route counting",
+        "depends_on": [],
+        "text": "F and G each have one road, to Z, so L (to F or G) has 1 + 1 = 2 ways to reach Z."
+      },
+      {
+        "concept": "route counting",
+        "depends_on": [
+          0
+        ],
+        "text": "K leads to F, G and L, so K has 1 + 1 + 2 = 4 ways to reach Z."
+      },
+      {
+        "concept": "multiplication principle",
+        "depends_on": [
+          1
+        ],
+        "text": "K is entered first from A (H-A-K) or B (H-B-K), and no route reaches K through L, so routes through K number 2 × 4 = 8."
+      },
+      {
+        "concept": "multiplication principle",
+        "depends_on": [
+          0
+        ],
+        "text": "Routes through L but not K enter L directly from B or C, giving 2 × 2 = 4."
+      },
+      {
+        "concept": "addition principle",
+        "depends_on": [
+          2,
+          3
+        ],
+        "text": "These two cases are disjoint and cover all routes using K or L, so the total is 8 + 4 = 12."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1094513,
+  "duration_seconds": 48.093,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student sees that varied goods make a single posted price 'wrong for nearly every transaction' and widens the Surat case into a rule for every market with varied goods. The passage requires repeated dealing and readable concessions as well, and it warns that bargaining is not 'a general virtue'.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student remembers that the author calls the economists' complaint 'largely just' at the souvenir stall and takes that as endorsement of their general account. The author says this account 'explains too little', since it cannot explain Surat's wholesale dealers.",
+        "option": "C"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student picks up the 'twenty years' relationship and credit example and turns it into the only explanation. The passage also credits shifting costs, unjudgeable differences between bolts, and the information carried by concessions. 'Alone' is therefore too strong.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Haggling would lose much of its usefulness in a market where goods became uniform and buyers rarely returned, even if it had once served that market well.",
+      "B": "Wherever goods differ in ways a buyer cannot judge at a glance, negotiated prices will serve the trade better than posted ones.",
+      "C": "Where haggling persists, the likeliest explanation is habit or the absence of a regulator, as the economists have argued.",
+      "D": "A dealer concedes more readily to a buyer he has long known than to a stranger, and this alone explains why haggling suits wholesale markets."
+    },
+    "passage_or_set_context": "Economists have long treated the bargaining of the Indian bazaar as a relic. A posted price, on this view, saves the time of both parties, spares the shy buyer from being cheated, and lets shops compete openly. Where haggling survives, it is put down to habit or to the absence of a regulator. This account explains too little. Wholesale dealers in Surat's cloth market, who are neither shy nor poorly informed, still settle nearly every sale by negotiation, and they have shown no interest in the price tags that retail chains have offered to print for them.\n\nA better account begins with what a price is doing in such a market. Bolts of cloth differ in ways that a buyer cannot judge at a glance, and the dealer's costs shift with each season's yarn and each week's credit. A single posted price must be set for the average bolt and the average buyer, and so it is wrong for nearly every transaction. Haggling lets each party reveal, a little at a time, what the particular goods are worth to him. The concessions made, and the ones refused, carry information that no tag could hold. The practice also does something the tag cannot do. When a dealer yields on price to a buyer he has known for twenty years, he leaves a record of the relationship, and that record is repaid in later seasons with credit extended in a bad month.\n\nNone of this makes bargaining a general virtue. The same features that suit it to Surat, namely goods that vary, repeated dealing, and parties who can read each other's concessions, are missing from the stall that sells identical souvenirs to travellers who will never return. There, haggling carries no information about the goods and builds no relationship. It rewards the buyer's stamina and the seller's skill at guessing how much a stranger will pay. The posted price is the better rule in that setting, and the economists' complaint is largely just.\n\nIt would be as wrong, then, to defend the bazaar wholesale as to dismiss it. What deserves study is why a practice that looks wasteful in one place does useful work in another, and the answer lies in what each transaction must communicate.",
+    "solving_time_seconds": 170,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "The author's position has two parts. Haggling does real informational and relational work in Surat, which refutes the 'relic' view. That usefulness is conditional, because the same practice is wasteful where the conditions are absent.",
+      "The passage lists the conditions: 'goods that vary, repeated dealing, and parties who can read each other's concessions'. It adds that where they are missing, as at the souvenir stall, 'haggling carries no information about the goods and builds no relationship'.",
+      "The passage never describes a Surat-type market that loses these features. The solver must apply the stated conditions to that hypothetical. If goods became uniform and buyers stopped returning, two of the three conditions would fail, and by the author's logic haggling would lose much of its usefulness.",
+      "Option A draws exactly this conclusion. Its qualifiers, 'much of' and 'even if it had once served that market well', match the author's conditional stance and go no further.",
+      "Option B keeps only one condition, varied goods, and drops repeated dealing and readable concessions. The third paragraph says all the features together suit Surat, and that 'none of this makes bargaining a general virtue'. 'Wherever' turns the Surat case into a rule.",
+      "Option C is the account the author rejects: 'This account explains too little.' The passage concedes the economists' complaint only for the souvenir stall, which does not make habit the likeliest explanation wherever haggling persists.",
+      "Option D takes the relationship point from the second paragraph and makes it the sole explanation. The passage gives several reasons, including goods that vary, costs that shift, and concessions that carry information. Hence, the answer is option A: Haggling would lose much of its usefulness in a market where goods became uniform and buyers rarely returned, even if it had once served that market well."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

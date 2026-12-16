@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.06699369999999999,
+  "duration_seconds": 31.922,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses the cone volume as πR²h, dropping the factor 1/3. Then 3πR² = 36π, so R² = 12 and R = 2√3.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses 2/3 π r³ (the hemisphere formula) for the sphere, which gives 18π. Then πR² = 18π, so R² = 18 and R = 3√2.",
+        "option": "C"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student writes the cone volume as (1/3)π R h² instead of (1/3)π R² h. Then (1/3)π × R × 9 = 36π gives R = 12.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "2√3 cm",
+      "B": "6 cm",
+      "C": "3√2 cm",
+      "D": "12 cm"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 120,
+    "stem": "A triangular metal plate has sides 10 cm, 10 cm and 12 cm. A solid metal sphere is made whose radius equals the inradius of this triangle. The sphere is melted completely and recast into a solid right circular cone of height 3 cm, with no loss of metal. What is the base radius of the cone?",
+    "step_by_step_solution": [
+      "The triangle is isosceles with base 12 cm and equal sides 10 cm. The height on the base is √(10² − 6²) = 8 cm.",
+      "Area of the triangle = ½ × 12 × 8 = 48 sq cm.",
+      "Semi-perimeter s = (10 + 10 + 12)/2 = 16 cm.",
+      "Inradius r = area/s = 48/16 = 3 cm.",
+      "Volume of the sphere = (4/3)π r³ = (4/3)π × 27 = 36π cubic cm.",
+      "Volume of the cone = (1/3)π R² × 3 = πR². Equating, πR² = 36π, so R² = 36 and R = 6 cm.",
+      "Hence, the answer is option B: 6 cm."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

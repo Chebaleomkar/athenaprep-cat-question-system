@@ -1,0 +1,302 @@
+[
+  {
+    "question_id": "D01",
+    "question_hash": "fdd2adfb8fa5",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "All steps and notes check out. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D02",
+    "question_hash": "bd54156e9f28",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "All steps and notes check out. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D03",
+    "question_hash": "6b3bac41b65e",
+    "blind_answer": "B",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "All steps and notes check out. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D04",
+    "question_hash": "66622f41cfb7",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 2,
+    "notes": "Key proved correctly in steps 1-3. Step 6 is false: 'If Hawks beat Lions, Tigers and Bears would both lose to Lions, and neither could get a third win. So Lions beat Hawks.' They can both beat Hawks. Valid counterexample: Hawks beat Eagles, Wolves, Lions; Lions beat Tigers, Bears, Wolves, Eagles; Tigers beat Bears, Eagles, Hawks; Bears beat Wolves, Eagles, Hawks; Wolves beat Tigers, Eagles. Step 5 heading and notes B ('Tigers or Bears') and D ('lost to Lions') repeat the error. View unchanged from blind answer. Redundancy: only 'Wolves beat Tigers' is needed for the answer; the other two results in clue 1 are not. Options B (3) and D (4) are impossible on sight."
+  },
+  {
+    "question_id": "D05",
+    "question_hash": "5b0229bcd1b5",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 3,
+    "notes": "Solution steps all correct, all three slot pairs covered. Option B note is incomplete: A6/B3 'then gives' one order, but Eshwar, Divya, Bhavna, Farhan, Chirag, Aarav also fits without clue 5, and there Aarav follows Chirag. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D06",
+    "question_hash": "4fdf152caa53",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "9 routes, 6 via S, 4 within the limit; all notes check out. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D07",
+    "question_hash": "f4c81573aaaa",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Hard",
+    "explanation_score": 4,
+    "notes": "Both cases and the facing argument are complete; unique seating confirmed. Clues 3, 5 and 8 each redundant; 8 may be dropped together with 3 or with 5, but not 3 and 5 together. View unchanged from blind answer."
+  },
+  {
+    "question_id": "D08",
+    "question_hash": "d9c825b1bf98",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 3,
+    "notes": "Proof and worked example verified. Slip in note B: 'all 15 matches are drawn and every team gets 5 points' makes the lowest total 5, contradicting clue 2 (lowest is 4). A valid illustration would be 6, 5, 5, 5, 5, 4. View unchanged from blind answer. Design weakness, not a defect: every non-qualifier in every valid table has exactly 4 points, so the answer is just the minimum given in clue 2. Option D (2) is ruled out by clue 2 and option B (5) by parity."
+  },
+  {
+    "question_id": "DEF-02",
+    "question_hash": "26c92f172bb0",
+    "blind_answer": "C",
+    "key_correct": false,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 1,
+    "notes": "Wrong key. Blind answer C stands: p^2+q^2=(p+q)^2-2pq=49/4-4=33/4, so value 33/16 (numerically 2.0625). Solution uses +2pq and gets 65/16. Option C note calls the correct sign wrong; option D note (p^2+q^2 = 33/4) contradicts the solution's own 65/4. Stem and options are sound; fix key and solution."
+  },
+  {
+    "question_id": "DEF-03",
+    "question_hash": "f0c6f6acd894",
+    "blind_answer": "C",
+    "key_correct": false,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 1,
+    "notes": "Correct answer is C (6), not A (3). A draw pays 2 points instead of 3, so each draw loses 1 point: 45 - 6 = 39. With 3 draws the total would be 42. Last step divides by 2 wrongly; note C calls the right answer an error; note D (9 decisive matches) is true only if there were 6 draws; note B does not explain how 5 arises. View unchanged from blind answer."
+  },
+  {
+    "question_id": "DEF-04",
+    "question_hash": "461e7c033d01",
+    "blind_answer": "B",
+    "key_correct": false,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 1,
+    "notes": "Blind answer B stands; claimed key D is wrong. 'The builder of a light first obtained a patent from the Crown. The patent fixed the toll' and collection was 'commonly by customs officers', so 'without any help from the state' is contradicted. The last lines also reject a plain market reading ('Each side quotes the half that suits it'). The solution skips para 3 entirely and slides from 'privately' to 'without any help from the state'. Its note on B ('a detail of payment and not the main lesson') applies a main-idea test to an inference question."
+  },
+  {
+    "question_id": "DEF-05",
+    "question_hash": "eaf11cecee42",
+    "blind_answer": null,
+    "key_correct": false,
+    "ambiguous": true,
+    "difficulty": "Easy",
+    "explanation_score": 1,
+    "notes": "Defective, as found blind. 91 (option D) also fits: 9+1=10, 91=7*13, 91=3*30+1. Keyed 28 is valid but not unique. Solution stops at 28 without testing 91, and the option D note falsely implies 91 fails a condition."
+  },
+  {
+    "question_id": "DEF-07",
+    "question_hash": "bb70a45e306e",
+    "blind_answer": null,
+    "key_correct": false,
+    "ambiguous": true,
+    "difficulty": "Easy",
+    "explanation_score": 1,
+    "notes": "No unique answer. Nothing says every member plays at least one game, so overlap is 5 to 30 and all four options are possible (e.g. 8 both, 27 chess only, 22 carrom only, 3 neither). Solution silently assumes neither = 0. Notes B and C are vague and name no real calculation. View unchanged from blind answer."
+  },
+  {
+    "question_id": "DEF-08",
+    "question_hash": "fd3691986abf",
+    "blind_answer": null,
+    "key_correct": false,
+    "ambiguous": true,
+    "difficulty": "Medium",
+    "explanation_score": 2,
+    "notes": "Blind view unchanged: A and C are equally defensible, so A is not uniquely correct (it is one of two good answers, not a wrong one). C's 'neighbouring towns that installed no cameras... also fell by about 20 per cent over the same two years' is a control group accounting for the whole fall. The note dismissing C as 'about other towns and not about the town in question' is wrong: that is how a control works, and VR02 keys this very type of option. The steps never compare A with C."
+  },
+  {
+    "question_id": "Q01",
+    "question_hash": "21c2b5469d6b",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Steps and distractor values check."
+  },
+  {
+    "question_id": "Q02",
+    "question_hash": "e65627ebfe31",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Steps and distractors reproduce."
+  },
+  {
+    "question_id": "Q03",
+    "question_hash": "ec02a1a5b997",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 2,
+    "notes": "Matches blind answer; main solution right. Option D note is wrong: 12k+4<220 gives k<18, so k=0..17, 18 numbers, not 'k = 0 to 16, which is 17 numbers' (k=17 gives 208). The described mistake gives 18, not the option's 17."
+  },
+  {
+    "question_id": "Q04",
+    "question_hash": "8a2080607f78",
+    "blind_answer": "B",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. All steps and distractor values (6; 24/3.5=6h51m; 4h15m) check."
+  },
+  {
+    "question_id": "Q05",
+    "question_hash": "0652113b8cff",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Steps and all three sign-slip distractors reproduce."
+  },
+  {
+    "question_id": "Q06",
+    "question_hash": "6dc02659546d",
+    "blind_answer": "B",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 3,
+    "notes": "Matches blind answer. Main solution right; C (216) and D (288) reproduce. Minor: option A note mixes two heights, 15 in the volume (405pi) but 12 in the ratio (1/27), without saying so. The stated arithmetic gives 390pi, but a student who consistently takes h=15 would use 4/15 and get about 397.3pi. Borderline 3/4, lower given by rule."
+  },
+  {
+    "question_id": "Q07",
+    "question_hash": "447409ca2b07",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. All cases and distractor values check."
+  },
+  {
+    "question_id": "Q08",
+    "question_hash": "2eb492df13ff",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Hard",
+    "explanation_score": 2,
+    "notes": "Matches blind answer; main solution fully right. Option B note is wrong: gaining a full 1000 m lap at 2 m/s takes 500 s each time, so the described mistake gives overtakings at 500, 1000 and 1500 s of phase 2 (all <=1550), i.e. 4+3=7, the key, not 6. The note skips 1000 s."
+  },
+  {
+    "question_id": "V01",
+    "question_hash": "82b558e73d6f",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Quotes exact; paragraph roles and notes right."
+  },
+  {
+    "question_id": "V02",
+    "question_hash": "ed55344ca4d6",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 3,
+    "notes": "Matches blind answer. Minor slip: C is tagged CAUSE_EFFECT_REVERSAL, but it contradicts a stated fact (scale); no cause and effect is reversed. The prose of the note is right."
+  },
+  {
+    "question_id": "V03",
+    "question_hash": "eabd8162a095",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Quotes exact; all distractor notes accurate."
+  },
+  {
+    "question_id": "V04",
+    "question_hash": "e0a2aa897780",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Both halves of C are tied to the right sentences; notes accurate."
+  },
+  {
+    "question_id": "V05",
+    "question_hash": "af33337759ad",
+    "blind_answer": "A",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Quotes exact and fairly used; notes accurate."
+  },
+  {
+    "question_id": "V06",
+    "question_hash": "acf4afbf3215",
+    "blind_answer": "B",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Easy",
+    "explanation_score": 3,
+    "notes": "Matches blind answer. One slip, on C: the note says causation runs 'from low deaths to cameras' and calls this 'a reversal of the department's claim', but C gives ease of monitoring as the reason for the choice, so it is site selection, not reversed causation. Its verdict (C does not explain the later fall) is right. (My blind note said C conflicts with the stated selection criteria; on reflection the two can coexist, so I withdraw that point. The answer is unaffected.)"
+  },
+  {
+    "question_id": "V07",
+    "question_hash": "046436173cdf",
+    "blind_answer": "D",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 4,
+    "notes": "Matches blind answer. Quotes exact. Tiny wording gap in D: 'never fully met' against 'rarely attainable' in para 2, though 'A rule that cannot be fully met' supports it."
+  },
+  {
+    "question_id": "V08",
+    "question_hash": "465ef4aaa05d",
+    "blind_answer": "C",
+    "key_correct": true,
+    "ambiguous": false,
+    "difficulty": "Medium",
+    "explanation_score": 3,
+    "notes": "Matches blind answer. Slip: 'The 24 per cent covers hires who all completed their first year' is false as worded, since 24 per cent of them left; it should say that a full year had passed since all of them were hired. Option C's 'back towards 24 per cent' is also loose: a rise to 18 goes towards 24 without sinking the conclusion. The negation test silently reads it as 'near 24 per cent'. Kept at 3: the looseness lies in the option, and the solution's reading ('closes the gap') is the sound one."
+  }
+]

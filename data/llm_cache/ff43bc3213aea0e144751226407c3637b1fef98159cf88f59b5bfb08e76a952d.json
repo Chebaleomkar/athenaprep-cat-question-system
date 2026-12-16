@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.08644869999999999,
+  "duration_seconds": 42.735,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student assumes that the first overtaking needs Anil to gain a full lap, so the overtakings come after 500 s and 1500 s of phase 2. The first one actually needs a gain of only the 500 m gap. This gives 4 + 2 = 6.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student counts the common starting instant, t = 0, as a meeting although the question counts only instants after the start. This gives 7 + 1 = 8.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student ignores the reversal at 450 s and keeps the opposite-direction relative speed of 10 m/s for the whole 2000 s. This gives 2000/100 = 20 meetings.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "8",
+      "D": "20"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 240,
+    "stem": "Anil and Bhavna start together from the same point on a circular track 1000 m long. Anil runs clockwise at a constant 6 m/s. Bhavna starts running anticlockwise at a constant 4 m/s. Exactly 450 seconds after the start, Bhavna reverses her direction without losing any time and thereafter runs clockwise at 4 m/s. The run ends the moment Anil completes his 12th lap. A meeting is any instant after the start, up to and including the end of the run, when both are at the same point of the track. This includes both crossings (opposite directions) and overtakings (same direction). How many meetings take place?",
+    "step_by_step_solution": [
+      "Anil completes 12 laps, which is 12000 m, in 12000/6 = 2000 s. So the run lasts 2000 s.",
+      "Phase 1 (0 to 450 s): they run in opposite directions, so the relative speed is 6 + 4 = 10 m/s. They meet whenever the combined distance is a multiple of 1000 m, i.e. every 100 s.",
+      "The meetings in phase 1 are at 100, 200, 300 and 400 s, which is 4 meetings. The next one, at 500 s, falls after the reversal and does not happen.",
+      "At t = 450 s, Anil has run 2700 m, so he is 700 m clockwise from the start. Bhavna has run 1800 m anticlockwise, which is 200 m clockwise from the start.",
+      "Phase 2: both run clockwise, with Anil 700 − 200 = 500 m ahead of Bhavna. The relative speed is 6 − 4 = 2 m/s.",
+      "They are at the same point when Anil's lead has changed by 500 m, 1500 m, 2500 m, ... (that is, 500 m plus multiples of 1000 m). This happens at 250 s, 750 s, 1250 s, 1750 s, ... after the reversal.",
+      "The run ends 2000 − 450 = 1550 s after the reversal. So only 250, 750 and 1250 s qualify, which are the overtakings at t = 700, 1200 and 1700 s. The overtaking at 1750 s after the reversal (t = 2200 s) comes after the end. That gives 3 meetings.",
+      "Total = 4 + 3 = 7.",
+      "Hence, the answer is option A: 7."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

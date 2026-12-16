@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0266414,
+  "duration_seconds": 9.86,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.003,
+      "C": 0.004,
+      "D": 0.99
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "subset sum",
+        "depends_on": [],
+        "text": "Appointments before Rima must total 55 minutes (9:00 to 9:55), so the patients before her are either Pavan and Tara (20+35) or Qadir and Sana (30+25)."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          0
+        ],
+        "text": "If Qadir and Sana were before Rima, Tara would come after Sana, which contradicts Tara being before Sana. So Pavan and Tara are before Rima, and Sana and Qadir are after her."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "Sana is not last, so Sana is fourth and Qadir is fifth."
+      },
+      {
+        "concept": "cumulative time",
+        "depends_on": [
+          2
+        ],
+        "text": "Rima ends at 9:55 + 40 min = 10:35 and Sana ends at 10:35 + 25 min = 11:00, so Qadir starts at 11:00."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

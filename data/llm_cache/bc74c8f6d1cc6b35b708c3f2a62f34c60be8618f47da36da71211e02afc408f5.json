@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021616999999999997,
+  "duration_seconds": 6.172,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 76,
+    "reason": "The passage is clear and its closing paragraph states the balanced thesis that neither setting is decisive, which maps directly onto C. A adds an unsupported survival motive, B takes one side against the passage's balance, and D is over-optimistic given that improved designs still left the ambiguity. D is the only mildly tempting distractor, and C's qualified wording ('taken alone') marks it as the safe inference. Most serious aspirants should get it by elimination within the time budget."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

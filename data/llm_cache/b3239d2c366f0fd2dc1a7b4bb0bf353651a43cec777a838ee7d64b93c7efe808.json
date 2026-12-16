@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.025223800000000005,
+  "duration_seconds": 10.531,
+  "output": {
+    "code": "import json\n\nroads = {\n    \"H\": [\"A\", \"B\", \"C\"],\n    \"A\": [\"D\", \"E\"],\n    \"B\": [\"E\", \"F\"],\n    \"C\": [\"F\", \"K\"],\n    \"D\": [\"G\", \"K\"],\n    \"E\": [\"D\", \"F\", \"G\"],\n    \"F\": [\"G\", \"K\"],\n    \"G\": [\"K\"],\n    \"K\": [],\n}\n\nROADS_REQUIRED = 4\n\n\ndef routes(path):\n    # All routes to K using at most ROADS_REQUIRED roads\n    if path[-1] == \"K\":\n        yield tuple(path)\n        return\n    if len(path) - 1 >= ROADS_REQUIRED:\n        return\n    for nxt in roads[path[-1]]:\n        yield from routes(path + [nxt])\n\n\nmatching = set()\nfor r in routes([\"H\"]):\n    uses_four = len(r) - 1 == ROADS_REQUIRED\n    exactly_one = (\"D\" in r) != (\"G\" in r)\n    if uses_four and exactly_one:\n        matching.add(r)\n\nanswer = len(matching)\noptions = {\"A\": 4, \"B\": 6, \"C\": 7, \"D\": 9}\nvalid = [k for k in sorted(options) if options[k] == answer]\n\n# The network is fully determined, so the asked count has a single value\nprint(json.dumps({\"solution_count\": 1, \"valid_options\": valid}))\n",
+    "plan": "The program encodes the one-way roads as a directed graph and enumerates every route from H to K by depth-first search. It keeps routes with exactly four roads that contain exactly one of D and G, then compares that count with each option's value separately. The network is fully specified, so there is one consistent value for the count."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

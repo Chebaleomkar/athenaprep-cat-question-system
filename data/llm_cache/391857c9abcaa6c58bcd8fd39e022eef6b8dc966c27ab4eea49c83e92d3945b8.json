@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0207334,
+  "duration_seconds": 6.828,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.003,
+      "C": 0.004,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "Pythagorean theorem",
+        "depends_on": [],
+        "text": "Since 8² + 15² = 17², the triangle is right-angled with legs 8 and 15."
+      },
+      {
+        "concept": "inradius",
+        "depends_on": [
+          0
+        ],
+        "text": "Inradius = (8 + 15 − 17)/2 = 3 cm, so the cone's base radius is 3 cm."
+      },
+      {
+        "concept": "Pythagorean theorem",
+        "depends_on": [
+          1
+        ],
+        "text": "Slant height = √(3² + 4²) = 5 cm."
+      },
+      {
+        "concept": "cone surface area",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Total surface area = πr(r + l) = π·3·(3 + 5) = 24π sq cm."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

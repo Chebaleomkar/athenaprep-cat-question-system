@@ -1,0 +1,46 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0231214,
+  "duration_seconds": 7.703,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [
+      "Yet no recipe is able to tell you how dough ought to feel once it has been kneaded enough",
+      "a cook who does not know has to find out at the stove"
+    ],
+    "option_probabilities": {
+      "A": 0.97,
+      "B": 0.01,
+      "C": 0.015,
+      "D": 0.005
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "main idea",
+        "depends_on": [],
+        "text": "Recipes appear complete but cannot convey sensory knowledge such as the feel of kneaded dough or the smell of onions about to burn, so they leave out something a cook needs."
+      },
+      {
+        "concept": "drawing inference",
+        "depends_on": [],
+        "text": "The closing contrast shows where the missing knowledge comes from: a cook who lacks it must find out at the stove, that is, by cooking."
+      },
+      {
+        "concept": "scope of claim",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "The claim that recipes are useless to beginners and unneeded by skilled cooks overstates the passage, which says recipes still jog the skilled cook's memory and only that novices must learn part of it by doing."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

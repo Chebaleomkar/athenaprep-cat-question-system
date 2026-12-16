@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0234598,
+  "duration_seconds": 8.265,
+  "output": {
+    "code": "import json\n\nroads = {\n    \"O\": [\"A\", \"B\"],\n    \"A\": [\"C\", \"D\", \"E\"],\n    \"B\": [\"D\", \"E\"],\n    \"C\": [\"F\", \"Z\"],\n    \"D\": [\"F\", \"G\"],\n    \"E\": [\"G\", \"Z\"],\n    \"F\": [\"Z\"],\n    \"G\": [\"F\", \"Z\"],\n    \"Z\": [],\n}\n\n\ndef routes(path):\n    if path[-1] == \"Z\":\n        return [tuple(path)]\n    found = []\n    for nxt in roads[path[-1]]:\n        if nxt not in path:\n            found.extend(routes(path + [nxt]))\n    return found\n\n\nall_routes = set(routes([\"O\"]))\nanswer = sum(1 for r in all_routes if (\"D\" in r) != (\"F\" in r))\n\n# The asked quantity is a direct count with a single value\npossible_values = {answer}\n\noptions = {\"A\": 2, \"B\": 4, \"C\": 9, \"D\": 5}\nvalid = [k for k in sorted(options) if all(options[k] == v for v in possible_values)]\n\nprint(json.dumps({\"solution_count\": len(possible_values), \"valid_options\": valid}))\n",
+    "plan": "The program encodes the one-way roads as a directed graph and enumerates every route from O to Z by depth-first search. It counts the routes that contain exactly one of D and F, then compares each option's value with that count independently. The count is a single determined value, so solution_count is the number of distinct values, which is 1."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

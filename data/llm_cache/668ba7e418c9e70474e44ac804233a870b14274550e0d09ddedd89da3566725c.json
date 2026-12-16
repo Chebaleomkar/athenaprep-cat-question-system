@@ -1,0 +1,72 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.09718639999999999,
+  "duration_seconds": 31.187,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.97,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "circular arrangement",
+        "depends_on": [],
+        "text": "Number the seats 0 to 7 clockwise with Sara at 0, so Dev is at 2. Amit and Bala are opposite each other, so they occupy seats 1 and 5 or seats 3 and 7, because the other opposite pairs include Sara or Dev."
+      },
+      {
+        "concept": "elimination",
+        "depends_on": [],
+        "text": "Qadira is next to Dev's wife and two seats from Chetan's wife, so she is neither of them. She is married to Amit or Bala."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "If Amit and Bala are at 1 and 5, Chetan's wife must be two seats clockwise from Qadira in a seat open to a wife, and Dev's wife must be next to Qadira but not next to Dev. This forces Qadira at 6, Sara (Chetan's wife) at 0 and Dev's wife at 7."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          2
+        ],
+        "text": "In that case the fourth wife is at 3 or 4, not next to seat 7. If she were Amit's wife, she could not be next to Rhea, and she cannot be Rhea herself. So Amit's wife is Qadira, with Rhea at 7. This works with Amit 1, Priya 3, Chetan 4 and Bala 5."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "If Amit and Bala are at 3 and 7, the same conditions leave two options. Either Qadira is at 4, Dev's wife at 5 and Chetan's wife at 6, or Qadira is at 6, Dev's wife at 5 and Sara is Chetan's wife."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          4
+        ],
+        "text": "With Qadira at 4, Chetan is at 1 and the other candidate for Amit's wife is Sara at 0, whose neighbours are both men, so she is not next to Rhea. Amit's wife is therefore Qadira, with Rhea at 5."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          4
+        ],
+        "text": "With Qadira at 6, Chetan cannot sit next to Sara, so he is at 4 and the fourth wife is at 1, between Sara and Dev. She is not next to Rhea and cannot be Rhea if she is Amit's wife, so Amit's wife is again Qadira. Every valid arrangement gives Qadira."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

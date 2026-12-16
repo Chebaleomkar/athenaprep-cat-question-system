@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017245,
+  "duration_seconds": 7.406,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 77,
+    "reason": "This is a standard relative-motion problem. The bus takes 3 h to cover 120 km, so the car takes 2 h and its speed is 60 km/h. From the overtaking point, the distances covered are in the ratio 2:3, so (D-160)/(D-80) = 2/3 and D = 320 km. The method is obvious and needs only two short steps and a linear equation. The one minor risk is mishandling the 40 km return leg, and the options can be checked quickly by substitution."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

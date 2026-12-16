@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.07499049999999999,
+  "duration_seconds": 35.531,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "Students see that it questions how the bicycles are used and take it as a weakener. But it concerns only 'some' girls and cannot account for the whole 13-point rise, so it is relevant but far weaker than a comparison group showing the same rise without bicycles.",
+        "option": "B"
+      },
+      {
+        "error_type": "CAUSE_EFFECT_REVERSAL",
+        "explanation": "Students notice a link between riding and attendance and read it as attendance causing riding, which seems to turn the secretary's cause around. But the argument rests on the district-wide rise over three years, not on which girls ride most. The option does not offer a rival explanation for that rise.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "It compares girls' attendance with boys' at one point in time. The argument is about the change in girls' attendance and its cause, so a persisting gap does not touch it.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Over the same three years, daily attendance of boys in Class 10 in that district, who received no bicycles, also rose by about 13 percentage points.",
+      "B": "Some of the girls who received bicycles say that they ride them mainly to run errands for their families and not to reach school.",
+      "C": "Among girls who received bicycles, those who rode them most often were mostly the girls who had already attended school regularly in Class 9.",
+      "D": "Even after the rise, daily attendance of girls in Class 10 in that district remained lower than the attendance of boys."
+    },
+    "passage_or_set_context": "In 2019 a state government gave a free bicycle to every girl entering Class 9 in the government schools of one district, to ease the long walk to school. Over the next three years, average daily attendance of girls in Class 10 in that district rose from 58 per cent to 71 per cent. Boys in the district received no bicycles. The state's education secretary argues that the bicycles raised girls' attendance, and she takes the rise as proof that the distance to school had been the main barrier keeping girls away.",
+    "solving_time_seconds": 90,
+    "stem": "Which of the following, if true, most seriously weakens the education secretary's argument?",
+    "step_by_step_solution": [
+      "The argument infers a cause from a change over time: bicycles were given, girls' attendance rose from 58 to 71 per cent, so bicycles (and so distance) explain the rise.",
+      "Such an inference is weak if the same change occurred in a group that did not receive the bicycles. The passage says: 'Boys in the district received no bicycles.' So boys serve as a comparison group.",
+      "Option A says boys' attendance rose by about 13 percentage points, the same as girls' (58 to 71). A common cause, such as better teaching, mid-day meals or a rural-income rise, then explains both rises, and the claim about bicycles and distance is badly damaged.",
+      "Option B is relevant, but 'some of the girls' is a small group. A district-wide rise of 13 points is quite consistent with most girls using the bicycles to get to school, so B weakens only slightly.",
+      "Option C reverses the direction of cause. It says regular attenders became the heavy riders, which is a claim about who uses bicycles. The secretary's argument rests on the district-wide before-and-after rise, which this does not explain away, and it tells us nothing about whether attendance would have risen without the bicycles.",
+      "Option D is true but irrelevant. A gap between girls and boys can remain even if the bicycles caused the rise in girls' attendance.",
+      "Hence, the answer is option A: Over the same three years, daily attendance of boys in Class 10 in that district, who received no bicycles, also rose by about 13 percentage points."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.022368,
+  "duration_seconds": 9.281,
+  "output": {
+    "code": "import json\nimport sympy as sp\n\nk = sp.symbols('k')\nx = sp.symbols('x')\ns = sp.Integer(4)\n\n# alpha^2/beta + beta^2/alpha = (alpha^3 + beta^3)/(alpha*beta) = -20\ncond = sp.Eq(s**3 - 3*k*s, -20*k)\nvalues = set()\nfor kv in sp.solve(cond, k):\n    if kv == 0 or not kv.is_real or s**2 - 4*kv < 0:\n        continue\n    d = sp.sqrt(s**2 - 4*kv)\n    a, b = (s + d)/2, (s - d)/2\n    # check the original condition using the explicit roots\n    if sp.simplify(a**2/b + b**2/a + 20) != 0:\n        continue\n    p2 = s**2 - 2*kv\n    p4 = sp.simplify(p2**2 - 2*kv**2)\n    if sp.simplify(sp.expand(a**4 + b**4) - p4) != 0:\n        continue\n    values.add(p4)\n\noptions = {\n    \"A\": sp.Integer(896),\n    \"B\": sp.Integer(1152),\n    \"C\": sp.Integer(-128),\n    \"D\": sp.Integer(128),\n}\nvalid = [c for c, v in options.items() if len(values) == 1 and v in values]\nprint(json.dumps({\"solution_count\": len(values), \"valid_options\": valid}))\n",
+    "plan": "Use Vieta's formulas (sum 4, product k) to turn the given condition into an equation in k, solve it exactly, and keep only nonzero k with a non-negative discriminant. Compute α⁴ + β⁴ for each valid k, verify it against the explicit roots, and compare each option with the derived value independently."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

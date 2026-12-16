@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0443635,
+  "duration_seconds": 20.766,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student finds C = ₹12,000 correctly but takes 25% of the cost price instead of the marked price, which gives 0.25 × 12,000 = ₹3,000.",
+        "option": "B"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student stops at the selling price (₹12,600) after finding the marked price and discount. This is not the discount asked for.",
+        "option": "C"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student subtracts the percentages (40% − 25% = 15%) to get the profit percentage. Then C = 600/0.15 = ₹4,000, the marked price is ₹5,600, and the discount is 25% of 5,600 = ₹1,400.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "₹4,200",
+      "B": "₹3,000",
+      "C": "₹12,600",
+      "D": "₹1,400"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 90,
+    "stem": "A dealer marks a refrigerator 40% above its cost price. During a sale he allows a discount of 25% on the marked price and still makes a profit of ₹600 on the refrigerator. What is the amount of discount, in rupees, that he allowed?",
+    "step_by_step_solution": [
+      "Let the cost price be C. The marked price is 1.40C.",
+      "The discount is 25% of the marked price, so the selling price is 0.75 × 1.40C = 1.05C.",
+      "The profit is 1.05C − C = 0.05C. Given 0.05C = 600, so C = ₹12,000.",
+      "The marked price is 1.40 × 12,000 = ₹16,800.",
+      "The discount is 25% of the marked price: 0.25 × 16,800 = ₹4,200.",
+      "Check: the selling price is 16,800 − 4,200 = ₹12,600, and the profit is 12,600 − 12,000 = ₹600, which matches.",
+      "Hence, the answer is option A: ₹4,200."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

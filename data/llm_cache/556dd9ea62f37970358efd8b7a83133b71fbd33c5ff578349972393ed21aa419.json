@@ -1,0 +1,56 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.021953399999999998,
+  "duration_seconds": 7.218,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.01,
+      "C": 0.01,
+      "D": 0.97
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "path counting",
+        "depends_on": [],
+        "text": "D can be reached from S only via A or B without using P (S-A-D, S-B-D), so there are 2 ways to reach D."
+      },
+      {
+        "concept": "path counting",
+        "depends_on": [],
+        "text": "From Q, the ways to T are Q-T and Q-F-T, so 2 ways."
+      },
+      {
+        "concept": "path counting",
+        "depends_on": [],
+        "text": "From E, the ways to T are E-T and E-F-T, so 2 ways."
+      },
+      {
+        "concept": "addition principle",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "From D, avoiding P, the next town is E or Q, giving 2 + 2 = 4 ways to T."
+      },
+      {
+        "concept": "multiplication principle",
+        "depends_on": [
+          0,
+          3
+        ],
+        "text": "Total routes through D avoiding P = 2 × 4 = 8."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

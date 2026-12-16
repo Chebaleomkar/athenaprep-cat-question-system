@@ -1,0 +1,37 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0182334,
+  "duration_seconds": 8.313,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.99,
+      "C": 0.004,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "round-robin match count",
+        "depends_on": [],
+        "text": "Six teams each meeting once gives 6C2 = 15 matches."
+      },
+      {
+        "concept": "total points equation",
+        "depends_on": [
+          0
+        ],
+        "text": "A decisive match adds 3 points to the total and a draw adds 2, so with d draws the total is 3(15) - d = 39, giving d = 6."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

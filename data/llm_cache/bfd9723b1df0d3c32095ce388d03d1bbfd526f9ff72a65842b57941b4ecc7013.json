@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.018418,
+  "duration_seconds": 5.688,
+  "output": {
+    "clarity": 4,
+    "comment": "The totals (250 appeared, 100 above cutoff) and the 40% result are correct, and all three notes reproduce their options exactly. The weakest point is step 3: it justifies the base of 250, but the main solution never says why totals must be pooled rather than batch rates averaged. That reusable weighted-average idea appears only in the note on option C.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 4,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

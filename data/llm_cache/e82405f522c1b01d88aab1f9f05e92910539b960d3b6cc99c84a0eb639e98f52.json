@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0279534,
+  "duration_seconds": 8.157,
+  "output": {
+    "chosen": "B",
+    "evidence_quotes": [
+      "No inspector is needed, and no farmer can affect the outcome by neglect.",
+      "The premium is due before sowing, just when seed and fertiliser must be bought and cash is shortest.",
+      "The farmer then loses both the crop and the premium."
+    ],
+    "option_probabilities": {
+      "A": 0.01,
+      "B": 0.97,
+      "C": 0.01,
+      "D": 0.01
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "supporting detail",
+        "depends_on": [],
+        "text": "The passage says a field may be parched while the station is soaked, so the farmer loses crop and premium; losing a crop without payment is therefore a stated reason for low uptake."
+      },
+      {
+        "concept": "supporting detail",
+        "depends_on": [],
+        "text": "The passage says the premium is due before sowing, when cash is shortest; the timing of payment is therefore a stated reason."
+      },
+      {
+        "concept": "supporting detail",
+        "depends_on": [],
+        "text": "The passage says a promise from a distant company is hard to believe in villages where no one has been paid; distrust is therefore a stated reason."
+      },
+      {
+        "concept": "contradicted detail",
+        "depends_on": [],
+        "text": "Inspection of damaged fields is a feature of ordinary crop insurance; index insurance needs no inspector, so payment after inspection is contradicted by the passage and is not a reason for its low uptake."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0333094,
+  "duration_seconds": 11.484,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.5,
+      "B": 0.0,
+      "C": 0.5,
+      "D": 0.0
+    },
+    "other_defensible_options": [
+      "C"
+    ],
+    "steps": [
+      {
+        "concept": "circular arrangement",
+        "depends_on": [],
+        "text": "Number the seats 0 to 6 clockwise with Kavya at 0. Lakshman is then at seat 2 or seat 5."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          0
+        ],
+        "text": "If Lakshman is at 5, Nandini is at 4 or 6, which puts Mohan at 6 or 1. Both seats are next to Kavya, which is not allowed, so Lakshman is at 2."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          1
+        ],
+        "text": "With Lakshman at 2, Nandini at 1 would have Kavya and Lakshman as neighbours, leaving no seat for Omkar beside her. So Nandini is at 3."
+      },
+      {
+        "concept": "circular arrangement",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Nandini at 3 puts Mohan at 5, two seats clockwise, and Omkar at 4, the only free seat beside her."
+      },
+      {
+        "concept": "data sufficiency",
+        "depends_on": [
+          1,
+          2,
+          3
+        ],
+        "text": "Seats 1 and 6 remain for Pooja and Rohit, and no clue separates them. Seat 6, immediately anticlockwise of Kavya, can therefore be either Pooja or Rohit, so the question has no unique answer."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1302162,
+  "duration_seconds": 59.703,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student fills seats 1 and 6 with Pooja in seat 6 and Rohit in seat 1. This also satisfies every clue, but it is the other filling of those two seats. A student who stops at the first filling does not look at the second case, and so does not reach Rohit.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student keeps the case with Lakshman in seat 5, which gives Nandini 4, Omkar 3 and Mohan 6. This puts Mohan next to Kavya, which clue 5 forbids. Overlooking clue 5 gives Mohan.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student correctly places Lakshman in seat 2 or 5 and takes the anticlockwise side of Kavya. But Lakshman is two seats away in that case, not immediately next to her. The question asks for the adjacent seat.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Pooja",
+      "B": "Mohan",
+      "C": "Rohit",
+      "D": "Lakshman"
+    },
+    "passage_or_set_context": "Seven colleagues, Kavya, Lakshman, Mohan, Nandini, Omkar, Pooja and Rohit, sit around a circular table with seven equally spaced seats. All face the centre. Each seat is occupied by exactly one person. Directions 'clockwise' and 'anticlockwise' are as seen from above the table.\n\n1. Lakshman sits two seats away from Kavya, so exactly one person sits between them on one side. This side may be either clockwise or anticlockwise from Kavya.\n2. Nandini sits immediately next to Lakshman.\n3. Omkar sits immediately next to Nandini.\n4. Mohan sits two seats clockwise from Nandini, so exactly one person sits between them on that side.\n5. Mohan does not sit immediately next to Kavya.",
+    "solving_time_seconds": 180,
+    "stem": "Who sits immediately anticlockwise of Kavya, that is, in the seat next to Kavya on the anticlockwise side?",
+    "step_by_step_solution": [
+      "Number the seats 0 to 6 clockwise and put Kavya in seat 0. Clue 1 gives two cases: Lakshman in seat 2 (clockwise side) or in seat 5 (anticlockwise side).",
+      "Case L = 2. By clue 2, Nandini is in seat 1 or 3. If she is in seat 1, her neighbours are seats 0 and 2, held by Kavya and Lakshman, so Omkar (clue 3) has no seat next to her. So Nandini is in seat 3 and Omkar, being next to her, is in seat 4 (seat 2 is Lakshman's).",
+      "Clue 4 puts Mohan two seats clockwise from Nandini, in seat 5. This is not next to Kavya, so clue 5 holds. Pooja and Rohit fill seats 1 and 6, and no clue separates them.",
+      "Case L = 5. Nandini is in seat 4 or 6. If she is in seat 6, her neighbours are seats 5 and 0, held by Lakshman and Kavya, so Omkar has no seat. So Nandini is in seat 4 and Omkar in seat 3. Clue 4 puts Mohan in seat 6, next to Kavya. Clue 5 rules this case out.",
+      "Hence Lakshman is in seat 2, Nandini in 3, Omkar in 4 and Mohan in 5. Seat 6, immediately anticlockwise of Kavya, is held by Pooja or Rohit, and each fits all five clues.",
+      "Taking the seating with Rohit in seat 6 and Pooja in seat 1, the person immediately anticlockwise of Kavya is Rohit.",
+      "Hence, the answer is option C: Rohit."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

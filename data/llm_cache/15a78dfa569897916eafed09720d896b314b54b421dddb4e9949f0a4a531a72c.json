@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0161918,
+  "duration_seconds": 6.328,
+  "output": {
+    "code": "import json\n\nTOTAL, CAR, TW, NEITHER = 200, 130, 90, 20\noptions = {\"A\": 40, \"B\": 70, \"C\": 90, \"D\": 50}\n\nsolutions = []\nfor both in range(0, TOTAL + 1):\n    car_only = CAR - both\n    tw_only = TW - both\n    if car_only < 0 or tw_only < 0:\n        continue\n    if car_only + tw_only + both + NEITHER == TOTAL:\n        solutions.append((car_only, tw_only, both, NEITHER))\n\nvalid = []\nfor letter in sorted(options):\n    if solutions and all(s[1] == options[letter] for s in solutions):\n        valid.append(letter)\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate every non-negative integer split of the 200 households into car only, two-wheeler only, both and neither that satisfies the three recorded facts. Each option is then compared on its own with the two-wheeler-only count and is valid only if it matches in every consistent split."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0911009,
+  "duration_seconds": 34.562,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SIGN_ERROR",
+        "explanation": "The student reverses clue 4 and puts Eshwar to the right of Bhavna. Eshwar then takes chair 5 and Fatima takes chair 1.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student tries only Arjun at the left end. The student never checks Arjun in chair 6, and does not notice that clue 5 breaks the chair 1 case. Arjun is then left in chair 1.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student takes Arjun in chair 6 and Bhavna in chair 4, then puts the Divya-Chirag pair in chairs 1 and 2. This satisfies clues 1 to 4 but ignores clue 5, which needs Chirag next to Bhavna. It gives Divya in chair 1.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "Fatima",
+      "B": "Arjun",
+      "C": "Divya",
+      "D": "Eshwar"
+    },
+    "passage_or_set_context": "Six colleagues, Arjun, Bhavna, Chirag, Divya, Eshwar and Fatima, sit in a row of six chairs numbered 1 to 6 from left to right, all facing north. Each chair holds exactly one person. 'Immediately to the right' means the next higher-numbered chair, and 'somewhere to the left' means any lower-numbered chair.\n\n1. Arjun sits at one of the two ends of the row.\n2. Exactly one person sits between Arjun and Bhavna.\n3. Chirag sits immediately to the right of Divya.\n4. Eshwar sits somewhere to the left of Bhavna.\n5. Chirag sits next to Bhavna.",
+    "solving_time_seconds": 150,
+    "stem": "Who sits in chair 1?",
+    "step_by_step_solution": [
+      "By clue 1, Arjun is in chair 1 or chair 6. By clue 2, Bhavna is then in chair 3 or chair 4 respectively.",
+      "Case 1: Arjun in chair 1 and Bhavna in chair 3. Chirag must be next to Bhavna, so he is in chair 2 or chair 4.",
+      "Chirag in chair 2 needs Divya in chair 1, which is Arjun's. Chirag in chair 4 needs Divya in chair 3, which is Bhavna's. So this case is impossible.",
+      "Case 2: Arjun in chair 6 and Bhavna in chair 4. Chirag is in chair 3 or chair 5.",
+      "Chirag in chair 5 needs Divya in chair 4, which is Bhavna's. So Chirag is in chair 3 and Divya is in chair 2.",
+      "Eshwar and Fatima take chairs 1 and 5. By clue 4, Eshwar is to the left of Bhavna in chair 4, so Eshwar is in chair 1 and Fatima in chair 5.",
+      "The only arrangement is Eshwar, Divya, Chirag, Bhavna, Fatima, Arjun, so chair 1 holds Eshwar. Hence, the answer is option D: Eshwar."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0767302,
+  "duration_seconds": 43.516,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student sees that wild chimpanzees hunt in a coordinated way and supplies a motive, survival need, to explain a performance gap. The passage gives no such motive. It does not say that wild chimpanzees outperform captive ones, only that the earlier conclusion looked hasty.",
+        "option": "A"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student takes the criticism of the rope tests and turns it into a general ranking in favour of the field. The passage says the forest evidence is ambiguous too, and that the two settings check each other.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "It is true that redesigned tasks improved performance. The student wrongly extends this to a promise that the question will be settled. The passage says that even successful pairs may have learned a mere habit, so the ambiguity remains.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Wild chimpanzees coordinate better than captive ones because hunting gives them a need for survival that captivity does not.",
+      "B": "Field observation is a more trustworthy guide to animal cognition than laboratory experiment, because it avoids artificial tasks.",
+      "C": "Neither failure on a laboratory rope task nor success in a forest hunt, taken alone, would show whether chimpanzees coordinate deliberately.",
+      "D": "Laboratory tasks that are made more natural will in time settle whether chimpanzees understand a partner's role in a joint effort."
+    },
+    "passage_or_set_context": "For much of the twentieth century, the study of animal minds was done mainly in laboratories. Rats ran mazes, pigeons pecked at keys, and apes were set problems involving ropes, boxes and levers. The logic was sound. In a cage the experimenter controls what the animal sees, repeats the trial as often as needed, and compares one species with another on identical terms. Observers in the forest, by contrast, were often thought to be telling stories: a monkey that fled was said to have understood danger, when it might merely have been startled.\n\nCaptivity, however, has its own way of misleading. In a well-known series of tests, pairs of chimpanzees had to pull the two ends of a rope together to bring food within reach. Many pairs failed, and some researchers concluded that chimpanzees cannot coordinate their efforts. Yet the apparatus was cumbersome, the animals were often kept in separate cages, and the food was placed where a dominant animal would simply claim it. When observers later watched wild chimpanzees hunting colobus monkeys, with different individuals driving, blocking and ambushing the prey from different positions, the earlier conclusion began to look hasty.\n\nThe forest evidence is not decisive either. A chimpanzee that moves to the left of a fleeing monkey may be carrying out a share of a joint plan, or it may be chasing the monkey and happening to land where it is useful. Nobody can ask it. Experimenters therefore returned to the laboratory with better designs, letting partners see each other and removing prizes that one animal could monopolise. Performance improved markedly. But even then, a pair that succeeded might have grasped each other's role, or might simply have learned that pulling when the other pulls brings food.\n\nThe two settings thus hold each other to account. The laboratory can test what the forest can only suggest, and the forest can show what the laboratory's artificial tasks may have hidden. Neither has yet given an answer that the other does not unsettle.",
+    "solving_time_seconds": 150,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "Paragraph 2 says the rope tests had a cumbersome apparatus, separate cages and food a dominant animal could claim. So failure there does not show that chimpanzees cannot coordinate: 'the earlier conclusion began to look hasty'.",
+      "Paragraph 3 says: 'A chimpanzee that moves to the left of a fleeing monkey may be carrying out a share of a joint plan, or it may be chasing the monkey and happening to land where it is useful.' So success in a hunt does not show deliberate coordination either.",
+      "Combining the two paragraphs, a laboratory failure and a field success are each inconclusive on whether coordination is deliberate. This is option C.",
+      "Option A gives a cause, survival need, that the passage never offers for any difference in performance. The passage does not even say that wild chimpanzees coordinate better.",
+      "Option B ranks field observation above the laboratory. The passage says the forest evidence 'is not decisive either', and its last paragraph says each setting unsettles the other's answer.",
+      "Option D predicts that better tasks will settle the question. The passage says that even after improvement, a successful pair 'might simply have learned that pulling when the other pulls brings food'.",
+      "Hence, the answer is option C: Neither failure on a laboratory rope task nor success in a forest hunt, taken alone, would show whether chimpanzees coordinate deliberately."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

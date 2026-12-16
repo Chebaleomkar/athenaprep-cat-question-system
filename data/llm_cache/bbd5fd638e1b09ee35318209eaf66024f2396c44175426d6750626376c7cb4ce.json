@@ -1,0 +1,20 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.024626,
+  "duration_seconds": 9.312,
+  "output": {
+    "clarity": 4,
+    "comment": "The numbers 4, 16, ..., 196 do total 17, so key B is proved, with both end values of k checked. The weakest point is the note on option D, which needs two separate errors (omitting k = 0, then subtracting 1 again for \"less than 200\") and is more contrived than the notes on A and C. Step 4 applies the inclusive count 16 − 0 + 1 without saying why 1 is added, although that is the reusable idea behind all three traps.",
+    "completeness": 4,
+    "correctness": 4,
+    "distractor_accuracy": 3,
+    "teaching_value": 3
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "ExplanationScore",
+  "schema_sha256": "820a11a1e2af8bda1e2f9bc2ba77983cf8580fc9cb9c97946dd7bb54f4413eb7",
+  "version": 1
+}

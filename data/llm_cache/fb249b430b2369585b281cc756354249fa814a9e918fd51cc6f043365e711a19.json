@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.028869400000000003,
+  "duration_seconds": 10.859,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.004,
+      "C": 0.99,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "Two talks between Anand and Bhavna means their slots are {1,4}, {2,5} or {3,6}; Eshwar must be later than both, so {3,6} is impossible."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          0
+        ],
+        "text": "If the slots are {1,4}, Eshwar takes 5 or 6, so the consecutive pair Charan-Divya must take 2 and 3, leaving Farida in 5 or 6, after Bhavna. This contradicts clue 4, so the slots are {2,5}."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1
+        ],
+        "text": "With Anand and Bhavna in {2,5}, Eshwar must be in slot 6."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Slots 1, 3 and 4 remain; the consecutive pair Charan-Divya must take 3 and 4, so Divya is in slot 4 (Farida in 1, which is before Bhavna in either order)."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

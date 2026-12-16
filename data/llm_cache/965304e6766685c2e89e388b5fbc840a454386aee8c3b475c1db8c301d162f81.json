@@ -1,0 +1,45 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0283654,
+  "duration_seconds": 9.407,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.002,
+      "C": 0.004,
+      "D": 0.004
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "round-robin tournament",
+        "depends_on": [],
+        "text": "Eagles won 0 matches, so every other team, including Hawks and Wolves, beat Eagles."
+      },
+      {
+        "concept": "win-count deduction",
+        "depends_on": [
+          0
+        ],
+        "text": "Wolves' two wins are therefore exactly those over Eagles and Tigers, so Wolves lost to Hawks."
+      },
+      {
+        "concept": "counting",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "Only Wolves (2) and Eagles (0) finished with fewer wins than Hawks (3), and Hawks beat both, giving 2."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 2,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

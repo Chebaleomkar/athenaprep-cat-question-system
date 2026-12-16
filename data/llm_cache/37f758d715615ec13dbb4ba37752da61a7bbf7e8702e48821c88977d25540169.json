@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0511086,
+  "duration_seconds": 21.422,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student counts k = 1 to 8 and drops k = 0, thinking N = 4 is not allowed. But 4 is a positive integer less than 220 and leaves remainder 4 with both 8 and 12. This gives 8.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student includes k = 9, which gives N = 220. The question says less than 220, so 220 is excluded. Counting k = 0 to 9 gives 10.",
+        "option": "B"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student uses 12 instead of LCM(8, 12) = 24 as the step. Then N = 12k + 4 < 220 gives k = 0 to 16, which is 17 numbers. Many of these fail the remainder condition with 8.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "9",
+      "D": "17"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 60,
+    "stem": "How many positive integers less than 220 leave a remainder of 4 when divided by 8 and also a remainder of 4 when divided by 12?",
+    "step_by_step_solution": [
+      "N leaves remainder 4 with both 8 and 12, so N − 4 is a common multiple of 8 and 12.",
+      "LCM(8, 12) = 24, so N = 24k + 4 for some integer k ≥ 0. The remainder 4 is less than both divisors, so this form is valid.",
+      "The condition N < 220 gives 24k < 216, so k < 9.",
+      "The allowed values are k = 0, 1, 2, ..., 8, which give 4, 28, 52, ..., 196. This is 9 numbers.",
+      "k = 9 gives N = 220, which is not less than 220, so it is excluded. k = 0 gives N = 4, which is a positive integer and is valid.",
+      "Hence, the answer is option C: 9."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

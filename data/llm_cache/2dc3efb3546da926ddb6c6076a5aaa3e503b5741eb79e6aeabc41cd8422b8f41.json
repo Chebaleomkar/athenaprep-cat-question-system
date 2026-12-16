@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.029651999999999998,
+  "duration_seconds": 9.297,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 74,
+    "reason": "With no upsets the semi-finalists' seeds sum to 10, and the possible quarter-final upsets add 7, 1, 3 or 5. A total of 14 therefore forces exactly the 4 v 5 and 3 v 6 upsets, giving semi-finalists 1, 5, 6 and 2. Seed 1 missing the final means 5 beat 1, the third upset. Exactly one more upset is left across the second semi-final and the final. If 6 beats 2, then 5 must beat 6; if 2 beats 6, then 5 must beat 2. Seed 5 wins either way (option B). The deductions are short and the entry point is clear. The only mild hurdle is the final two-case check, where the finalist stays undetermined but the winner does not. Most serious aspirants should finish within 3 minutes."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

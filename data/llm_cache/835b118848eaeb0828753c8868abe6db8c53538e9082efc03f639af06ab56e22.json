@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0760821,
+  "duration_seconds": 29.578,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student finds the case with Aarav in chair 7 and Bhavna in chair 6, but never tests it against clue 3. Charu would need chair 8, so the case fails. Keeping it gives Bhavna for chair 6.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student overlooks clue 6. Chairs 3, 5 and 6 are left for Dinesh, Eshan and Farhan, and Farhan in chair 6 looks fine. But chair 6 is next to Gauri in chair 7, so clue 6 forbids it.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student correctly finds that Gauri sits at the right end, but reads that end as chair 6 instead of chair 7. Chairs are numbered 1 to 7, so Gauri is in chair 7.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Bhavna",
+      "B": "Farhan",
+      "C": "Eshan",
+      "D": "Gauri"
+    },
+    "passage_or_set_context": "Seven colleagues, Aarav, Bhavna, Charu, Dinesh, Eshan, Farhan and Gauri, sit in a row of seven chairs numbered 1 to 7 from left to right, all facing north. Each chair is occupied by exactly one person.\n\n1. Aarav sits at one of the two ends of the row.\n2. Bhavna sits immediately next to Aarav.\n3. Charu sits exactly two chairs to the right of Bhavna, so exactly one person sits between them.\n4. Dinesh sits immediately next to Charu.\n5. Gauri sits at one of the two ends of the row.\n6. Farhan does not sit immediately next to Gauri.",
+    "solving_time_seconds": 150,
+    "stem": "Who sits in chair 6?",
+    "step_by_step_solution": [
+      "Clues 1 and 2 give two cases: Aarav in chair 1 with Bhavna in chair 2, or Aarav in chair 7 with Bhavna in chair 6.",
+      "Clue 3 tests the second case. Bhavna in chair 6 would need Charu in chair 8, which does not exist. So that case is ruled out.",
+      "Hence Aarav is in chair 1, Bhavna in chair 2 and Charu in chair 4.",
+      "Clue 5: chair 1 is taken, so Gauri is in chair 7.",
+      "Clue 4: Dinesh is next to Charu, so he is in chair 3 or chair 5.",
+      "Dinesh, Eshan and Farhan fill chairs 3, 5 and 6. Clue 6 says Farhan is not next to Gauri, so Farhan is not in chair 6. Clue 4 says Dinesh is not in chair 6. So Eshan is in chair 6.",
+      "Dinesh and Farhan can swap chairs 3 and 5, and both rows satisfy every clue. Chair 6 is Eshan's in each of them.",
+      "Hence, the answer is option C: Eshan."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

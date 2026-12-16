@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0388965,
+  "duration_seconds": 19.203,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student notices that days off do not fully fix the problem and stretches it to 'never recovered' and 'inevitably damages health'. The paragraph says a lie-in 'may restore some' hours and says nothing about lasting health damage.",
+        "option": "A"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student picks up that the nurse sleeps fewer hours and that a lie-in restores some. But the paragraph says the lie-in shifts the clock again and brings a fresh mismatch, and it places the trouble in timing, not in the number of hours.",
+        "option": "B"
+      },
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student moves from the nurse's example to a policy about hospital rotas, which the paragraph never proposes. 'Impossible' also overstates 'fewer hours and less deeply'.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Sleep lost to night work can never be recovered, so shift work inevitably damages the health of those who do it.",
+      "B": "Night workers sleep too few hours, and a longer lie-in on days off is the best way to make up for the shortfall.",
+      "C": "Shift work harms sleep mainly because it is attempted at hours the body's clock resists, and days off do not fully repair this.",
+      "D": "Hospitals should rearrange their rotas, since the body's clock makes daytime sleep impossible for night-duty nurses."
+    },
+    "passage_or_set_context": "Night-shift workers are often told that they merely need to 'catch up' on sleep, as though rest were a debt that can be repaid in instalments on days off. But the body keeps time by light, and its rhythms do not obey the rota. A nurse who finishes at six in the morning goes to bed just as her body is preparing to wake, and she sleeps fewer hours and less deeply than she would at night. A long Sunday lie-in may restore some of the lost hours, yet it also shifts her clock again, so that Monday brings a fresh mismatch. The trouble with shift work, then, lies less in the number of hours slept than in the hours at which sleep is attempted.",
+    "solving_time_seconds": 60,
+    "stem": "Which of the following best summarises the paragraph?",
+    "step_by_step_solution": [
+      "The paragraph's claim is that shift workers' sleep suffers because of when it is taken, not merely how long it lasts. It illustrates this with a nurse who sleeps by day against her body's rhythm.",
+      "The deciding sentences are: 'But the body keeps time by light, and its rhythms do not obey the rota.' and 'The trouble with shift work, then, lies less in the number of hours slept than in the hours at which sleep is attempted.'",
+      "The lie-in 'may restore some of the lost hours, yet it also shifts her clock again', so days off do not fully repair the problem. Option C keeps both the timing mismatch and this limit on catching up.",
+      "Option A turns a partial limit on recovery into 'never' and 'inevitably'. Option B recommends lying in, which the paragraph shows creates a fresh mismatch. Option D adds a recommendation about rotas and says daytime sleep is 'impossible', whereas the nurse does sleep, only less and less deeply.",
+      "Hence, the answer is option C: Shift work harms sleep mainly because it is attempted at hours the body's clock resists, and days off do not fully repair this."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

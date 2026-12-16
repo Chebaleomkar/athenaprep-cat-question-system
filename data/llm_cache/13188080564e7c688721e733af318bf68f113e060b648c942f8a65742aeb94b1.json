@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10712839999999998,
+  "duration_seconds": 41.266,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student notices the dominant-animal detail and adds an intention, deliberate refusal to share, that the passage does not state. The passage says only that the food was placed where a dominant animal could claim it. It gives no motive and does not name this as the cause of failure.",
+        "option": "A"
+      },
+      {
+        "error_type": "EXTREME_LANGUAGE",
+        "explanation": "The student takes the criticism of the rope test and inflates it into a rejection of laboratory work. The passage keeps both settings and says they correct each other, so the claim is too strong.",
+        "option": "B"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "It is true that the roomier designs improved the pairs' performance. The student wrongly extends this to proof of deliberate planning in the wild. The passage says what the successful animals grasp 'remains open'.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "In the early rope tests, dominant chimpanzees deliberately refused to share food with their partners, and this caused the pairs to fail.",
+      "B": "Laboratory experiments on animal cognition are too unreliable to be useful, and field observation should replace them.",
+      "C": "The early rope tests were weak evidence that chimpanzees cannot cooperate, yet forest hunts alone cannot prove that they cooperate by design.",
+      "D": "The better results from the roomier laboratory designs show that the chimpanzee hunts in the forest involve deliberate joint planning."
+    },
+    "passage_or_set_context": "For much of the twentieth century, questions about animal minds were taken to the laboratory. There the experimenter controls what the animal sees, repeats a trial as often as needed, and compares one species with another on identical terms. Observers in the forest, by contrast, were often accused of telling stories: a monkey that fled was said to have understood danger, when it might merely have been startled.\n\nCaptivity, however, has its own way of misleading. In a well-known test, two chimpanzees had to pull the two ends of a rope together to bring food within reach. Many pairs failed, and some researchers concluded that chimpanzees cannot work together. Yet the apparatus was clumsy, the animals sat in separate cages, and the food landed where a dominant animal could simply claim it. When observers later watched wild chimpanzees hunting colobus monkeys, with different individuals driving, blocking and ambushing the prey from different positions, the earlier conclusion began to look hasty.\n\nThe forest, however, cannot settle the matter alone. A chimpanzee that moves to the left of a fleeing monkey may be carrying out a share of a joint plan, or it may be chasing the monkey and happening to land where it is useful. Nobody can ask it. Experimenters therefore went back to the laboratory with roomier designs, in which partners could see each other and no animal could monopolise the prize, and pairs did far better than before. Yet the question of what the successful animals grasp remains open.\n\nThe two settings thus check each other. The laboratory can test what the forest only suggests, and the forest can reveal what the laboratory's artificial tasks may have hidden. Each has corrected the other's overconfidence, and neither has yet replaced it with certainty.",
+    "solving_time_seconds": 120,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "The second paragraph says the rope tests used a clumsy apparatus, separate cages and food a dominant animal could claim. It then says: 'the earlier conclusion began to look hasty'. So the failure was weak evidence that chimpanzees cannot cooperate.",
+      "The third paragraph says: 'A chimpanzee that moves to the left of a fleeing monkey may be carrying out a share of a joint plan, or it may be chasing the monkey and happening to land where it is useful.' So the forest hunts alone do not prove design.",
+      "Combining the two paragraphs gives the inference that the rope failure does not show inability, and the hunting does not show planned cooperation. This is option C.",
+      "Option A supplies a motive, deliberate refusal to share, that the passage never mentions. The passage says only that the food was placed where a dominant animal 'could simply claim it'.",
+      "Option B is extreme. The passage says the laboratory and the forest 'check each other', and it never says the laboratory should be dropped.",
+      "Option D treats improved laboratory performance as proof of planning in the forest. The passage says: 'Yet the question of what the successful animals grasp remains open.'",
+      "Hence, the answer is option C: The early rope tests were weak evidence that chimpanzees cannot cooperate, yet forest hunts alone cannot prove that they cooperate by design."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

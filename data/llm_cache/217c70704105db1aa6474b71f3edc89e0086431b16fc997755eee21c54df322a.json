@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020376,
+  "duration_seconds": 8.563,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\nfrom itertools import product\n\n# |2x - 5| + |x + 3| = 13\nroots = set()\nfor s1, s2 in product((1, -1), repeat=2):\n    # s1*(2x - 5) + s2*(x + 3) = 13\n    a = 2 * s1 + s2\n    b = -5 * s1 + 3 * s2\n    # a is always odd, so it is never zero\n    x = Fraction(13 - b, a)\n    if abs(2 * x - 5) + abs(x + 3) == 13:\n        roots.add(x)\n\noptions = {\n    \"A\": Fraction(4, 3),\n    \"B\": Fraction(26, 3),\n    \"C\": Fraction(-11, 3),\n    \"D\": Fraction(5),\n}\n\nif roots:\n    total = sum(roots, Fraction(0))\n    valid = [k for k in sorted(options) if options[k] == total]\n    count = 1  # the asked quantity (the sum) has a single value\nelse:\n    valid = []\n    count = 0\n\nprint(json.dumps({\"solution_count\": count, \"valid_options\": valid}))\n",
+    "plan": "Enumerate the sign cases of the two absolute values, solve each resulting linear equation exactly with Fractions, and keep only roots that satisfy the original equation. Sum the distinct roots and compare each option's value with that sum independently."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

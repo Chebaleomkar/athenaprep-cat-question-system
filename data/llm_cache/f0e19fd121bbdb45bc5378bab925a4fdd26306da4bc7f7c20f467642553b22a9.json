@@ -1,0 +1,47 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.032777400000000005,
+  "duration_seconds": 11.391,
+  "output": {
+    "chosen": "D",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.04,
+      "B": 0.27,
+      "C": 0.27,
+      "D": 0.42
+    },
+    "other_defensible_options": [
+      "B",
+      "C"
+    ],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "Arjun is at an end with exactly one person between him and Bhavna, so either Arjun is in 1 and Bhavna in 3, or Arjun is in 6 and Bhavna in 4."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0
+        ],
+        "text": "If Arjun is in 1 and Bhavna in 3, Eshwar must be in 2, and Divya-Chirag fit in 4-5 or 5-6 with Fatima in the remaining chair. This case is valid and puts Bhavna in chair 3."
+      },
+      {
+        "concept": "case analysis",
+        "depends_on": [
+          0
+        ],
+        "text": "If Arjun is in 6 and Bhavna in 4, Eshwar and the Divya-Chirag block must fill chairs 1 to 3, with Fatima in 5. Both Eshwar-Divya-Chirag and Divya-Chirag-Eshwar are valid, putting Chirag or Eshwar in chair 3. So chair 3 is not uniquely determined: it can be Bhavna, Chirag or Eshwar, but never Divya."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

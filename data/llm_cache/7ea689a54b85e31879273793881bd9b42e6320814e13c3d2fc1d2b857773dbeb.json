@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.026407800000000002,
+  "duration_seconds": 10.36,
+  "output": {
+    "code": "import json\nfrom itertools import combinations, product\n\nteams = range(6)\nmatches = list(combinations(teams, 2))\noptions = {\"A\": 4, \"B\": 5, \"C\": 6, \"D\": 2}\n\ncount = 0\nfailing_points = set()\nfor outcome in product((0, 1), repeat=len(matches)):\n    pts = [0] * 6\n    for (i, j), r in zip(matches, outcome):\n        pts[i if r == 0 else j] += 2\n    if min(pts) != 4:\n        continue\n    count += 1\n    for t in teams:\n        # t can miss the top three if at least 3 others are level or above\n        at_or_above = sum(1 for u in teams if u != t and pts[u] >= pts[t])\n        if at_or_above >= 3:\n            failing_points.add(pts[t])\n\nbest = max(failing_points) if failing_points else None\nvalid = [k for k in sorted(options) if best is not None and options[k] == best]\nprint(json.dumps({\"solution_count\": count, \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 2^15 win/loss outcomes of the 15 matches and keep those where the lowest points total is exactly 4. In each, a team can fail to qualify if at least three other teams have points equal to or above its own, since net run rate can favour either side. The maximum such points total over all consistent outcomes is compared with each option separately."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

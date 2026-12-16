@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.015473,
+  "duration_seconds": 6.86,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 92,
+    "reason": "Q has 6 points, so it won three matches and lost one. The loss was to a team with fewer points (R, S or T). T won no match and S did not beat Q, so Q lost to R and beat P, S and T (option A). This is a short, direct elimination with no case analysis. The only minor slip is assuming Q lost to P or overlooking that T has zero wins."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

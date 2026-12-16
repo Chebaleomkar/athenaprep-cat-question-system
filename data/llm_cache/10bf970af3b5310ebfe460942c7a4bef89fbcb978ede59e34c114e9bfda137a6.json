@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.027239999999999997,
+  "duration_seconds": 9.234,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 92,
+    "reason": "Anil is in 3 and Bina in 4 directly from the clues. Only two cases remain. With Chitra at 1, Deepa is in 2, Esha in 5 and Farid in 6, which works. With Chitra at 6, Deepa is in 5 and Esha is forced into chair 1, an end, which is not allowed. So Esha (D) is to Bina's right. The arrangement is short and standard with one quick elimination. The only mild trap is picking Deepa by missing the end restriction on Esha."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0210758,
+  "duration_seconds": 8.625,
+  "output": {
+    "code": "import json\n\nroads = {\n    \"H\": [\"A\", \"B\", \"C\"],\n    \"A\": [\"D\", \"K\"],\n    \"B\": [\"E\", \"K\", \"L\"],\n    \"C\": [\"E\", \"L\"],\n    \"D\": [\"F\"],\n    \"E\": [\"G\", \"Z\"],\n    \"K\": [\"F\", \"G\", \"L\"],\n    \"L\": [\"F\", \"G\"],\n    \"F\": [\"Z\"],\n    \"G\": [\"Z\"],\n    \"Z\": [],\n}\n\nroutes = set()\n\ndef search(path):\n    town = path[-1]\n    if town == \"Z\":\n        routes.add(tuple(path))\n        return\n    for nxt in roads[town]:\n        if nxt not in path:\n            search(path + [nxt])\n\nsearch([\"H\"])\nanswer = sum(1 for r in routes if \"K\" in r or \"L\" in r)\n\noptions = {\"A\": 8, \"B\": 12, \"C\": 16, \"D\": 17}\nvalid = [letter for letter, value in options.items() if value == answer]\n\nprint(json.dumps({\"solution_count\": 1, \"valid_options\": valid}))\n",
+    "plan": "The program enumerates every simple directed route from H to Z by depth-first search and counts those that contain K or L. Each option's value is then compared independently with that count. The count is a single determined value, so solution_count is 1."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

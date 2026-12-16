@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.023835799999999997,
+  "duration_seconds": 9.344,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nnames = [\"Anand\", \"Bela\", \"Chirag\", \"Divya\", \"Esha\", \"Farid\", \"Gita\", \"Harish\"]\noptions = {\"A\": \"Anand\", \"B\": \"Bela\", \"C\": \"Farid\", \"D\": \"Gita\"}\n\nsolutions = []\nfor p in permutations(range(1, 9)):\n    a, b, c, d, e, f, g, h = p\n    if c not in (1, 8):\n        continue\n    if abs(d - c) != 1:\n        continue\n    if abs(d - e) != 3:\n        continue\n    if h not in (1, 8):\n        continue\n    if abs(f - e) != 1:\n        continue\n    if b - a != 3:\n        continue\n    if abs(g - h) != 1:\n        continue\n    solutions.append(dict(zip(names, p)))\n\nvalid = [k for k, person in options.items()\n         if solutions and all(s[person] == 6 for s in solutions)]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 8! seatings with itertools and keep those satisfying all seven conditions. An option is valid only if the named person sits in seat 6 in every consistent arrangement; solution_count is the number of consistent arrangements."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

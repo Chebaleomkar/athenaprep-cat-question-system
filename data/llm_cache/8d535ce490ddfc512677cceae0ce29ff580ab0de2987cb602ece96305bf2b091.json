@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0825331,
+  "duration_seconds": 36.594,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "It sounds like a sensible practical reason for a map to be useful at sea. The passage never mentions printing, price or the number of copies, so a student who picks it is relying on outside assumptions.",
+        "option": "B"
+      },
+      {
+        "error_type": "CAUSE_EFFECT_REVERSAL",
+        "explanation": "A student who remembers the projection as a technical fix for scale might choose this. The passage says the projection stretched lands far from the equator and that this was the price of the design, so equal scale is reversed.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "It takes the Jerusalem-centred layout of the medieval mappa mundi from the first paragraph and attaches it to Mercator's map. The passage links Jerusalem to a sacred argument, not to steering.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "A course held at a steady compass bearing appeared on it as a straight line.",
+      "B": "It was printed cheaply enough for every merchant ship to carry a copy.",
+      "C": "It showed lands near the poles at the same scale as lands near the equator.",
+      "D": "It placed Jerusalem at its centre, so that pilgrims could steer by that point."
+    },
+    "passage_or_set_context": "Histories of cartography are often told as a climb from error to accuracy, but the maps themselves resist such a tidy story. The medieval European mappa mundi, with Jerusalem at its centre and Eden at its eastern edge, looks absurd beside a modern atlas. Yet its makers were not failing to draw coastlines correctly. They were doing something else: arranging scripture, history and reported marvels on a single sheet, so that the map served as a kind of sacred argument rather than a guide to travel.\n\nSailors wanted something different. From the thirteenth century, Mediterranean pilots used portolan charts, which covered the sea with lines radiating from compass roses and recorded harbours, headlands and hazards in careful detail. The interior of the land was left almost blank, because a pilot had no use for it. These charts were corrected by use, since a wrong harbour could cost a ship.\n\nThe rediscovery of Ptolemy's Geography in Europe around 1400 brought a third ideal: a grid of latitude and longitude on which every place could be given a number. The grid made maps look scientific, and that was precisely its danger. Ptolemy's figures were often wrong, and once they were set on an orderly grid, the errors acquired an air of authority that the older, plainer maps had never claimed.\n\nGerardus Mercator's world map of 1569 tried to meet the sailor's needs within the mathematician's grid. On his projection, any course held at a steady compass bearing appears as a straight line, so a navigator could draw a route with a ruler and follow it with a compass. The price was distortion: lands far from the equator were stretched until Greenland seemed to rival Africa. Mercator accepted this cost knowingly, for the map was built to serve navigation and not to compare areas.\n\nNo single map in this history is simply better than the others. Each is accurate to the purpose it was made for, and each hides what that purpose did not require.",
+    "solving_time_seconds": 60,
+    "stem": "According to the passage, what made Mercator's 1569 world map useful to navigators?",
+    "step_by_step_solution": [
+      "The question asks what feature of Mercator's 1569 map helped navigators. The fourth paragraph is the one about Mercator.",
+      "That paragraph says: \"On his projection, any course held at a steady compass bearing appears as a straight line, so a navigator could draw a route with a ruler and follow it with a compass.\" This matches option A.",
+      "Option B: the passage says nothing about printing, cost or how many copies ships carried.",
+      "Option C: the passage says the opposite. \"lands far from the equator were stretched until Greenland seemed to rival Africa\".",
+      "Option D: the centrality of Jerusalem belongs to the medieval mappa mundi in the first paragraph, not to Mercator's map.",
+      "Hence, the answer is option A: A course held at a steady compass bearing appeared on it as a straight line."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

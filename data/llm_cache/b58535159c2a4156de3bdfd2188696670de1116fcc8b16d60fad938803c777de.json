@@ -1,0 +1,48 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0448142,
+  "duration_seconds": 19.125,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student works out each branch's shortfall percentage (10%, 5%, 12%, 17.27%) and takes their simple average, 11.07%. This ignores that the branches have different targets.",
+        "option": "A"
+      },
+      {
+        "error_type": "WRONG_BASE",
+        "explanation": "The student divides the shortfall of 36 by the combined actual sales of 264 instead of the combined target of 300. This gives 13.64%.",
+        "option": "B"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds only Surat's shortfall percentage, 19/110 = 17.27%. Surat has the largest shortfall, but this is not the figure for all four branches combined.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "11.07%",
+      "B": "13.64%",
+      "C": "17.27%",
+      "D": "12.00%"
+    },
+    "passage_or_set_context": "A footwear company has four branches. The table shows the monthly sales target and the actual sales achieved by each branch last month, in ₹ lakh.\n\n| Branch | Target (₹ lakh) | Actual (₹ lakh) |\n|---|---|---|\n| Pune | 80 | 72 |\n| Nagpur | 60 | 57 |\n| Indore | 50 | 44 |\n| Surat | 110 | 91 |\n\nShortfall is the amount by which actual sales are below the target. Every branch fell short of its target.",
+    "solving_time_seconds": 75,
+    "stem": "By what percentage did the combined actual sales of the four branches fall short of their combined target?",
+    "step_by_step_solution": [
+      "Combined target = 80 + 60 + 50 + 110 = 300 (₹ lakh).",
+      "Combined actual sales = 72 + 57 + 44 + 91 = 264 (₹ lakh).",
+      "Combined shortfall = 300 − 264 = 36 (₹ lakh).",
+      "The question asks for the shortfall as a percentage of the combined target, so the base is 300. 36/300 × 100 = 12.00%.",
+      "Hence, the answer is option D: 12.00%."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

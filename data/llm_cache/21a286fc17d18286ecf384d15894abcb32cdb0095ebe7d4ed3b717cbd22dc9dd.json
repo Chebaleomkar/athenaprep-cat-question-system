@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.023825,
+  "duration_seconds": 9.656,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 48,
+    "reason": "The item is flawed because chair 3 is not uniquely determined. Aarav at 7 would put Charu in chair 8, so Aarav is at 1, Bhavna 2, Charu 4 and Gauri 7. Farhan cannot be in 6, and Dinesh can be in 3 or 5. This leaves two valid rows: A-B-Dinesh-C-Farhan-Eshan-G and A-B-Farhan-C-Dinesh-Eshan-G. Options A and B are therefore both possible, and an extra clue is needed (e.g. fixing Dinesh's side of Charu). The deductions themselves are routine and would rate Easy (about 80%) if the item were repaired. As written, solvers would split between Farhan and Dinesh or lose time rechecking, so the estimate reflects roughly even odds of matching whichever key is set."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

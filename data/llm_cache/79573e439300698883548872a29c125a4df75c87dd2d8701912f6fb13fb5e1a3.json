@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.06992129999999999,
+  "duration_seconds": 26.734,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student counts only routes with exactly four roads through S (H-P-R-S-W, H-P-S-T-W, H-Q-R-S-W). They miss the shorter case, H-P-S-W with three roads, which also meets 'at most four'.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "This counts every route through S (4 via P and 2 via Q) and ignores the limit of four roads. It includes the two five-road routes.",
+        "option": "B"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "This counts every route with at most four roads (4 routes with three roads and 3 with four roads) but does not apply the condition of passing through S. It includes H-P-R-W, H-Q-R-W and H-Q-T-W.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "7",
+      "D": "4"
+    },
+    "passage_or_set_context": "A cooperative's milk tanker travels from a chilling centre H to a dairy W along one-way roads. The table lists every road. A route is a sequence of towns from H to W in which each step follows a road in its permitted direction, and the number of roads in a route is the number of steps it takes.\n\n| From | Roads lead to |\n|---|---|\n| H | P, Q |\n| P | R, S |\n| Q | R, T |\n| R | S, W |\n| S | T, W |\n| T | W |\n\nNo other roads exist.",
+    "solving_time_seconds": 200,
+    "stem": "How many different routes from H to W use at most four roads and pass through town S?",
+    "step_by_step_solution": [
+      "List every route from H to W. Through P: H-P-R-S-T-W, H-P-R-S-W, H-P-R-W, H-P-S-T-W, H-P-S-W. Through Q: H-Q-R-S-T-W, H-Q-R-S-W, H-Q-R-W, H-Q-T-W. There are 9 routes in all.",
+      "Keep only the routes that pass through S: H-P-R-S-T-W, H-P-R-S-W, H-P-S-T-W, H-P-S-W, H-Q-R-S-T-W, H-Q-R-S-W. That is 6 routes.",
+      "Count the roads in each of these. H-P-R-S-T-W has 5 roads and H-Q-R-S-T-W has 5 roads, so both are too long.",
+      "The remaining routes are H-P-R-S-W (4 roads), H-P-S-T-W (4 roads), H-P-S-W (3 roads) and H-Q-R-S-W (4 roads).",
+      "The three routes with exactly four roads are not the whole answer. The route H-P-S-W, with only three roads, also satisfies 'at most four' and must be added. The total is 3 + 1 = 4.",
+      "Hence, the answer is option D: 4."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

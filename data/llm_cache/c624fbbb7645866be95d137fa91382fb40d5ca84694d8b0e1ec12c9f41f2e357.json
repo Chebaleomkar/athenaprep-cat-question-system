@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.3747363,
+  "duration_seconds": 194.656,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student reads clue 4 only as the clockwise order Arjun, Bhavna, Charu and never opens the case with Bhavna on Arjun's anticlockwise side. That one case works with clues 1 to 7 and gives Bhavna in seat 1. Because there is no second case to compare it with, clue 8 is never used to choose between the two sides. This gives Bhavna.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student solves the set correctly and gets the row Arjun, Harsh, Gauri, Deepak, Esha, Farhan, Charu, Bhavna. Gauri sits two seats clockwise of Arjun, so counting one seat too far gives Gauri instead of Harsh.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student drops clue 5 and keeps Bhavna in seat 7, so Charu is in 6, Deepak in 3 and Gauri in 2. The spare odd seats 1 and 5 are then filled with Farhan in seat 1 and Harsh in seat 5. Clue 8 still holds, so the student gets Farhan. In fact Farhan must sit next to Esha, which puts him in seat 5.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "Bhavna",
+      "B": "Gauri",
+      "C": "Harsh",
+      "D": "Farhan"
+    },
+    "passage_or_set_context": "Eight friends, Arjun, Bhavna, Charu, Deepak, Esha, Farhan, Gauri and Harsh, sit around a circular table with eight equally spaced seats. Each person faces either the centre of the table or outside, away from the centre. \"Immediately clockwise of X\" means the seat next to X in the clockwise direction, and \"immediately anticlockwise of X\" means the seat next to X in the opposite direction. \"Next to\" means in an adjacent seat. \"Directly opposite\" means the seat across the table, with three people sitting between the two on either side.\n\n1. Four of the friends face the centre and four face outside. Arjun faces the centre.\n2. Every person who faces outside has both neighbours facing the centre.\n3. Esha sits directly opposite Arjun.\n4. Bhavna sits between Arjun and Charu, so she is next to both of them.\n5. Farhan sits next to Esha.\n6. Deepak sits directly opposite Bhavna.\n7. Gauri faces the same direction as Charu.\n8. Harsh does not sit immediately anticlockwise of Arjun.",
+    "solving_time_seconds": 420,
+    "stem": "Who sits immediately clockwise of Arjun?",
+    "step_by_step_solution": [
+      "Number the seats 0 to 7 clockwise and put Arjun in seat 0. By clue 3, Esha is in seat 4.",
+      "Clues 1 and 2: four people face outside and no two of them are neighbours. Between two consecutive outward-facing people there must be at least one inward-facing person. With four of each, the facing directions must alternate around the table. Arjun faces the centre, so everyone in an even seat (0, 2, 4, 6) faces the centre and everyone in an odd seat (1, 3, 5, 7) faces outside.",
+      "Clue 4: Bhavna is next to Arjun, so she is in seat 1 or 7, an odd seat. Charu is on Bhavna's other side, so she is in seat 2 or 6, an even seat, and faces the centre. By clue 7, Gauri also faces the centre, so she sits in an even seat. The only even seat left after Arjun, Esha, Charu and Gauri is the one that Charu does not take.",
+      "Clue 5: Farhan is in seat 3 or 5. Clue 6: Deepak is opposite Bhavna, so he is in seat 5 if Bhavna is in seat 1, and in seat 3 if Bhavna is in seat 7.",
+      "Case 1, with Bhavna in seat 1: Charu is in seat 2 and Deepak in seat 5. Farhan cannot take seat 5, so he is in seat 3. Gauri takes the remaining even seat, seat 6, and Harsh is in seat 7. The row is Arjun, Bhavna, Charu, Farhan, Esha, Deepak, Gauri, Harsh. All of clues 1 to 7 hold.",
+      "Case 2, with Bhavna in seat 7: Charu is in seat 6 and Deepak in seat 3. Farhan cannot take seat 3, so he is in seat 5. Gauri takes the remaining even seat, seat 2, and Harsh is in seat 1. The row is Arjun, Harsh, Gauri, Deepak, Esha, Farhan, Charu, Bhavna. All of clues 1 to 7 hold.",
+      "Clue 8 decides between the cases. In Case 1 Harsh is in seat 7, which is immediately anticlockwise of Arjun, so Case 1 is ruled out. In Case 2 Harsh is in seat 1, so clue 8 holds.",
+      "Only Case 2 survives. The person immediately clockwise of Arjun, in seat 1, is Harsh.",
+      "Hence, the answer is option C: Harsh."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

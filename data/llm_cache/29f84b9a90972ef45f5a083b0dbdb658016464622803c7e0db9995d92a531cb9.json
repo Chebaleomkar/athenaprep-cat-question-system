@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0188038,
+  "duration_seconds": 8.297,
+  "output": {
+    "code": "import json\nfrom fractions import Fraction\n\n# batch: (enrolled, appeared, above cutoff)\ndata = {\n    \"Morning\": (120, 100, 40),\n    \"Afternoon\": (80, 60, 33),\n    \"Evening\": (100, 90, 27),\n}\n\nconsistent = all(0 <= s <= a <= e for e, a, s in data.values())\nappeared = sum(a for e, a, s in data.values())\nabove = sum(s for e, a, s in data.values())\n\noptions = {\n    \"A\": Fraction(\"33.33\"),\n    \"B\": Fraction(\"40\"),\n    \"C\": Fraction(\"41.67\"),\n    \"D\": Fraction(\"55\"),\n}\n\nvalid = []\ncount = 0\nif consistent and appeared > 0:\n    count = 1\n    pct = Fraction(100 * above, appeared)\n    tol = Fraction(5, 1000)  # options are given to two decimals\n    for k in sorted(options):\n        if abs(options[k] - pct) <= tol:\n            valid.append(k)\n\nprint(json.dumps({\"solution_count\": count, \"valid_options\": valid}))\n",
+    "plan": "Encode the table, then compute the exact pooled percentage as total scored above cutoff divided by total appeared, using Fraction. Each option is tested separately by checking whether it equals the exact percentage rounded to the two decimals used in the options."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

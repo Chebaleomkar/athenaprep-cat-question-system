@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1302169,
+  "duration_seconds": 70.281,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student thinks Round 1 must cut the field to 15 teams, or counts 6 teams as knocked out, and so gets 6 matches in Round 1. The total before Round 3 then becomes 6 + 8 = 14.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student does not use the clue that the match was not a semi-final, or takes Esha's bye case instead. The loss is then placed in Round 4, and the matches before it are 5 + 8 + 4 = 17.",
+        "option": "C"
+      },
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds the number of Round 1 matches, 5, and stops. The Round 2 matches are left out.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "13",
+      "B": "14",
+      "C": "17",
+      "D": "5"
+    },
+    "passage_or_set_context": "Twenty-one teams play a single-elimination knockout tournament. There are no draws, and the loser of every match is out. The rounds are numbered 1, 2, 3 and so on.\n\nRound 1 has as few matches as possible, chosen so that exactly 16 teams are left for Round 2. The teams that do not play in Round 1 get a bye into Round 2. A bye is not a match. From Round 2 onwards, every team still in the tournament plays in every round, so each round has the full number of matches. The last round is the final, and the semi-finals are the round just before it.\n\nThe following is known about two teams, Farhan and Esha.\n\n1. Farhan won the tournament.\n2. Esha played exactly 3 matches in all, and the third was a loss to Farhan.\n3. The match between Esha and Farhan was not a semi-final.",
+    "solving_time_seconds": 150,
+    "stem": "How many matches were completed in all the rounds before the round in which Esha lost to Farhan?",
+    "step_by_step_solution": [
+      "Round 1 must cut 21 teams to 16, so 5 teams must be knocked out in it. That means 5 matches, with 10 teams playing and 11 teams getting a bye.",
+      "Round 2 has 16 teams and 8 matches. Round 3 (quarter-finals) has 4 matches, Round 4 (semi-finals) has 2 matches and Round 5 (final) has 1 match. The total is 5 + 8 + 4 + 2 + 1 = 20 matches, which agrees with 21 − 1.",
+      "Esha lost to Farhan in her third match. Suppose she lost in Round r. If she played in Round 1, she played r matches. If she had a bye, she played r − 1 matches.",
+      "Case 1: Esha played in Round 1. Then r = 3, so the loss came in the quarter-finals. Case 2: Esha had a bye. Then r = 4, so the loss came in the semi-finals.",
+      "Round 2 would give at most 2 matches and Round 5 at least 4, so no other round gives exactly 3 matches.",
+      "Clue 3 rules out the semi-final, so Case 2 is out. Esha lost to Farhan in Round 3, the quarter-finals.",
+      "The matches completed before Round 3 are those of Round 1 and Round 2, which is 5 + 8 = 13.",
+      "Hence, the answer is option A: 13."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

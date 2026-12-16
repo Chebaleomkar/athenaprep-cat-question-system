@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1692428,
+  "duration_seconds": 86.485,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student overlooks Clue 4, which puts Esha before Bela, and accepts the case with Arjun 4th and Bela 1st. The first three appointments then total 30 + 45 + 45 = 120 minutes. Bela is first and starts at 9:00.",
+        "option": "A"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student solves the order correctly, but reports the start time of Esha, the 5th appointment. It follows Arjun (11:00 to 11:30) and Dev (11:30 to 12:00), so it starts at 12:00. The question asks about Bela.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student finds that Bela is last, but gives the time her appointment ends. It ends when the whole morning ends, at 13:15, not when it starts.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "9:00",
+      "B": "12:00",
+      "C": "12:45",
+      "D": "13:15"
+    },
+    "passage_or_set_context": "A physiotherapist sees six patients, one after another, on a morning that starts at 9:00. Each patient has one appointment. The appointments follow each other with no break, and none overlaps another. The length of each appointment is given below.\n\n| Patient | Appointment length (minutes) |\n|---|---|\n| Arjun | 30 |\n| Bela | 30 |\n| Chitra | 45 |\n| Dev | 30 |\n| Esha | 45 |\n| Farhan | 75 |\n\nThe order of the appointments is not given. The following is known.\n\n1. Exactly two appointments take place between Arjun's appointment and Bela's appointment. They can be in either order.\n2. Dev's appointment starts at the moment Arjun's appointment ends.\n3. Arjun's appointment starts at 11:00.\n4. Esha's appointment takes place before Bela's appointment.",
+    "solving_time_seconds": 240,
+    "stem": "At what time does Bela's appointment start?",
+    "step_by_step_solution": [
+      "Number the appointments 1 to 6 in order. Clue 1 puts Arjun and Bela three places apart. The possible places are (1,4), (2,5) and (3,6), with either patient first.",
+      "Clue 2 puts Dev immediately after Arjun, so Arjun cannot be 6th.",
+      "Clue 3 says the appointments before Arjun's last exactly 120 minutes in all, because 9:00 to 11:00 is 120 minutes.",
+      "Arjun 1st is impossible, because nothing would come before him and he would start at 9:00. Arjun 2nd is impossible, because the single earlier appointment would need to last 120 minutes and the longest is 75. Arjun 5th (Bela 2nd, Dev 6th) is impossible, because the four earlier appointments would total at least 30 + 45 + 45 + 75 = 195 minutes.",
+      "Arjun 3rd and Bela 6th: Dev is 4th. The first two appointments must total 120 minutes, chosen from Chitra 45, Esha 45 and Farhan 75. Only Chitra and Farhan give 45 + 75 = 120. So Esha is 5th, before Bela, and Clue 4 holds. Chitra and Farhan take the first two places in either order.",
+      "Arjun 4th and Bela 1st: Dev is 5th. The three earlier appointments are Bela (30) and two of Chitra, Esha and Farhan, and they must total 120 minutes. This needs Chitra and Esha (30 + 45 + 45 = 120). But Bela is 1st, so Esha is after Bela. This breaks Clue 4, so the case is ruled out.",
+      "Only Arjun 3rd and Bela 6th remains. The total length is 30 + 30 + 45 + 30 + 45 + 75 = 255 minutes, so the morning ends at 9:00 + 4 h 15 min = 13:15. Bela is last and lasts 30 minutes, so she starts at 12:45.",
+      "Hence, the answer is option C: 12:45."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

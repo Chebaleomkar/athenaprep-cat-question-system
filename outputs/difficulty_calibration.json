@@ -1,0 +1,381 @@
+{
+  "solver_accuracy_on_seed": {
+    "n": 36,
+    "correct": 36,
+    "wrong": []
+  },
+  "fit_half": {
+    "n": 18,
+    "agree": 16,
+    "matrix_label_by_measured": {
+      "Easy": {
+        "Easy": 6,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "Medium": {
+        "Easy": 1,
+        "Medium": 5,
+        "Hard": 0
+      },
+      "Hard": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 5
+      }
+    }
+  },
+  "heldout_half": {
+    "n": 18,
+    "agree": 15,
+    "matrix_label_by_measured": {
+      "Easy": {
+        "Easy": 5,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "Medium": {
+        "Easy": 0,
+        "Medium": 5,
+        "Hard": 1
+      },
+      "Hard": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 5
+      }
+    }
+  },
+  "cutoffs_from_half": {
+    "QUANT": {
+      "medium": 17.5,
+      "hard": 36.0
+    },
+    "VARC": {
+      "medium": 16.0,
+      "hard": 23.0
+    },
+    "DILR": {
+      "medium": 13.0,
+      "hard": 29.0
+    }
+  },
+  "cutoffs_from_all": {
+    "QUANT": {
+      "medium": 17.5,
+      "hard": 43.0
+    },
+    "VARC": {
+      "medium": 15.0,
+      "hard": 23.0
+    },
+    "DILR": {
+      "medium": 16.0,
+      "hard": 33.0
+    }
+  },
+  "cutoffs_in_use": {
+    "QUANT": {
+      "medium": 17.5,
+      "hard": 43.0
+    },
+    "VARC": {
+      "medium": 15.0,
+      "hard": 23.0
+    },
+    "DILR": {
+      "medium": 16.0,
+      "hard": 33.0
+    }
+  },
+  "features": {
+    "DI-01": {
+      "section": "DILR",
+      "label": "Easy",
+      "percent_correct": 92.0,
+      "steps": 3.0,
+      "depth": 3.0,
+      "concepts": 2.0
+    },
+    "DI-02": {
+      "section": "DILR",
+      "label": "Hard",
+      "percent_correct": 42.0,
+      "steps": 7.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "DI-03": {
+      "section": "DILR",
+      "label": "Easy",
+      "percent_correct": 94.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    },
+    "DI-04": {
+      "section": "DILR",
+      "label": "Medium",
+      "percent_correct": 82.0,
+      "steps": 11.0,
+      "depth": 7.0,
+      "concepts": 4.0
+    },
+    "DI-05": {
+      "section": "DILR",
+      "label": "Medium",
+      "percent_correct": 74.0,
+      "steps": 5.0,
+      "depth": 4.0,
+      "concepts": 4.0
+    },
+    "DI-06": {
+      "section": "DILR",
+      "label": "Hard",
+      "percent_correct": 57.0,
+      "steps": 5.0,
+      "depth": 5.0,
+      "concepts": 2.0
+    },
+    "DI-07": {
+      "section": "DILR",
+      "label": "Easy",
+      "percent_correct": 95.0,
+      "steps": 2.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    },
+    "DI-08": {
+      "section": "DILR",
+      "label": "Hard",
+      "percent_correct": 60.0,
+      "steps": 6.0,
+      "depth": 6.0,
+      "concepts": 4.0
+    },
+    "DI-09": {
+      "section": "DILR",
+      "label": "Medium",
+      "percent_correct": 82.0,
+      "steps": 6.0,
+      "depth": 5.0,
+      "concepts": 3.0
+    },
+    "DI-10": {
+      "section": "DILR",
+      "label": "Hard",
+      "percent_correct": 54.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 4.0
+    },
+    "DI-11": {
+      "section": "DILR",
+      "label": "Easy",
+      "percent_correct": 86.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 1.0
+    },
+    "DI-12": {
+      "section": "DILR",
+      "label": "Medium",
+      "percent_correct": 74.0,
+      "steps": 5.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "QA-01": {
+      "section": "QUANT",
+      "label": "Easy",
+      "percent_correct": 88.0,
+      "steps": 3.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "QA-02": {
+      "section": "QUANT",
+      "label": "Hard",
+      "percent_correct": 52.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 3.0
+    },
+    "QA-03": {
+      "section": "QUANT",
+      "label": "Medium",
+      "percent_correct": 77.0,
+      "steps": 3.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "QA-04": {
+      "section": "QUANT",
+      "label": "Hard",
+      "percent_correct": 32.0,
+      "steps": 6.0,
+      "depth": 3.0,
+      "concepts": 4.0
+    },
+    "QA-05": {
+      "section": "QUANT",
+      "label": "Easy",
+      "percent_correct": 90.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 4.0
+    },
+    "QA-06": {
+      "section": "QUANT",
+      "label": "Medium",
+      "percent_correct": 68.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 3.0
+    },
+    "QA-07": {
+      "section": "QUANT",
+      "label": "Medium",
+      "percent_correct": 76.0,
+      "steps": 5.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    },
+    "QA-08": {
+      "section": "QUANT",
+      "label": "Hard",
+      "percent_correct": 43.0,
+      "steps": 4.0,
+      "depth": 3.0,
+      "concepts": 4.0
+    },
+    "QA-09": {
+      "section": "QUANT",
+      "label": "Easy",
+      "percent_correct": 93.0,
+      "steps": 2.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    },
+    "QA-10": {
+      "section": "QUANT",
+      "label": "Hard",
+      "percent_correct": 50.0,
+      "steps": 4.0,
+      "depth": 4.0,
+      "concepts": 3.0
+    },
+    "QA-11": {
+      "section": "QUANT",
+      "label": "Easy",
+      "percent_correct": 93.0,
+      "steps": 2.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    },
+    "QA-12": {
+      "section": "QUANT",
+      "label": "Medium",
+      "percent_correct": 62.0,
+      "steps": 6.0,
+      "depth": 5.0,
+      "concepts": 6.0
+    },
+    "VA-01": {
+      "section": "VARC",
+      "label": "Easy",
+      "percent_correct": 88.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 3.0
+    },
+    "VA-02": {
+      "section": "VARC",
+      "label": "Medium",
+      "percent_correct": 80.0,
+      "steps": 4.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "VA-03": {
+      "section": "VARC",
+      "label": "Medium",
+      "percent_correct": 80.0,
+      "steps": 4.0,
+      "depth": 2.0,
+      "concepts": 3.0
+    },
+    "VA-04": {
+      "section": "VARC",
+      "label": "Hard",
+      "percent_correct": 80.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 3.0
+    },
+    "VA-05": {
+      "section": "VARC",
+      "label": "Easy",
+      "percent_correct": 94.0,
+      "steps": 2.0,
+      "depth": 1.0,
+      "concepts": 1.0
+    },
+    "VA-06": {
+      "section": "VARC",
+      "label": "Hard",
+      "percent_correct": 84.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 3.0
+    },
+    "VA-07": {
+      "section": "VARC",
+      "label": "Easy",
+      "percent_correct": 91.0,
+      "steps": 2.0,
+      "depth": 1.0,
+      "concepts": 2.0
+    },
+    "VA-08": {
+      "section": "VARC",
+      "label": "Medium",
+      "percent_correct": 88.0,
+      "steps": 4.0,
+      "depth": 1.0,
+      "concepts": 2.0
+    },
+    "VA-09": {
+      "section": "VARC",
+      "label": "Easy",
+      "percent_correct": 86.0,
+      "steps": 3.0,
+      "depth": 3.0,
+      "concepts": 3.0
+    },
+    "VA-10": {
+      "section": "VARC",
+      "label": "Hard",
+      "percent_correct": 74.0,
+      "steps": 5.0,
+      "depth": 4.0,
+      "concepts": 4.0
+    },
+    "VA-11": {
+      "section": "VARC",
+      "label": "Medium",
+      "percent_correct": 82.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 3.0
+    },
+    "VA-12": {
+      "section": "VARC",
+      "label": "Hard",
+      "percent_correct": 50.0,
+      "steps": 3.0,
+      "depth": 2.0,
+      "concepts": 2.0
+    }
+  }
+}

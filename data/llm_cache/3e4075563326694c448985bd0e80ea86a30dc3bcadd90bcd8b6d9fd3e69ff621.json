@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.028597400000000002,
+  "duration_seconds": 9.453,
+  "output": {
+    "chosen": "C",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.003,
+      "B": 0.003,
+      "C": 0.99,
+      "D": 0.004
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "linear arrangement",
+        "depends_on": [],
+        "text": "Arjun is at an end with exactly one person between him and Bhavna, so either Arjun is in 1 and Bhavna in 3, or Arjun is in 6 and Bhavna in 4."
+      },
+      {
+        "concept": "block placement",
+        "depends_on": [],
+        "text": "Chirag is next to Bhavna with Divya immediately to his left. If Chirag were just right of Bhavna, Divya would need Bhavna's chair, so the order is the block Divya, Chirag, Bhavna."
+      },
+      {
+        "concept": "case elimination",
+        "depends_on": [
+          0,
+          1
+        ],
+        "text": "If Arjun is in 1 and Bhavna in 3, the block puts Divya in chair 1, which Arjun occupies. So Arjun is in 6, Bhavna in 4, Chirag in 3 and Divya in 2."
+      },
+      {
+        "concept": "linear arrangement",
+        "depends_on": [
+          2
+        ],
+        "text": "Eshwar must be left of Bhavna in chair 4, and only chair 1 is free there, so Eshwar sits in chair 1 and Fatima in chair 5."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 1,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

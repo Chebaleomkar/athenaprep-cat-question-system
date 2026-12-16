@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.10138760000000001,
+  "duration_seconds": 48.375,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "The student takes the lesson of one case, southern Indian tanks under one department, and turns it into a universal claim about community and state maintenance. The passage never compares the two systems outside this case, and it explicitly refuses to admire the old order.",
+        "option": "B"
+      },
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "The student sees that the farmers turned out for 'a tank they thought of as their own' and assumes the engineers meant to destroy this. The passage gives no intention to the department. It only says the takeover unintentionally removed the counterpart of the labour.",
+        "option": "C"
+      },
+      {
+        "error_type": "HALF_TRUE",
+        "explanation": "The student keeps the true point that labour and water were tied together but infers that the arrangement was fair. Paragraph 4 says the water order favoured dominant castes and that the digging burden fell hardest on the poorly placed, so the passage rules this out.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "By taking over the tanks, the department probably weakened the labour on which their upkeep had rested, and so may have worsened the decay it set out to cure.",
+      "B": "Irrigation works are maintained better by community obligation than by a state department, wherever the two systems are compared.",
+      "C": "The cultivators' willingness to dig came from a sense of ownership that the department's engineers deliberately set out to remove.",
+      "D": "Because it tied labour to water, the customary system distributed the burden of upkeep more fairly than the departmental system did."
+    },
+    "passage_or_set_context": "Nineteenth-century British reports on the irrigation tanks of southern India return again and again to decay. Embankments had breached, channels had silted, and sluices had rotted. The officials who wrote these reports usually blamed the cultivators, who were said to have lost the habit of caring for what their ancestors had built. The remedy was to move the larger tanks under a government department, whose engineers would build and repair them to a standard pattern.\n\nThe older arrangement, however, had never depended on the cultivators' enthusiasm. Under the custom known as kudimaramath, each household owed labour for desilting channels and mending bunds before the monsoon, and in return received water in a settled order. Duty and entitlement formed a single bargain. When the department took over the work, and the revenue that paid for it, the labour lost its counterpart. A farmer who no longer received his water from the village had little reason to dig for it, and cultivators who had once turned out each year for a tank they thought of as their own were unwilling to do so for a department's tank.\n\nNor did the new works make up for the lost labour. Contractors were hired in the dry months, when it suited the department's accounts, and not in the weeks before the rains, when the silt mattered. Standard embankments took no account of which slopes the village knew to silt first. Later reports recorded the same decay, in some districts a worse one, and each report strengthened the case for tighter departmental control.\n\nNone of this makes the old order admirable. The settled sequence of water favoured the dominant castes, and the burden of digging fell hardest on those at the tail of the channel. But a system may be unjust and still be one that works, and the officials, who saw only its injustice and its apparent neglect, did not ask what the neglect was a response to.",
+    "solving_time_seconds": 150,
+    "stem": "Which of the following can be most reasonably inferred from the passage?",
+    "step_by_step_solution": [
+      "The question asks for an inference the passage supports but does not state. Two paragraphs have to be combined.",
+      "Paragraph 2 says that under kudimaramath 'duty and entitlement formed a single bargain', and that when the department took over, 'the labour lost its counterpart'. Cultivators were 'unwilling to do so for a department's tank'.",
+      "Paragraph 3 says that the new works did not make up for the lost labour, and that 'later reports recorded the same decay, in some districts a worse one'.",
+      "Taken together, the takeover removed the basis of the villagers' labour, and the decay continued or worsened afterwards. The takeover therefore probably contributed to the decay it was meant to remedy. This is option A, and its hedges ('probably', 'may have') match the evidence.",
+      "Option B generalises from one region and one period to all irrigation works 'wherever' compared. The passage itself calls the old order unjust, so it cannot support such a sweeping preference.",
+      "Option C adds a motive. Ownership is mentioned as the villagers' feeling, but nothing says the engineers meant to remove it.",
+      "Option D reverses paragraph 4, which says that 'the burden of digging fell hardest' on those at the tail of the channel, and that the water order favoured dominant castes.",
+      "Hence, the answer is option A: By taking over the tanks, the department probably weakened the labour on which their upkeep had rested, and so may have worsened the decay it set out to cure."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

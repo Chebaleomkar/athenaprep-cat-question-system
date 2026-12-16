@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.012717000000000001,
+  "duration_seconds": 5.266,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 88,
+    "reason": "This is a standard markup-discount chain: 1.4 x 0.85 = 1.19, so a 19% profit equals Rs 228, giving CP = 1200 and MP = 1680. The method is obvious at once and takes two or three short steps with clean numbers. The only minor trap is stopping at the cost price (1200) or the selling price (1428), both of which appear as options, but serious aspirants rarely fall for it."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

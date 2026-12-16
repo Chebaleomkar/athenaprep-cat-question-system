@@ -1,0 +1,16 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.028283800000000005,
+  "duration_seconds": 10.578,
+  "output": {
+    "code": "import json\nfrom itertools import permutations\n\nlength = {\"Arjun\": 30, \"Bela\": 30, \"Chitra\": 45, \"Dev\": 30, \"Esha\": 45, \"Farhan\": 75}\nDAY_START = 9 * 60\n\nsolutions = []\nfor order in permutations(length):\n    start = {}\n    t = DAY_START\n    for p in order:\n        start[p] = t\n        t += length[p]\n    pos = {p: i for i, p in enumerate(order)}\n    # 1. exactly two appointments between Arjun and Bela\n    if abs(pos[\"Arjun\"] - pos[\"Bela\"]) != 3:\n        continue\n    # 2. Dev starts when Arjun ends\n    if start[\"Dev\"] != start[\"Arjun\"] + length[\"Arjun\"]:\n        continue\n    # 3. Arjun starts at 11:00\n    if start[\"Arjun\"] != 11 * 60:\n        continue\n    # 4. Esha before Bela\n    if pos[\"Esha\"] >= pos[\"Bela\"]:\n        continue\n    solutions.append(start)\n\noptions = {\n    \"A\": 9 * 60,\n    \"B\": 12 * 60,\n    \"C\": 12 * 60 + 45,\n    \"D\": 13 * 60 + 15,\n}\n\nvalid = [\n    k for k, v in options.items()\n    if solutions and all(s[\"Bela\"] == v for s in solutions)\n]\n\nprint(json.dumps({\"solution_count\": len(solutions), \"valid_options\": valid}))\n",
+    "plan": "Enumerate all 720 orders of the six back-to-back appointments from 9:00, compute the start times, and keep the orders that satisfy all four conditions. Each option is tested separately and is valid only if Bela's start time equals that option's time in every consistent order."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "SolverProgram",
+  "schema_sha256": "bc8ea8fb87017f67953e2bced2846b0000477e8c6fa605d4662997115c8cf245",
+  "version": 1
+}

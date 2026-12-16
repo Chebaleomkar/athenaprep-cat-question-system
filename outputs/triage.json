@@ -1,0 +1,362 @@
+[
+  {
+    "question_id": "Q01",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The working is correct and fully proves option A. The weakest point is the note on option D: its \"carries more weight\" explanation is contrived and does not clearly show how a student reaches exactly a 4% profit, when simply subtracting total SP from total CP the wrong way round would. The solution also never says why equal selling prices with equal percentages always give a loss (the loss applies to the larger cost price), nor gives the reusable x²/100 % result."
+    },
+    "selected_for_audit": true
+  },
+  {
+    "question_id": "Q02",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is step 2, which states that the train must cover its own length plus the platform length but does not explain why, for example by tracking the front (or rear) of the train from start to finish. The working is otherwise correct and proves 30 s, and the notes for B, C and D each give a realistic error that produces exactly that option."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "Q03",
+    "status": "SME_REVIEW_REQUIRED",
+    "reason": "stage 4 FAIL: Target Easy, measured Medium: about 73% of serious aspirants should get it right. In QUANT, Medium starts at 82.5% or lower and Hard at 57% or lower. Reason: The LCM method is obvious at once: numbers have the form 24k+4, and 24k+4 < 220 gives k = 0 to 8, so 9 values. The only risks are boundary slips, which the options target: missing 4 itself (8) or including 220 (10). Most serious aspirants would avoid these, though some will lose the mark to carelessness. Solvers used a median of 2 steps, a longest dependency chain of 2 and 2 distinct concepts.",
+    "attempts": 3,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 2,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option D: 12k + 4 < 220 gives k < 18, so k = 0 to 17, which is 18 numbers, not the claimed k = 0 to 16 and 17 numbers. The described mistake therefore does not produce option D unless k = 0 is also dropped. The main solution is sound, though step 2 uses the LCM without saying why every common multiple of 8 and 12 is a multiple of 24."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "Q04",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is teaching value: steps 3 to 5 use whole cycles plus a final partial hour without stating the general rule or why it is needed. The reason that averaging over a cycle fails appears only in the note on option C, not in the main solution. The working is otherwise sound and proves 6 h 30 min, and all three distractor notes reproduce their options exactly."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "Q05",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option C: it needs two separate errors, with the product's sign mishandled in the numerator (27 − 18) but correct in the denominator (−2), and a consistent product of +2 would give 9/2 instead. The working is fully correct and proves 45/2. Steps 2–3 never say why one should rewrite a symmetric expression in terms of α + β and αβ, so the reusable idea is only implied."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "Q06",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 3,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The key 312π is correctly proved, but step 5 reverses the logic: the small cone is similar because the cutting plane is parallel to the base, not because the height ratio is 1/3. The note for option A is also strained, since a student who takes 15 cm as the height would get a ratio of 4/15, not the 1/27 volume factor that depends on the correct height of 12 cm. The cube rule in step 6 is reusable, but the solution never explains why it holds."
+    },
+    "selected_for_audit": true
+  },
+  {
+    "question_id": "Q07",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option B: forgetting that t = 0 gives only x = 0 would lead a student to count four roots at k = 0, not two, so it does not explain why k = 0 is accepted; overlooking the root t = 0 altogether would. The case analysis itself is correct and proves 16. Step 1 also never says that the substitution works because x² = |x|², so the reason for the method is only implied."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "Q08",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 2,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option B: if each overtaking needed a full-lap gain at 2 m/s, they would come at 500, 1000 and 1500 s of phase 2, all within 1550 s, giving 4 + 3 = 7 rather than 6. The note wrongly lists only 500 s and 1500 s, so the stated mistake does not produce option B. The main solution is correct and proves 7, though step 6 only implies why the first overtaking needs a 500 m gain and later ones 1000 m each."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V01",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is teaching value: steps 1 and 2 separate thesis from support, but never say why this works for central-idea questions or give a reusable test, such as checking whether the other paragraphs serve the chosen claim. The key D is correctly proved from the first and last paragraphs. The notes on A, B and C each name a realistic error that leads to that option."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V02",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 2,
+      "comment": "The key is proved by the exact sentence from paragraph four, and each wrong option is checked against the passage. The weakest point is teaching value: steps 1-2 locate and match the line but never state a reusable method for detail questions, such as separating a feature's benefit from its cost. The note on option C is also slightly off, since its CAUSE_EFFECT_REVERSAL label does not fit an option that simply contradicts the stated distortion."
+    },
+    "selected_for_audit": true
+  },
+  {
+    "question_id": "V03",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 3,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is teaching value: step 2 calls two sentences 'deciding' without saying why, such as that the concluding 'then' sentence states the main claim a summary must keep. Step 4 also crowds the rejection of options A, B and D into one block, which the notes then largely repeat. The key C is correctly proved from the passage."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V04",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is teaching value: steps 1-3 match each half of option C to the text, but never state the reusable rule that a valid inference must have every clause supported and go no further than the passage. Step 1 also omits the strongest support for the first half of C, namely that pairs did far better in the roomier designs (third paragraph). This does not affect the proof of the key."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V05",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is teaching value: the solution tracks concession and then rebuttal well, but never states the reusable rule that an attitude option must match both what the author grants and what the author rejects. Step 3 also quotes the rejected assumption without explaining how the Kabir comparison undermines it, although the quoted text is enough to prove option A."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V06",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 3,
+      "completeness": 3,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 4,
+      "comment": "The key is proved by the comparison-group reasoning in steps 2 and 3, but the treatment of option C in step 5 is the weakest point. Calling C a reversal of cause is loose: it describes how sites were selected, and the solution never notes that this clashes with the passage's stated criteria of length and straightness, or that an already low baseline makes a further fall no easier to explain away. The note on D says why the option is irrelevant but does not name the student's mistake, such as treating the scheme's financial success as bearing on its safety effect."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V07",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 3,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The key D is correct and well supported by quotations, but step 3 says the principle is \"never fully achieved\" without reconciling this with the passage's \"rarely attainable\", a minor looseness that does not affect the answer. Step 3 also says the correct option \"must hold both parts together\" without explaining why, so the reusable idea of matching an option to both the author's claim and its qualification is only implied."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "V08",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 3,
+      "completeness": 4,
+      "clarity": 3,
+      "distractor_accuracy": 4,
+      "teaching_value": 4,
+      "comment": "The weakest point is step 2, which says the 24 per cent covers hires who \"all completed their first year\"; literally this is false, since 24 per cent of them left, and it should say that a full year had elapsed since each was hired. The slip does not affect the proof of C, which the unequal time windows and the negation test in step 4 establish. Step 6 also crowds the rejection of options B and D into one step."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D01",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The weakest point is step 2, which computes 130 + 90 − 180 = 40 without saying that households owning both are counted twice, so the inclusion-exclusion principle is only implied. It also misses the quicker route of 180 − 130 = 50 for two-wheeler only. The working is otherwise correct and checked, and the notes for A, B and C each lead exactly to their option."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D02",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "All figures check out (340 selected in total, 160 from Patna and Kochi, 47.06%), and each note reproduces its option exactly. The weakest point is step 4: it names the correct base, but the solution never states a reusable rule, such as why percentages on different bases must be turned into counts before they are combined. Step 1 makes that conversion without giving the reason."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D03",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option D: with Harsh in chair 6 and Jaya in chair 5, ignoring the Kiran clue leaves chair 2 open to either Kiran or Lata, so the mistake does not lead to exactly Kiran. The solution proves the key, with step 5 correctly eliminating Harsh in chair 6. It never says why fixing the definite chairs first and then splitting on Harsh's end is a good general approach, so the reusable strategy is only implied."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D04",
+    "status": "SME_REVIEW_REQUIRED",
+    "reason": "Weak explanation: 2.8 of 4",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 2,
+      "completeness": 4,
+      "clarity": 3,
+      "distractor_accuracy": 3,
+      "teaching_value": 2,
+      "comment": "Step 6 is false: if Hawks beat Lions, Tigers and Bears can each get their third win by beating Hawks, so a valid table exists and \"Lions beat Hawks\" is not forced. Steps 2-4 already settle the key, since Eagles and Wolves are the only teams with fewer wins, so steps 5-6 are an unnecessary and misleading detour. The same error carries into the notes for B (third win must be over Tigers or Bears) and D (Hawks \"lost to Lions\")."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D05",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 3,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option B: with Aarav in slot 6 and Bhavna in slot 3, the order Eshwar, Divya, Bhavna, Farhan, Chirag, Aarav also fits, so dropping clue 5 does not force Bhavna as the note claims. Steps 2 to 4 correctly prove the key, but step 2 packs several deductions into one paragraph. The solution never says why it starts with the Aarav-Bhavna gap, so the reusable idea of casing on the most restrictive clue is only implied."
+    },
+    "selected_for_audit": true
+  },
+  {
+    "question_id": "D06",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 2,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The key of 4 is proved: the 9 routes, the 6 through S and the two five-road exclusions all check out, and the notes give exactly 3, 6 and 7. The weakest point is step 1, which lists all routes without explaining the systematic branching that guarantees none is missed, or why full enumeration is chosen over splitting routes at S. The reusable idea is therefore only implied."
+    },
+    "selected_for_audit": true
+  },
+  {
+    "question_id": "D07",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 3,
+      "distractor_accuracy": 4,
+      "teaching_value": 3,
+      "comment": "The key A is proved: both cases are tested, and only Divya in seat 7 survives, with Harini in seat 6. The weakest point is step 4, which packs the pairing, the two facing groups and the consequences for seats 2, 4 and 6 into one step and needs a second reading. Step 3 explains the runs-of-two idea well, but the solution never says why to fix Aarav first or states the idea as a reusable takeaway."
+    },
+    "selected_for_audit": false
+  },
+  {
+    "question_id": "D08",
+    "status": "AUTO_APPROVE",
+    "reason": "All checks passed",
+    "attempts": 1,
+    "explanation": {
+      "correctness": 4,
+      "completeness": 4,
+      "clarity": 4,
+      "distractor_accuracy": 3,
+      "teaching_value": 3,
+      "comment": "The weakest point is the note on option B: its example of all 15 matches drawn gives every team 5 points, so the lowest total is 5, which breaks clue 2 (a table such as 6, 5, 5, 5, 5, 4 would fit). The bound in steps 3 to 5 and the construction in steps 6 and 7 both check out and prove 4 points. The bound-then-construct method is reusable, but the solution never says why an example is needed after the bound or states the general idea."
+    },
+    "selected_for_audit": false
+  }
+]

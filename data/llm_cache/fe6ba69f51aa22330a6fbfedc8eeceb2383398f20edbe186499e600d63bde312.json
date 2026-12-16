@@ -1,0 +1,50 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.1213191,
+  "duration_seconds": 126.703,
+  "output": {
+    "correct_option": "D",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student places Esha in chair 2 and Dev-Charu in chairs 4-5, which leaves Farhan in chair 6. This ignores clue 7, because Farhan would then sit next to Gita. Dev then occupies chair 4.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student reads 'exactly one person between Aarav and Bela' as two people between them. With Aarav in chair 1, Bela lands in chair 4.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student fixes Esha in chair 4, next to Bela in chair 3. The student never tries Esha in chair 2, which is the other chair next to Bela, and so answers Esha.",
+        "option": "C"
+      }
+    ],
+    "options": {
+      "A": "Dev",
+      "B": "Bela",
+      "C": "Esha",
+      "D": "Farhan"
+    },
+    "passage_or_set_context": "Seven colleagues, Aarav, Bela, Charu, Dev, Esha, Farhan and Gita, sit in a row of seven chairs numbered 1 to 7 from left to right, all facing north. Each chair holds exactly one person. 'Immediately to the right' means the next higher-numbered chair, 'somewhere to the right' means any higher-numbered chair, and 'next to' means in an adjacent chair on either side.\n\n1. Aarav sits at one of the two ends of the row.\n2. Exactly one person sits between Aarav and Bela.\n3. Charu sits immediately to the right of Dev.\n4. Esha sits next to Bela.\n5. Gita sits at one of the two ends of the row.\n6. Gita sits somewhere to the right of Aarav.\n7. Farhan does not sit next to Gita.",
+    "solving_time_seconds": 170,
+    "stem": "Who sits in chair 4?",
+    "step_by_step_solution": [
+      "By clue 1, Aarav is in chair 1 or chair 7. By clue 2, Bela is then in chair 3 or chair 5 respectively.",
+      "By clues 5 and 6, Gita is at an end and to the right of Aarav. So Aarav is in chair 1 and Gita is in chair 7. The case with Aarav in chair 7 is removed, and Bela is in chair 3.",
+      "By clue 4, Esha is in chair 2 or chair 4. The chairs left for Charu, Dev, Esha and Farhan are 2, 4, 5 and 6.",
+      "Take Esha in chair 2. Then Dev and Charu (clue 3) take adjacent chairs from 4, 5 and 6, either chairs 4-5 or chairs 5-6.",
+      "Dev in chair 4 and Charu in chair 5 would leave Farhan in chair 6, next to Gita in chair 7. This breaks clue 7, so it is rejected.",
+      "So Dev is in chair 5 and Charu in chair 6, which leaves Farhan in chair 4. This is not next to Gita in chair 7, so clue 7 holds.",
+      "The row is Aarav, Esha, Bela, Farhan, Dev, Charu, Gita, so chair 4 holds Farhan. Hence, the answer is option D: Farhan."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

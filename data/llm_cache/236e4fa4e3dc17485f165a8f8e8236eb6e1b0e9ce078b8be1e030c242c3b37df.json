@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0787157,
+  "duration_seconds": 46.406,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CASE",
+        "explanation": "The student sees that Hawks beat Eagles (0 wins) but misses that Wolves also have fewer wins than Hawks and must have lost to Hawks. Only one such win is counted.",
+        "option": "A"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student counts all three Hawks wins. They include the win over a 3-win team (Tigers or Bears), which does not have fewer wins than Hawks. 'Fewer than' is read as 'at most', and the count is one too high.",
+        "option": "B"
+      },
+      {
+        "error_type": "MISREAD_QUESTION",
+        "explanation": "The student counts the teams with fewer than or equal wins to Hawks (Eagles, Wolves, Tigers, Bears) instead of the ones Hawks actually beat. This ignores that Hawks have only three wins and lost to Lions.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "2",
+      "D": "4"
+    },
+    "passage_or_set_context": "Six teams, Lions, Tigers, Bears, Wolves, Hawks and Eagles, play a round-robin tournament in which every pair of teams meets exactly once. There are no draws. The number of matches each team won is shown below.\n\n| Team | Matches won |\n|---|---|\n| Lions | 4 |\n| Tigers | 3 |\n| Bears | 3 |\n| Wolves | 2 |\n| Hawks | 3 |\n| Eagles | 0 |\n\nThe following is also known.\n\n1. Tigers beat Bears, Bears beat Wolves, and Wolves beat Tigers.",
+    "solving_time_seconds": 240,
+    "stem": "Hawks won three matches. Against how many of the teams that finished with fewer wins than Hawks did Hawks win?",
+    "step_by_step_solution": [
+      "The six teams play 15 matches, and the wins in the table add up to 4 + 3 + 3 + 2 + 3 + 0 = 15, so the table is consistent.",
+      "Eagles have 0 wins, so every other team beat Eagles. In particular Hawks beat Eagles.",
+      "Wolves have 2 wins. One is over Tigers (clue 1) and one is over Eagles. That makes 2, so Wolves lost to Lions and to Hawks. Hence Hawks beat Wolves.",
+      "Hawks therefore have two wins already, over Eagles and Wolves. These are the two teams with fewer wins than Hawks (0 and 2).",
+      "Check that the third Hawks win must be over a 3-win team. Tigers have wins over Bears and Eagles, and Bears have wins over Wolves and Eagles. Each needs one more win, and it must come from Lions or Hawks. Wolves have no spare wins, so they lost to both Lions and Hawks.",
+      "Lions have 4 wins: Eagles, Wolves and two of {Tigers, Bears, Hawks}. If Hawks beat Lions, Tigers and Bears would both lose to Lions, and neither could get a third win. So Lions beat Hawks. Hawks' third win is over Tigers or Bears, and Lions lost to the other one. Either way, this third win is over a team with 3 wins, not fewer.",
+      "So Hawks beat exactly two teams with fewer wins than themselves: Eagles and Wolves.",
+      "Hence, the answer is option C: 2."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

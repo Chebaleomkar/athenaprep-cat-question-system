@@ -1,0 +1,2 @@
+# Keep files byte-identical on every system, so replay output can be compared.
+* -text

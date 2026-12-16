@@ -1,0 +1,52 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0218854,
+  "duration_seconds": 7.531,
+  "output": {
+    "chosen": "A",
+    "evidence_quotes": [],
+    "option_probabilities": {
+      "A": 0.99,
+      "B": 0.004,
+      "C": 0.003,
+      "D": 0.003
+    },
+    "other_defensible_options": [],
+    "steps": [
+      {
+        "concept": "shortest path",
+        "depends_on": [],
+        "text": "Shortest distance from D to P is min(6 direct, 4+1 via Q) = 5 km, with D to Q being 4 km directly."
+      },
+      {
+        "concept": "shortest path",
+        "depends_on": [
+          0
+        ],
+        "text": "Shortest distance from D to R is min(5+5 via P, 4+7+2 via Q and S) = 10 km."
+      },
+      {
+        "concept": "shortest path",
+        "depends_on": [
+          1
+        ],
+        "text": "Shortest distance from D to S is min(4+7 via Q, 10+2 via R) = 11 km."
+      },
+      {
+        "concept": "shortest path",
+        "depends_on": [
+          1,
+          2
+        ],
+        "text": "Shortest distance from D to M is min(10+6 via R, 11+8 via S) = 16 km, along D-Q-P-R-M."
+      }
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "BlindSolve",
+  "schema_sha256": "3d15d4ca271cf520d33471ff8b5791ff2e50a0685cc5d22487a7b07a4df738cd",
+  "version": 1
+}

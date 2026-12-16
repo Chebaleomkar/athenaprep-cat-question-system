@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.017749,
+  "duration_seconds": 5.312,
+  "output": {
+    "difficulty": "Easy",
+    "percent_correct": 95,
+    "reason": "This is a direct factual retrieval question. The second paragraph states almost word for word that the silt was dug out each summer and spread on the fields as manure, which matches option A. The distractors are weak: B confuses bund repair with silt use, C contradicts the text, and D misuses the 'few decades' silting detail. No inference is needed, so only careless readers would miss it."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

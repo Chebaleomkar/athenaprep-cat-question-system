@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0572772,
+  "duration_seconds": 25.469,
+  "output": {
+    "correct_option": "C",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student solves only the two remainder conditions, getting N = 51 + 56m, and takes the largest value below 1000, which is 51 + 56 × 16 = 947. They forget that N must also be divisible by 3, and 947 is not (digit sum 20).",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student combines all three conditions into the period 168 but then takes the largest multiple of 168 below 1000, which is 840. They forget to add the offset 51 that the remainder conditions require.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student finds N ≡ 51 (mod 168) correctly but stops one period early, giving 51 + 168 × 4 = 723. They miss that 51 + 168 × 5 = 891 is still below 1000.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "947",
+      "B": "840",
+      "C": "891",
+      "D": "723"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "N is a positive integer less than 1000. When N is divided by 7 the remainder is 2, when N is divided by 8 the remainder is 3, and N is divisible by 3. What is the largest possible value of N?",
+    "step_by_step_solution": [
+      "Write N = 8k + 3. Then N leaves remainder 2 on division by 7, so 8k + 3 ≡ 2 (mod 7). Since 8 ≡ 1 (mod 7), this gives k ≡ -1 ≡ 6 (mod 7).",
+      "Taking k = 6 gives N = 51. Check: 51 = 7 × 7 + 2 and 51 = 8 × 6 + 3. So the two remainder conditions together give N ≡ 51 (mod 56), because LCM(7, 8) = 56.",
+      "Now N must also be divisible by 3. Write N = 51 + 56m. Since 51 is divisible by 3, we need 56m divisible by 3, so m must be a multiple of 3.",
+      "With m = 3t, N = 51 + 168t, so N ≡ 51 (mod 168).",
+      "For N < 1000 we need 168t < 949, so t ≤ 5 (168 × 5 = 840, and 168 × 6 = 1008 is too large).",
+      "With t = 5, N = 51 + 840 = 891.",
+      "Check: 891 = 7 × 127 + 2, 891 = 8 × 111 + 3, and 891 = 3 × 297. All three conditions hold, and the next candidate, 1059, exceeds 1000.",
+      "Hence, the answer is option C: 891."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

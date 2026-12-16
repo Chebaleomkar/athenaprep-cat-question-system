@@ -1,0 +1,49 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.079058,
+  "duration_seconds": 35.469,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "OUT_OF_PASSAGE",
+        "explanation": "Erratic rainfall is a plausible cause of failing tanks in a dry region, so a student picks it from general knowledge. The passage never mentions any change in the monsoon.",
+        "option": "B"
+      },
+      {
+        "error_type": "CAUSE_EFFECT_REVERSAL",
+        "explanation": "The student links borewells and neglected tanks but reverses the order. The tanks had already begun to fail under colonial administration, and borewells came after independence as a supposed remedy.",
+        "option": "C"
+      },
+      {
+        "error_type": "SCOPE_SHIFT",
+        "explanation": "This is a true detail from the third paragraph, but it describes a problem caused by borewells in the later period. It is not the reason the tank chain began to fail.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "the villagers' yearly desilting by shared labour was replaced by a tax and by contractors who seldom came",
+      "B": "the monsoon rains became more erratic during the years of colonial rule, leaving the tanks half empty",
+      "C": "farmers took to borewells and stopped maintaining the tanks, as they no longer relied on their neighbours",
+      "D": "richer farmers drew water from beneath their neighbours' fields, so the water table fell year after year"
+    },
+    "passage_or_set_context": "Across the dry interior of Tamil Nadu, farmers once relied on eris, shallow tanks built across gentle slopes to catch the monsoon run-off. A typical eri did not stand alone. It was linked by channels to the tanks above and below it, so that surplus water from one flowed into the next, and the whole chain could hold a season's rain that no single tank could have held. Each village chose a neeraani, a person paid in grain, whose duty was to open and close the sluices so that every field received its share in turn.\n\nWhen colonial revenue officials arrived, they saw in the system only a set of structures that needed repair, and they placed it under a government department. The village's obligation to desilt the tank each year, which had been met through shared labour, was replaced by a tax, and the work was handed to contractors who came rarely. Silt gathered, channels clogged, and the chain began to fail link by link. After independence, the borewell seemed to promise a cleaner solution: a farmer could now draw water without depending on his neighbours.\n\nThe borewell has delivered, but its benefits have proved unequal and fragile. Those who can afford deeper bores draw water from beneath the fields of those who cannot, and the water table falls year after year. Meanwhile, the tanks that survive do more than irrigate. They recharge the groundwater that the borewells now drain, and they supply fish, clay for pots and fodder for cattle. Some recent restoration projects, led by village committees that have revived the post of the neeraani, have found that desilted tanks raise the water level in nearby wells within a couple of seasons.\n\nNone of this means that the borewell should be abandoned. It means that the choice between tanks and borewells was never as stark as policy made it seem. A well drawn upon without any recharge is a loan against the future, and the old tanks were, among other things, a way of repaying it.",
+    "solving_time_seconds": 75,
+    "stem": "According to the passage, the chain of eri tanks began to fail because",
+    "step_by_step_solution": [
+      "The question asks why the chain of tanks began to fail, so locate the passage's account of the failure. It is in the second paragraph.",
+      "The passage says: 'The village's obligation to desilt the tank each year, which had been met through shared labour, was replaced by a tax, and the work was handed to contractors who came rarely. Silt gathered, channels clogged, and the chain began to fail link by link.' This is option A reworded.",
+      "Option B is not supported. The passage says nothing about the rains changing during colonial rule.",
+      "Option C reverses the sequence. Borewells appear only 'after independence', as a response to the tanks' decline, so they did not cause it.",
+      "Option D describes a later problem. It is about borewells and the falling water table, which the third paragraph discusses, and has nothing to do with why the tanks began to fail.",
+      "Hence, the answer is option A: the villagers' yearly desilting by shared labour was replaced by a tax and by contractors who seldom came."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

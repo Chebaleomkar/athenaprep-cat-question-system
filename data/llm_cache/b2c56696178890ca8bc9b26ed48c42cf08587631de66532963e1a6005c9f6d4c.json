@@ -1,0 +1,17 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.020305,
+  "duration_seconds": 9.266,
+  "output": {
+    "difficulty": "Medium",
+    "percent_correct": 48,
+    "reason": "The item is flawed: it has no unique answer. Going clockwise with Gopal at seat 1, Irfan is at 2, Hema at 4 and Jyoti at 5, leaving seats 3 and 6 for Kunal and Leela. Those seats are opposite each other, so the 'not next to each other' clue is always satisfied and adds nothing. The seat between Irfan and Hema can be Kunal or Leela, so both C and D fit. The setup is easy and quickly eliminates A and B, but aspirants must then guess between C and D, so about half would match any single key. The percentage and label reflect that ambiguity, not real reasoning difficulty. With a clue fixing Kunal or Leela, it would be Easy (about 85%). It should be corrected before use."
+  },
+  "prompt_tokens": null,
+  "requested_model": "opus",
+  "resolved_model": "claude-opus-5-5",
+  "sample": 0,
+  "schema": "DifficultyRating",
+  "schema_sha256": "ae3b368bfb5a5c4ba891835b232f94540246e5601d62e6cb42570675c767ed73",
+  "version": 1
+}

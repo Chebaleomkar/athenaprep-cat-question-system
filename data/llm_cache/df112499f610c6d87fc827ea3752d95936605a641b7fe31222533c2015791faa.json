@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.0614002,
+  "duration_seconds": 27.938,
+  "output": {
+    "correct_option": "A",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student correctly finds that the tank holds 850 litres at minute 40, at the end of the drain phase of the third block. They stop there and forget that 50 litres are still needed.",
+        "option": "B"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student sees that 2 blocks are not enough and takes 3 complete blocks, 3 × 15 = 45 minutes. They do not notice that the tank fills partway through the third block.",
+        "option": "C"
+      },
+      {
+        "error_type": "MISSED_CONSTRAINT",
+        "explanation": "The student finds 200 litres left after 30 minutes and divides by the full inlet rate, 200/40 = 5 minutes, giving 35. They ignore that the drain is open at the start of the third block, so the tank gains only 15 litres per minute for the first 10 minutes.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "41.25 minutes",
+      "B": "40 minutes",
+      "C": "45 minutes",
+      "D": "35 minutes"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "A tank of capacity 900 litres is initially empty. An inlet pipe delivers water at a constant 40 litres per minute and stays open throughout. A drain pipe, which removes water at a constant 25 litres per minute, is opened for the first 10 minutes of every 15-minute block (that is, during minutes 0 to 10, 15 to 25, 30 to 40, and so on) and is closed for the remaining 5 minutes of the block. Assume the drain can always remove water at this rate while it is open. How long after the start does the tank become full for the first time?",
+    "step_by_step_solution": [
+      "With the drain open, the net inflow is 40 − 25 = 15 litres per minute. With the drain closed, the inflow is 40 litres per minute.",
+      "In one 15-minute block the tank gains 15 × 10 + 40 × 5 = 150 + 200 = 350 litres.",
+      "After 2 blocks (30 minutes) the tank holds 700 litres. A third full block would give 1050 litres, which is more than 900, so the tank fills during the third block.",
+      "The tank is not yet full at 30 minutes, so 900 − 700 = 200 litres are still needed.",
+      "The third block starts with the drain open. In its first 10 minutes the tank gains only 150 litres and reaches 850 litres at minute 40. It is still 50 litres short.",
+      "The drain then closes, and the last 50 litres come in at 40 litres per minute, which takes 50/40 = 1.25 minutes.",
+      "Total time = 40 + 1.25 = 41.25 minutes.",
+      "Hence, the answer is option A: 41.25 minutes."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}

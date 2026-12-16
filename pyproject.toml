@@ -1,0 +1,42 @@
+[project]
+name = "athenaprep-question-system"
+version = "0.1.0"
+description = "CAT question generation, retrieval grounding and multi-stage validation"
+requires-python = ">=3.11"
+dependencies = [
+  "chromadb",
+  "gradio",
+  "langchain-chroma",
+  "langchain-core",
+  "langchain-huggingface",
+  "langchain-openai",
+  "matplotlib",
+  "pydantic>=2",
+  "python-constraint2",
+  "python-dotenv",
+  "reportlab",
+  "sentence-transformers",
+  "sympy",
+  "torch",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

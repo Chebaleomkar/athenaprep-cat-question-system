@@ -1,0 +1,51 @@
+{
+  "completion_tokens": null,
+  "cost_usd": 0.049443299999999996,
+  "duration_seconds": 24.281,
+  "output": {
+    "correct_option": "B",
+    "option_by_option_distractor_analysis": [
+      {
+        "error_type": "PARTIAL_SOLUTION",
+        "explanation": "The student finds 72/5 = 14.4 cycles, takes only the 14 whole cycles (28 hours, 70 units) and forgets the last 2 units that are still needed.",
+        "option": "A"
+      },
+      {
+        "error_type": "FORMULA_MISUSE",
+        "explanation": "The student treats the average gain of 5 units per 2 hours as a steady rate and computes 72 ÷ 2.5 = 28.8 hours. This ignores that A and B work in turn, and that A's high rate is what finishes the job.",
+        "option": "C"
+      },
+      {
+        "error_type": "OFF_BY_ONE",
+        "explanation": "The student sees that 2 units remain after 28 hours and counts a whole extra hour for A's turn, instead of the 0.5 hour needed at net 4 units an hour.",
+        "option": "D"
+      }
+    ],
+    "options": {
+      "A": "28 hours",
+      "B": "28 hours 30 minutes",
+      "C": "28 hours 48 minutes",
+      "D": "29 hours"
+    },
+    "passage_or_set_context": null,
+    "solving_time_seconds": 150,
+    "stem": "A cistern has a capacity of 72,000 litres. Pipe A alone can fill the empty cistern in 12 hours and pipe B alone can fill it in 24 hours. A leak at the bottom, which works all the time, can empty the full cistern in 36 hours. Starting with the cistern empty, the pipes are opened alternately for one hour each in the order A, B, A, B, and so on, with only one of them open at any time. How long after the start is the cistern full for the first time?",
+    "step_by_step_solution": [
+      "Take the capacity as 72 units (thousand litres). A fills 6 units an hour, B fills 3 units an hour, and the leak removes 2 units an hour all the time.",
+      "In an hour when A is open, the net gain is 6 − 2 = 4 units. In an hour when B is open, the net gain is 3 − 2 = 1 unit.",
+      "One 2-hour cycle (A then B) adds 4 + 1 = 5 units.",
+      "After 13 cycles (26 hours) the cistern holds 65 units. It is not yet full, and the maximum level so far is below 72.",
+      "Hour 27 (A open) takes the level to 69 units. Hour 28 (B open) takes it to 70 units. Still not full.",
+      "In hour 29 A is open again with net rate 4 units an hour. The 2 units still needed take 2/4 = 0.5 hour.",
+      "Total time = 28 + 0.5 = 28.5 hours = 28 hours 30 minutes.",
+      "Hence, the answer is option B: 28 hours 30 minutes."
+    ]
+  },
+  "prompt_tokens": null,
+  "requested_model": "sonnet",
+  "resolved_model": "claude-sonnet-5-5",
+  "sample": 0,
+  "schema": "QuestionDraft",
+  "schema_sha256": "e590335ba68f21a76c3d8454e372f9034d3dd4d5bda2e4ad4beb8b2c05eab479",
+  "version": 1
+}
