@@ -4,8 +4,9 @@ This project writes CAT-style multiple-choice questions for Quant, VARC and DILR
 
 The full report is [docs/AthenaPrep_AI_System_Report.pdf](docs/AthenaPrep_AI_System_Report.pdf).
 
-<!-- DEMO VIDEO LINK: replace the next line with the link when the video is uploaded. -->
-**Demo video:** not added yet.
+**Demo video (90 seconds):** select the picture to open it. The voices are computer-generated. Their sources and licences are in [docs/video/credits.md](docs/video/credits.md).
+
+[![Demo video: the app runs its checks on a new question](docs/screenshots/video.png)](docs/demo.mp4)
 
 **Live demo:** [AthenaPrep on Hugging Face Spaces](https://huggingface.co/spaces/Agent-Omkar/athenaprep-cat-questions). It shows the 24 saved questions and the evaluation. Generating new questions needs a local setup.
 
@@ -46,6 +47,12 @@ flowchart TD
 ```
 
 The checking models never see the answer key. Plain code compares the key after they answer.
+
+## Screens
+
+| Checks on a new question | Answer and solution | Evaluation |
+|---|---|---|
+| ![Two attempts with the result of each check](docs/screenshots/generate.png) | ![A revealed answer with the mistake behind each wrong option](docs/screenshots/browse.png) | ![Benchmark results](docs/screenshots/evaluation.png) |
 
 ## Quick start
 
