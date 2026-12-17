@@ -3,6 +3,7 @@
     python app.py
 
 Browse and Evaluation read saved files in outputs/, so they need no model access.
+Set DEMO_SAVED_ONLY=1 to leave out Generate, as the hosted demo does.
 """
 
 from __future__ import annotations
@@ -81,13 +82,18 @@ STATUS_NAMES = {
 # allows 100 requests a day per model, so the default total below is 9 runs.
 MAX_ATTEMPTS = 2
 ANY = "All"
-CLAUDE_TIME = "1 to 2 minutes"
+CLAUDE_TIME = "a few minutes"
+REPO = "https://github.com/Chebaleomkar/athenaprep-cat-question-system"
 BROWSE_INSTEAD = "You can still browse the saved questions in the Browse tab."
 # Gradio lets table cells break inside words, which squeezes short columns to "Pa ss".
 CSS = """
 .prose th, .prose td { word-break: normal !important; overflow-wrap: break-word !important; }
 .question-text { max-width: 52rem; }
 """
+SAVED_ONLY_NOTE = (
+    "This hosted version shows saved results and makes no model calls. "
+    f"To write new questions, run the app on your own computer: see the [project page]({REPO})."
+)
 HOW_TO_CREATE = "Run `python -m src.run_pipeline --count 24 --export-report` to create it."
 
 
@@ -216,6 +222,7 @@ def run_generation(
     from src.pipeline import run_slot
     from src.validator.dedup import DedupIndex
 
+    report("Loading the reference questions")
     retriever = _retriever()
     blueprint = next(
         b for b in retriever.blueprints.values() if (b.section, b.topic) == (section, topic)
@@ -375,7 +382,8 @@ def _rate(value: dict[str, Any]) -> str:
     """Counts come first, because these samples are small."""
     if value["rate"] is None:
         return "no cases"
-    return f"{value['count']} of {value['of']} ({value['rate']:.0%})"
+    percent = int(value["rate"] * 100 + 0.5)  # ":.0%" would turn 62.5 into 62
+    return f"{value['count']} of {value['of']} ({percent}%)"
 
 
 def evaluation_markdown(outputs: Path) -> str:
@@ -488,7 +496,7 @@ def evaluation_markdown(outputs: Path) -> str:
 # Interface ----------------------------------------------------------------------------------
 
 
-def build_app(outputs: Path, limit: DailyLimit) -> gr.Blocks:
+def build_app(outputs: Path, limit: DailyLimit, saved_only: bool = False) -> gr.Blocks:
     settings = Settings()
     topics: dict[str, list[str]] = {section: [] for section in SECTION_NAMES}
     for blueprint in load_blueprints(settings):
@@ -596,27 +604,31 @@ def build_app(outputs: Path, limit: DailyLimit) -> gr.Blocks:
             "Writes CAT-style practice questions, checks each one in four stages, then approves "
             "it, sends it to a person, or rejects it."
         )
-        with gr.Tab("Generate"):
-            with gr.Row():
-                section = gr.Dropdown(section_choices, value="QUANT", label="Section")
-                topic = gr.Dropdown(topics["QUANT"], value=topics["QUANT"][0], label="Topic")
-                difficulty = gr.Dropdown(list(DIFFICULTIES), value="Medium", label="Difficulty")
-            button = gr.Button("Generate question", variant="primary")
-            gr.Markdown(generate_help(settings, limit))
-            decision = gr.Markdown()
-            generated = gr.Markdown(line_breaks=True, elem_classes="question-text")
-            with gr.Accordion("Answer and solution", open=False) as answer_box:
-                answer = gr.Markdown()
-            checks = gr.Markdown()
-            section.change(
-                lambda s: gr.update(choices=topics[s], value=topics[s][0]), section, topic
-            )
-            button.click(
-                generate,
-                [section, topic, difficulty],
-                [decision, generated, checks, answer, answer_box],
-                concurrency_limit=None,
-            )
+        if saved_only:
+            gr.Markdown(SAVED_ONLY_NOTE)
+        else:
+            with gr.Tab("Generate"):
+                with gr.Row():
+                    section = gr.Dropdown(section_choices, value="QUANT", label="Section")
+                    topic = gr.Dropdown(topics["QUANT"], value=topics["QUANT"][0], label="Topic")
+                    difficulty = gr.Dropdown(list(DIFFICULTIES), value="Medium", label="Difficulty")
+                button = gr.Button("Generate question", variant="primary")
+                gr.Markdown(generate_help(settings, limit))
+                decision = gr.Markdown()
+                generated = gr.Markdown(line_breaks=True, elem_classes="question-text")
+                with gr.Accordion("Answer and solution", open=False) as answer_box:
+                    answer = gr.Markdown()
+                checks = gr.Markdown()
+                section.change(
+                    lambda s: gr.update(choices=topics[s], value=topics[s][0]), section, topic
+                )
+                button.click(
+                    generate,
+                    [section, topic, difficulty],
+                    [decision, generated, checks, answer, answer_box],
+                    concurrency_limit=None,
+                    show_progress="hidden",
+                )
 
         with gr.Tab("Browse"):
             with gr.Row():
@@ -656,4 +668,5 @@ if __name__ == "__main__":
         total=int(os.environ.get("DEMO_RUNS_PER_DAY") or total),
         per_visitor=int(os.environ.get("DEMO_RUNS_PER_VISITOR") or per_visitor),
     )
-    build_app(Settings().outputs_dir, limit).launch(css=CSS)
+    saved_only = os.environ.get("DEMO_SAVED_ONLY") == "1"
+    build_app(Settings().outputs_dir, limit, saved_only).launch(css=CSS)

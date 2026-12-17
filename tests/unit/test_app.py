@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import dataclasses
 import json
+import subprocess
+import sys
 import threading
 import time
 from types import SimpleNamespace
@@ -303,3 +305,25 @@ def test_free_tier_limits_are_mentioned_only_where_they_apply(backend, free_tier
     assert "usually takes" in text and "writer-model" in text
     assert ("free model service" in text) is free_tier
     assert ("2 a day for each visitor" in text) is free_tier
+
+
+def test_saved_only_app_has_no_way_to_generate(outputs):
+    demo = app.build_app(outputs, app.DailyLimit(5, 5), saved_only=True)
+
+    labels = [b.label for b in demo.blocks.values() if isinstance(b, gr.Tab)]
+    assert labels == ["Browse", "Evaluation"]
+    assert "generate" not in [fn.api_name for fn in demo.fns.values()]
+
+
+def test_saved_only_app_needs_no_model_packages():
+    """The hosted demo installs only requirements.txt, so which has none of these."""
+    code = (
+        "import sys, app; from src.config import Settings; "
+        "app.build_app(Settings().outputs_dir, app.DailyLimit(1, 1), saved_only=True); "
+        "print([m for m in ('torch', 'chromadb', 'langchain_openai', "
+        "'sentence_transformers', 'sympy') if m in sys.modules])"
+    )
+    done = subprocess.run(
+        [sys.executable, "-c", code], check=False, capture_output=True, text=True, timeout=120
+    )
+    assert done.stdout.strip() == "[]", done.stderr

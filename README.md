@@ -7,8 +7,7 @@ The full report is [docs/AthenaPrep_AI_System_Report.pdf](docs/AthenaPrep_AI_Sys
 <!-- DEMO VIDEO LINK: replace the next line with the link when the video is uploaded. -->
 **Demo video:** not added yet.
 
-<!-- LIVE DEMO LINK: replace the next line with the link when the Space is live. -->
-**Live demo:** not added yet.
+**Live demo:** [AthenaPrep on Hugging Face Spaces](https://huggingface.co/spaces/Agent-Omkar/athenaprep-cat-questions). It shows the 24 saved questions and the evaluation. Generating new questions needs a local setup.
 
 ## Results
 
@@ -221,3 +220,7 @@ app.py             Gradio demo
 ## Dependencies
 
 `pyproject.toml` lists the packages, and `uv.lock` pins them. The main ones are Pydantic, LangChain, ChromaDB, sentence-transformers, PyTorch (CPU), SymPy, python-constraint2, Gradio, Matplotlib and ReportLab. `requirements.txt` is only for the Hugging Face Space.
+
+## Hosted demo
+
+The Space runs `app.py` with `DEMO_SAVED_ONLY=1`, so it makes no model calls and needs no key. It holds these files: `app.py`, `requirements.txt`, `src/`, `outputs/`, `data/blueprints.jsonl`, and `docs/space/README.md` saved as `README.md`.

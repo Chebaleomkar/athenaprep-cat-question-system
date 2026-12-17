@@ -1,13 +1,6 @@
-# For the Hugging Face Space. Local setup uses pyproject.toml and uv.lock instead.
-# The Space installs gradio (sdk_version in the README header), spaces, huggingface_hub and
-# torch itself. Pinning them here can break the build, so they are left out on purpose.
-chromadb==1.5.9
-langchain-chroma==1.2.0
+# For the Hugging Face Space, which shows saved results only (DEMO_SAVED_ONLY=1).
+# Local setup uses pyproject.toml and uv.lock instead. The Space installs gradio (sdk_version in
+# the README header), spaces, huggingface_hub and torch itself, so they are left out on purpose.
 langchain-core==1.9.5
-langchain-huggingface==1.3.0
-langchain-openai==1.8.10
 pydantic>=2
-python-constraint2==2.9.0
 python-dotenv==1.2.4
-sentence-transformers==6.3.0
-sympy==1.14.0
